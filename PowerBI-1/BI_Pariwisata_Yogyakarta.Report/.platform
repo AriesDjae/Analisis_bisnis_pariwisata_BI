@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "BI_Pariwisata_Yogyakarta"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0fa430f8-fa2c-4fb7-80fd-37b3f1ef8454"
+  }
+}

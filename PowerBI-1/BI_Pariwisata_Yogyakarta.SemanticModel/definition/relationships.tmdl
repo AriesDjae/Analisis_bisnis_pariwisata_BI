@@ -1,0 +1,16 @@
+relationship rel_Fact_Bulanan_Tanggal__Dim_Tanggal_Tanggal
+	fromColumn: Fact_Bulanan.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+
+relationship rel_Fact_Kunjungan_Harian_Tanggal__Dim_Tanggal_Tanggal
+	fromColumn: Fact_Kunjungan_Harian.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+
+relationship rel_Fact_Promosi_Tanggal__Dim_Tanggal_Tanggal
+	fromColumn: Fact_Promosi.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+
+relationship rel_Anggaran_Tanggal__Dim_Tanggal_Tanggal
+	fromColumn: Anggaran.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+

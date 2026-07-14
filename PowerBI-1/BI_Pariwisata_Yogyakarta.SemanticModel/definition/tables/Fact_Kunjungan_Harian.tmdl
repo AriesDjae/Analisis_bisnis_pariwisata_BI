@@ -1,0 +1,27 @@
+table Fact_Kunjungan_Harian
+	lineageTag: d8747b97-2313-49e5-8812-98821b9376f0
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a85cd169-0da7-43db-b695-27155f11f7b8
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Pengunjung
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 4c8a7af9-d6c8-406e-beeb-9508cd47f71f
+		summarizeBy: sum
+		sourceColumn: Pengunjung
+
+	partition Fact_Kunjungan_Harian = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Fact_Kunjungan_Harian.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Pengunjung", Int64.Type}})
+				in
+				    Typed
+

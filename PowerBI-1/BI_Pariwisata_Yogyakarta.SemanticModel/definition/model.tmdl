@@ -1,0 +1,25 @@
+model Model
+	culture: id-ID
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: id-ID
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Dim_Tanggal", "Fact_Bulanan", "Fact_Kunjungan_Harian", "Kunjungan_TimeSeries", "Pendapatan_TimeSeries", "Fact_Promosi", "Fact_Segmen", "Segmen_Representatif", "Fact_KepadatanJam", "Anggaran"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Anggaran
+ref table Dim_Tanggal
+ref table Fact_Bulanan
+ref table Fact_KepadatanJam
+ref table Fact_Kunjungan_Harian
+ref table Fact_Promosi
+ref table Fact_Segmen
+ref table Kunjungan_TimeSeries
+ref table Pendapatan_TimeSeries
+ref table Segmen_Representatif
+

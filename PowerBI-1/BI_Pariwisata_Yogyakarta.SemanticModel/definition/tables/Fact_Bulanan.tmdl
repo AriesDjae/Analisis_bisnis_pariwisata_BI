@@ -1,0 +1,217 @@
+table Fact_Bulanan
+	lineageTag: ab84d817-e8c6-41dc-9cee-f01d99be06fd
+
+	measure 'Total Pengunjung' = SUM(Fact_Bulanan[TotalPengunjung])
+		formatString: #,##0
+		lineageTag: 8caf4724-185b-4fa0-88b0-72ec4e71091a
+
+	measure 'Total Pendapatan' = SUM(Fact_Bulanan[TotalPendapatan])
+		formatString: "Rp" #,##0
+		lineageTag: e9cddd35-49d5-4056-bd08-635772bea5a2
+
+	measure 'Total Biaya' = SUM(Fact_Bulanan[TotalBiaya])
+		formatString: "Rp" #,##0
+		lineageTag: f2936cbd-8ca0-44f9-afd1-4b565b1f5be4
+
+	measure 'Total Profit' = [Total Pendapatan] - [Total Biaya]
+		formatString: "Rp" #,##0
+		lineageTag: 8ba43f51-90bd-4b24-8a65-1275288ffd10
+
+	measure 'Margin Profit %' = DIVIDE([Total Profit], [Total Pendapatan])
+		formatString: 0.0%
+		lineageTag: c35ce30a-bfd5-44f9-a78c-64b8ec946a3b
+
+	measure 'Rata-rata Pengunjung Harian' = AVERAGE(Fact_Kunjungan_Harian[Pengunjung])
+		formatString: #,##0
+		lineageTag: 4124bc10-ed8c-413a-a9a5-f0123adc207d
+
+	measure 'YoY Pengunjung %' = VAR yr = MAX(Fact_Bulanan[Tahun]) VAR cy = CALCULATE([Total Pengunjung], ALL(Dim_Tanggal), Fact_Bulanan[Tahun] = yr) VAR py = CALCULATE([Total Pengunjung], ALL(Dim_Tanggal), Fact_Bulanan[Tahun] = yr - 1) RETURN DIVIDE(cy - py, py)
+		formatString: 0.0%
+		lineageTag: 0c83ecdc-6386-4438-bf29-8c3dca4842d1
+
+	measure 'Kunjungan Aktual' = SUM(Kunjungan_TimeSeries[Aktual])
+		formatString: #,##0
+		lineageTag: 94c3d6a4-ef26-425d-bf1c-303febb20f39
+
+	measure 'Kunjungan Prediksi' = SUM(Kunjungan_TimeSeries[Prediksi])
+		formatString: #,##0
+		lineageTag: c503028e-af3e-49e3-9436-cf80cf857585
+
+	measure 'Pendapatan Aktual' = SUM(Pendapatan_TimeSeries[Aktual])
+		formatString: "Rp" #,##0
+		lineageTag: 22a87a45-3c35-422e-a153-cf96ad4c5b13
+
+	measure 'Pendapatan Proyeksi' = SUM(Pendapatan_TimeSeries[Proyeksi])
+		formatString: "Rp" #,##0
+		lineageTag: 93d81089-e9fa-4bac-ae3d-d6b5527e0f25
+
+	measure 'Kepadatan per Jam' = SUM(Fact_KepadatanJam[Pengunjung])
+		formatString: #,##0
+		lineageTag: 7e37dd86-34d2-4dff-849e-bad755ccae6b
+
+	measure 'Total Estimasi Kunjungan' = SUM(Fact_Promosi[EstimasiPengunjung])
+		formatString: #,##0
+		lineageTag: dc5d0ab7-4487-4860-9c0d-bb988876ae94
+
+	measure 'Efektivitas Kanal per Juta' = AVERAGE(Fact_Promosi[EfektivitasPerJuta])
+		formatString: #,##0.0
+		lineageTag: a6137c89-e004-4e6d-b800-660aebb1f9fc
+
+	measure 'Total Biaya Promosi' = SUM(Fact_Promosi[BiayaPromosi])
+		formatString: "Rp" #,##0
+		lineageTag: f77d6ca9-81a5-4e1a-9590-3f61895847a5
+
+	measure 'Jumlah Sampel Pengunjung' = COUNTROWS(Fact_Segmen)
+		formatString: #,##0
+		lineageTag: 077a6dd9-3857-4186-99f5-0612d32b5b87
+
+	measure 'Rata-rata Usia' = AVERAGE(Fact_Segmen[Usia])
+		formatString: #,##0
+		lineageTag: d9c1bf6c-9033-4899-acf1-571716d93eb4
+
+	measure 'Rata-rata Pengeluaran' = AVERAGE(Fact_Segmen[Pengeluaran])
+		formatString: "Rp" #,##0
+		lineageTag: 750e8a4d-de0e-422b-b621-4961297299b5
+
+	measure 'Total Anggaran Operasional' = SUM(Anggaran[AnggaranOperasional])
+		formatString: "Rp" #,##0
+		lineageTag: a029da23-9fe0-4aec-a11e-2ce9ad3c0cbf
+
+	measure 'Realisasi Operasional' = SUM(Fact_Bulanan[BiayaOperasional])
+		formatString: "Rp" #,##0
+		lineageTag: 30beb3b6-7e56-477f-b642-e659a5dd5ad5
+
+	measure 'Total Anggaran' = SUM(Anggaran[AnggaranOperasional]) + SUM(Anggaran[AnggaranPromosi]) + SUM(Anggaran[AnggaranPerawatan])
+		formatString: "Rp" #,##0
+		lineageTag: 6437afaf-6604-4750-b965-829ee3fb7b94
+
+	measure 'Varians Anggaran %' = DIVIDE([Total Biaya] - [Total Anggaran], [Total Anggaran])
+		formatString: 0.0%
+		lineageTag: cd6ffb1e-bc15-48d9-9a3b-df8ef989ea6f
+
+	measure 'Kanal Teratas' = VAR r = TOPN(1, VALUES(Fact_Promosi[Kanal]), [Efektivitas Kanal per Juta], DESC) RETURN CONCATENATEX(r, Fact_Promosi[Kanal])
+		lineageTag: 6e6e19d9-4cab-4dad-84b3-9cbe13cf736e
+
+	measure 'Rata Usia (Segmen)' = AVERAGE(Segmen_Representatif[RataUsia])
+		formatString: #,##0.0
+		lineageTag: bafe6d34-deaf-4375-b4d4-cf8e11ccad8d
+
+	measure 'Rata Pengeluaran (Segmen)' = AVERAGE(Segmen_Representatif[RataPengeluaran])
+		formatString: "Rp" #,##0
+		lineageTag: 29e10d5b-b12a-411e-8c86-89424fe8e34b
+
+	measure 'Jumlah Diwakili' = SUM(Segmen_Representatif[Jumlah])
+		formatString: #,##0
+		lineageTag: fc1b6a57-8caf-45b0-a172-4a2dd5b5609d
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: bc82ba98-c8e1-4049-b456-63666fa7e379
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Tahun
+		dataType: int64
+		lineageTag: accf9632-1dc6-4ce5-86f7-6cb87a0f5921
+		summarizeBy: none
+		sourceColumn: Tahun
+
+	column Bulan
+		dataType: string
+		lineageTag: 9f541707-e200-4d3e-aef6-dfba7b05108a
+		summarizeBy: none
+		sourceColumn: Bulan
+
+	column BulanNo
+		dataType: int64
+		lineageTag: 8ca5dc62-0187-4b13-aa3a-897df0774060
+		summarizeBy: none
+		sourceColumn: BulanNo
+
+	column TahunBulan
+		dataType: string
+		lineageTag: beaef18f-a8b5-4ee2-bc8d-a05d25d0145b
+		summarizeBy: none
+		sourceColumn: TahunBulan
+
+	column TotalPengunjung
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 1a3e13b9-8a78-4dd7-9977-3260784fc40d
+		summarizeBy: sum
+		sourceColumn: TotalPengunjung
+
+	column PendapatanTiket
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 1cfc1da6-e768-4142-be84-1ad367d3dfb9
+		summarizeBy: sum
+		sourceColumn: PendapatanTiket
+
+	column PendapatanParkir
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 861d8857-d0ac-43c1-aa24-437da9967eb0
+		summarizeBy: sum
+		sourceColumn: PendapatanParkir
+
+	column PendapatanTenant
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 9f94fe7d-cb87-4fb1-9413-5db175f0497d
+		summarizeBy: sum
+		sourceColumn: PendapatanTenant
+
+	column TotalPendapatan
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 79f04379-ec2f-4262-8107-d7dbbfe1406a
+		summarizeBy: sum
+		sourceColumn: TotalPendapatan
+
+	column BiayaOperasional
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: f22a7ac5-8e63-4749-9a17-b3da5f2c447d
+		summarizeBy: sum
+		sourceColumn: BiayaOperasional
+
+	column BiayaPromosi
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 3e954aad-d64f-4c65-b784-4a1a557528d3
+		summarizeBy: sum
+		sourceColumn: BiayaPromosi
+
+	column BiayaPerawatan
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 4ef20db9-d5bb-48f1-aff7-2a7873756626
+		summarizeBy: sum
+		sourceColumn: BiayaPerawatan
+
+	column TotalBiaya
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 25aa0f93-7282-450a-806c-2b9ebd3dc0a7
+		summarizeBy: sum
+		sourceColumn: TotalBiaya
+
+	column Profit
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: d5d32e7a-af13-449e-b3af-e6d6cda24c0f
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	partition Fact_Bulanan = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Fact_Bulanan.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Tahun", Int64.Type}, {"Bulan", type text}, {"BulanNo", Int64.Type}, {"TahunBulan", type text}, {"TotalPengunjung", Int64.Type}, {"PendapatanTiket", Int64.Type}, {"PendapatanParkir", Int64.Type}, {"PendapatanTenant", Int64.Type}, {"TotalPendapatan", Int64.Type}, {"BiayaOperasional", Int64.Type}, {"BiayaPromosi", Int64.Type}, {"BiayaPerawatan", Int64.Type}, {"TotalBiaya", Int64.Type}, {"Profit", Int64.Type}})
+				in
+				    Typed
+

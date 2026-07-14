@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "6ad528e2bf16447c818b",
+  "position": {
+    "x": 16,
+    "y": 16,
+    "z": 1000,
+    "width": 296,
+    "height": 96,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Total Estimasi Kunjungan"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Total Estimasi Kunjungan",
+              "nativeQueryRef": "Total Estimasi Kunjungan"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Estimasi Kunjungan dari Promosi'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

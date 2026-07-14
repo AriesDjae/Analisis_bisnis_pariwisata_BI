@@ -1,0 +1,34 @@
+table Kunjungan_TimeSeries
+	lineageTag: 667ee940-0354-45c7-810a-aaf1b30a2fe2
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3352141d-6fb8-430e-ba5e-d99746780c20
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Aktual
+		dataType: double
+		formatString: #,##0
+		lineageTag: 52a5b102-98d7-4c5c-95e9-7665b5aca8e4
+		summarizeBy: sum
+		sourceColumn: Aktual
+
+	column Prediksi
+		dataType: double
+		formatString: #,##0
+		lineageTag: 0c250ff1-357b-4fc0-8fd9-1adc3686a540
+		summarizeBy: sum
+		sourceColumn: Prediksi
+
+	partition Kunjungan_TimeSeries = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Kunjungan_TimeSeries.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Aktual", type number}, {"Prediksi", type number}})
+				in
+				    Typed
+

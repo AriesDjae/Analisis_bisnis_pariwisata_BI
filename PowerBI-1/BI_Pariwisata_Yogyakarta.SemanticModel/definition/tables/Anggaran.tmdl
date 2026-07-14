@@ -1,0 +1,53 @@
+table Anggaran
+	lineageTag: bc1f1a9d-ea33-4723-a02e-af2da12788e0
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 01dada4d-f1d2-40df-991c-68a2e9e0f40d
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Tahun
+		dataType: int64
+		lineageTag: d6bf7a53-1d5a-4331-9558-ff09cae044ef
+		summarizeBy: none
+		sourceColumn: Tahun
+
+	column Bulan
+		dataType: string
+		lineageTag: 8a5ef510-92fa-463d-83ae-135dac4b6bd5
+		summarizeBy: none
+		sourceColumn: Bulan
+
+	column AnggaranOperasional
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 8dd0a757-1e33-4975-b19d-64da51002cb2
+		summarizeBy: sum
+		sourceColumn: AnggaranOperasional
+
+	column AnggaranPromosi
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 900e6324-5267-4bd7-8c48-d164895aafce
+		summarizeBy: sum
+		sourceColumn: AnggaranPromosi
+
+	column AnggaranPerawatan
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: f82093de-8200-4d50-860a-cfea12881a98
+		summarizeBy: sum
+		sourceColumn: AnggaranPerawatan
+
+	partition Anggaran = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Anggaran.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Tahun", Int64.Type}, {"Bulan", type text}, {"AnggaranOperasional", Int64.Type}, {"AnggaranPromosi", Int64.Type}, {"AnggaranPerawatan", Int64.Type}})
+				in
+				    Typed
+

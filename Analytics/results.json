@@ -1,0 +1,123 @@
+{
+  "I1.1": {
+    "metode": "Forecasting - Holt-Winters (Exponential Smoothing, seasonal=7)",
+    "mape": 7.3,
+    "forecast_7d": {
+      "Wed 01-Jan": 38809,
+      "Thu 02-Jan": 40718,
+      "Fri 03-Jan": 49033,
+      "Sat 04-Jan": 61150,
+      "Sun 05-Jan": 55130,
+      "Mon 06-Jan": 35351,
+      "Tue 07-Jan": 37434
+    },
+    "rata2_ramalan": 45375,
+    "puncak": "Saturday 04-Jan"
+  },
+  "I1.2": {
+    "metode": "Clustering - K-Means (3 klaster kepadatan jam)",
+    "jam_padat": [
+      "11:00",
+      "12:00",
+      "13:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00"
+    ],
+    "rata2_padat": 2164,
+    "rata2_sepi": 845,
+    "rekomendasi": "Tambah petugas pada jam 11:00-18:00 & prioritaskan akhir pekan"
+  },
+  "I2.1": {
+    "metode": "Estimation - Regresi Linier (Estimasi Kunjungan ~ Biaya per kanal)",
+    "r2": 0.985,
+    "koef_per_juta": {
+      "Instagram": 402.9,
+      "TikTok": 353.8,
+      "Website": 256.1,
+      "Travel Fair": 194.0
+    },
+    "kanal_terbaik": "Instagram",
+    "kanal_terlemah": "Travel Fair"
+  },
+  "I2.2": {
+    "metode": "Clustering - K-Means (4 segmen pengunjung)",
+    "segmen": [
+      {
+        "persona": "Wisatawan Reguler",
+        "n": 688,
+        "usia": 44,
+        "spend": 344000,
+        "rombongan": 2.7,
+        "pct": 28
+      },
+      {
+        "persona": "Keluarga/Rombongan",
+        "n": 796,
+        "usia": 26,
+        "spend": 334000,
+        "rombongan": 4.9,
+        "pct": 32
+      },
+      {
+        "persona": "Anak Muda/Backpacker",
+        "n": 821,
+        "usia": 22,
+        "spend": 331000,
+        "rombongan": 2.1,
+        "pct": 33
+      },
+      {
+        "persona": "Wisatawan Premium",
+        "n": 195,
+        "usia": 34,
+        "spend": 1019000,
+        "rombongan": 2.1,
+        "pct": 8
+      }
+    ]
+  },
+  "I3.1": {
+    "metode": "Forecasting - Holt-Winters (seasonal=12)",
+    "mape": 14.5,
+    "proyeksi_3bln": {
+      "Jan 2025": 32484060120,
+      "Feb 2025": 26020671276,
+      "Mar 2025": 17202209347
+    },
+    "proyeksi_bln_depan": 32484060120
+  },
+  "I3.2": {
+    "metode": "Estimation - Variance Analysis (anggaran vs realisasi)",
+    "detail": [
+      {
+        "kategori": "Operasional",
+        "anggaran": 372642816692,
+        "realisasi": 358147905750,
+        "var": -3.9,
+        "status": "Hemat"
+      },
+      {
+        "kategori": "Promosi",
+        "anggaran": 82873484657,
+        "realisasi": 79588423500,
+        "var": -4.0,
+        "status": "Hemat"
+      },
+      {
+        "kategori": "Perawatan",
+        "anggaran": 65817796254,
+        "realisasi": 63670738800,
+        "var": -3.3,
+        "status": "Hemat"
+      }
+    ]
+  },
+  "OVERVIEW": {
+    "total_pengunjung_2024": 10939210,
+    "total_pendapatan_2024": 339115510000,
+    "pertumbuhan_yoy_pengunjung": 44.1,
+    "kanal_teratas": "Instagram"
+  }
+}

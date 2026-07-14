@@ -1,0 +1,2501 @@
+ID,Asal,Usia,Pengeluaran,LamaKunjunganJam,Rombongan,Persona
+1,Nusantara,16,470000,3.5,6,Keluarga/Rombongan
+2,Nusantara,33,552000,3.6,3,Wisatawan Reguler
+3,Nusantara,31,274000,1.9,2,Anak Muda/Backpacker
+4,Nusantara,29,572000,0.5,4,Keluarga/Rombongan
+5,Nusantara,21,771000,2.9,2,Anak Muda/Backpacker
+6,Nusantara,43,50000,2.0,4,Wisatawan Reguler
+7,Nusantara,19,572000,4.7,2,Anak Muda/Backpacker
+8,Nusantara,27,181000,1.7,4,Keluarga/Rombongan
+9,Nusantara,17,50000,3.3,2,Anak Muda/Backpacker
+10,Nusantara,21,385000,3.4,4,Keluarga/Rombongan
+11,Nusantara,40,391000,2.7,4,Wisatawan Reguler
+12,Nusantara,20,215000,1.5,2,Anak Muda/Backpacker
+13,Nusantara,18,382000,1.7,3,Anak Muda/Backpacker
+14,Nusantara,38,204000,4.3,4,Wisatawan Reguler
+15,Nusantara,14,377000,4.2,4,Keluarga/Rombongan
+16,Nusantara,49,273000,2.6,4,Wisatawan Reguler
+17,Nusantara,45,397000,3.3,4,Wisatawan Reguler
+18,Nusantara,32,309000,5.0,5,Keluarga/Rombongan
+19,Nusantara,30,366000,3.5,3,Anak Muda/Backpacker
+20,Nusantara,18,152000,2.2,5,Keluarga/Rombongan
+21,Nusantara,33,104000,2.4,3,Anak Muda/Backpacker
+22,Nusantara,21,360000,5.9,4,Keluarga/Rombongan
+23,Nusantara,28,347000,2.8,3,Anak Muda/Backpacker
+24,Nusantara,17,576000,2.8,3,Anak Muda/Backpacker
+25,Nusantara,42,312000,3.5,4,Wisatawan Reguler
+26,Nusantara,35,1140000,3.9,3,Wisatawan Premium
+27,Nusantara,44,209000,2.2,3,Wisatawan Reguler
+28,Nusantara,19,608000,2.9,2,Anak Muda/Backpacker
+29,Nusantara,28,592000,1.4,4,Keluarga/Rombongan
+30,Nusantara,24,257000,2.3,4,Keluarga/Rombongan
+31,Nusantara,31,261000,4.3,1,Anak Muda/Backpacker
+32,Nusantara,8,248000,4.0,1,Anak Muda/Backpacker
+33,Nusantara,20,111000,3.7,4,Keluarga/Rombongan
+34,Nusantara,41,411000,2.7,1,Wisatawan Reguler
+35,Nusantara,20,672000,2.5,5,Keluarga/Rombongan
+36,Nusantara,47,602000,3.0,2,Wisatawan Reguler
+37,Nusantara,22,431000,1.9,3,Anak Muda/Backpacker
+38,Nusantara,43,199000,2.0,4,Wisatawan Reguler
+39,Mancanegara,25,1098000,5.5,1,Wisatawan Premium
+40,Nusantara,26,290000,1.7,4,Keluarga/Rombongan
+41,Nusantara,35,317000,1.6,1,Anak Muda/Backpacker
+42,Nusantara,33,143000,3.4,3,Wisatawan Reguler
+43,Nusantara,27,383000,2.5,5,Keluarga/Rombongan
+44,Nusantara,31,1228000,2.8,5,Wisatawan Premium
+45,Nusantara,35,175000,2.1,2,Anak Muda/Backpacker
+46,Nusantara,47,525000,3.6,3,Wisatawan Reguler
+47,Nusantara,37,81000,2.7,2,Wisatawan Reguler
+48,Nusantara,17,313000,3.7,5,Keluarga/Rombongan
+49,Nusantara,31,192000,1.6,2,Anak Muda/Backpacker
+50,Nusantara,34,50000,2.0,4,Keluarga/Rombongan
+51,Nusantara,61,325000,3.5,2,Wisatawan Reguler
+52,Nusantara,21,723000,4.3,1,Wisatawan Premium
+53,Nusantara,17,566000,1.9,3,Anak Muda/Backpacker
+54,Nusantara,8,389000,1.9,3,Anak Muda/Backpacker
+55,Nusantara,58,587000,2.7,1,Wisatawan Reguler
+56,Nusantara,45,266000,3.0,3,Wisatawan Reguler
+57,Mancanegara,35,940000,6.4,3,Wisatawan Premium
+58,Nusantara,52,259000,5.1,3,Wisatawan Reguler
+59,Nusantara,14,202000,3.5,1,Anak Muda/Backpacker
+60,Nusantara,21,497000,4.5,6,Keluarga/Rombongan
+61,Nusantara,48,1120000,3.8,1,Wisatawan Premium
+62,Nusantara,38,336000,1.9,4,Keluarga/Rombongan
+63,Nusantara,33,325000,3.3,5,Keluarga/Rombongan
+64,Nusantara,49,280000,2.4,5,Wisatawan Reguler
+65,Nusantara,20,511000,0.7,4,Keluarga/Rombongan
+66,Nusantara,25,384000,4.5,4,Keluarga/Rombongan
+67,Nusantara,41,206000,2.4,3,Wisatawan Reguler
+68,Nusantara,45,296000,1.3,4,Wisatawan Reguler
+69,Nusantara,54,403000,2.5,1,Wisatawan Reguler
+70,Nusantara,25,153000,4.8,5,Keluarga/Rombongan
+71,Mancanegara,31,845000,6.9,2,Wisatawan Premium
+72,Nusantara,28,407000,2.4,3,Anak Muda/Backpacker
+73,Nusantara,47,344000,3.6,5,Wisatawan Reguler
+74,Nusantara,52,295000,2.4,3,Wisatawan Reguler
+75,Nusantara,22,332000,3.0,2,Anak Muda/Backpacker
+76,Nusantara,34,50000,3.4,2,Wisatawan Reguler
+77,Nusantara,35,376000,3.0,3,Wisatawan Reguler
+78,Nusantara,23,155000,6.9,4,Keluarga/Rombongan
+79,Nusantara,11,352000,1.8,1,Anak Muda/Backpacker
+80,Nusantara,36,435000,0.7,3,Anak Muda/Backpacker
+81,Nusantara,50,519000,3.8,2,Wisatawan Reguler
+82,Nusantara,24,335000,2.7,1,Anak Muda/Backpacker
+83,Nusantara,29,240000,2.3,1,Anak Muda/Backpacker
+84,Nusantara,8,405000,3.7,3,Anak Muda/Backpacker
+85,Mancanegara,37,497000,3.1,2,Wisatawan Reguler
+86,Nusantara,25,247000,5.5,2,Anak Muda/Backpacker
+87,Nusantara,25,220000,0.5,2,Anak Muda/Backpacker
+88,Nusantara,28,305000,4.0,3,Anak Muda/Backpacker
+89,Nusantara,15,658000,4.1,6,Keluarga/Rombongan
+90,Nusantara,28,243000,1.3,5,Keluarga/Rombongan
+91,Nusantara,36,202000,3.9,3,Wisatawan Reguler
+92,Nusantara,38,50000,5.1,2,Wisatawan Reguler
+93,Nusantara,16,313000,1.5,5,Keluarga/Rombongan
+94,Nusantara,17,96000,2.9,3,Anak Muda/Backpacker
+95,Nusantara,50,315000,4.7,3,Wisatawan Reguler
+96,Nusantara,29,50000,4.9,2,Anak Muda/Backpacker
+97,Mancanegara,28,926000,3.3,1,Wisatawan Premium
+98,Nusantara,35,581000,4.5,3,Wisatawan Reguler
+99,Nusantara,21,144000,3.9,5,Keluarga/Rombongan
+100,Nusantara,28,54000,2.9,1,Anak Muda/Backpacker
+101,Nusantara,35,683000,4.1,1,Wisatawan Premium
+102,Nusantara,12,152000,3.4,6,Keluarga/Rombongan
+103,Nusantara,17,747000,1.6,4,Keluarga/Rombongan
+104,Nusantara,30,406000,2.7,4,Keluarga/Rombongan
+105,Nusantara,62,215000,2.7,5,Wisatawan Reguler
+106,Nusantara,35,320000,4.4,3,Wisatawan Reguler
+107,Nusantara,37,328000,2.6,3,Wisatawan Reguler
+108,Nusantara,34,191000,5.3,3,Wisatawan Reguler
+109,Nusantara,37,378000,2.3,6,Keluarga/Rombongan
+110,Nusantara,33,322000,3.6,4,Keluarga/Rombongan
+111,Nusantara,22,643000,1.6,2,Anak Muda/Backpacker
+112,Nusantara,53,163000,2.0,2,Wisatawan Reguler
+113,Mancanegara,21,822000,1.5,2,Anak Muda/Backpacker
+114,Nusantara,11,531000,1.3,1,Anak Muda/Backpacker
+115,Nusantara,51,469000,1.7,3,Wisatawan Reguler
+116,Nusantara,27,299000,4.7,3,Anak Muda/Backpacker
+117,Nusantara,42,480000,2.8,5,Keluarga/Rombongan
+118,Nusantara,16,389000,2.8,2,Anak Muda/Backpacker
+119,Nusantara,15,286000,3.2,1,Anak Muda/Backpacker
+120,Nusantara,42,759000,5.3,2,Wisatawan Premium
+121,Nusantara,18,386000,1.6,6,Keluarga/Rombongan
+122,Nusantara,34,50000,1.7,5,Keluarga/Rombongan
+123,Nusantara,8,560000,3.2,1,Anak Muda/Backpacker
+124,Nusantara,21,203000,3.5,3,Anak Muda/Backpacker
+125,Nusantara,35,416000,4.0,2,Wisatawan Reguler
+126,Nusantara,26,449000,2.0,1,Anak Muda/Backpacker
+127,Nusantara,37,352000,0.5,2,Anak Muda/Backpacker
+128,Nusantara,36,311000,5.1,6,Keluarga/Rombongan
+129,Nusantara,34,411000,4.4,4,Keluarga/Rombongan
+130,Nusantara,8,242000,4.0,3,Anak Muda/Backpacker
+131,Nusantara,32,568000,2.6,5,Keluarga/Rombongan
+132,Nusantara,50,50000,2.4,2,Wisatawan Reguler
+133,Mancanegara,39,883000,5.6,2,Wisatawan Premium
+134,Nusantara,34,548000,5.5,4,Wisatawan Reguler
+135,Nusantara,29,433000,2.8,2,Anak Muda/Backpacker
+136,Nusantara,47,119000,2.4,2,Wisatawan Reguler
+137,Nusantara,25,207000,2.3,2,Anak Muda/Backpacker
+138,Nusantara,17,835000,3.8,1,Wisatawan Premium
+139,Nusantara,31,487000,5.4,5,Keluarga/Rombongan
+140,Nusantara,40,201000,1.7,4,Wisatawan Reguler
+141,Nusantara,18,112000,3.4,3,Anak Muda/Backpacker
+142,Nusantara,16,243000,2.2,6,Keluarga/Rombongan
+143,Nusantara,41,326000,2.9,6,Keluarga/Rombongan
+144,Nusantara,20,361000,2.7,3,Anak Muda/Backpacker
+145,Nusantara,36,247000,3.2,1,Anak Muda/Backpacker
+146,Nusantara,31,215000,1.8,1,Anak Muda/Backpacker
+147,Nusantara,37,201000,6.3,6,Keluarga/Rombongan
+148,Nusantara,40,673000,2.0,4,Wisatawan Reguler
+149,Nusantara,24,433000,3.2,2,Anak Muda/Backpacker
+150,Nusantara,35,478000,1.8,3,Wisatawan Reguler
+151,Nusantara,31,215000,2.2,1,Anak Muda/Backpacker
+152,Nusantara,13,52000,2.7,4,Keluarga/Rombongan
+153,Nusantara,34,379000,2.0,3,Anak Muda/Backpacker
+154,Nusantara,39,313000,4.4,3,Wisatawan Reguler
+155,Nusantara,24,50000,3.3,4,Keluarga/Rombongan
+156,Nusantara,35,266000,2.0,3,Wisatawan Reguler
+157,Nusantara,23,535000,1.9,4,Keluarga/Rombongan
+158,Nusantara,41,264000,3.4,1,Wisatawan Reguler
+159,Nusantara,18,321000,2.5,2,Anak Muda/Backpacker
+160,Nusantara,26,134000,3.4,4,Keluarga/Rombongan
+161,Nusantara,26,745000,0.5,5,Keluarga/Rombongan
+162,Nusantara,20,905000,4.1,4,Wisatawan Premium
+163,Nusantara,29,316000,2.8,5,Keluarga/Rombongan
+164,Nusantara,14,136000,0.7,3,Anak Muda/Backpacker
+165,Nusantara,37,66000,5.3,3,Wisatawan Reguler
+166,Nusantara,41,147000,2.3,3,Wisatawan Reguler
+167,Nusantara,34,627000,4.6,2,Wisatawan Premium
+168,Nusantara,44,53000,5.1,3,Wisatawan Reguler
+169,Nusantara,54,267000,3.9,2,Wisatawan Reguler
+170,Nusantara,19,88000,2.9,5,Keluarga/Rombongan
+171,Nusantara,46,173000,3.4,5,Wisatawan Reguler
+172,Nusantara,13,332000,5.6,4,Keluarga/Rombongan
+173,Nusantara,8,466000,2.9,6,Keluarga/Rombongan
+174,Nusantara,35,487000,2.4,3,Wisatawan Reguler
+175,Nusantara,35,430000,3.0,3,Wisatawan Reguler
+176,Nusantara,13,696000,2.2,2,Anak Muda/Backpacker
+177,Mancanegara,37,852000,4.5,2,Wisatawan Premium
+178,Nusantara,8,678000,2.8,2,Anak Muda/Backpacker
+179,Nusantara,24,206000,4.9,3,Anak Muda/Backpacker
+180,Mancanegara,29,831000,4.2,2,Wisatawan Premium
+181,Nusantara,13,50000,1.6,2,Anak Muda/Backpacker
+182,Nusantara,20,50000,1.7,4,Keluarga/Rombongan
+183,Nusantara,32,274000,1.0,2,Anak Muda/Backpacker
+184,Mancanegara,46,1188000,3.5,2,Wisatawan Premium
+185,Nusantara,27,707000,0.7,3,Anak Muda/Backpacker
+186,Nusantara,11,211000,2.3,6,Keluarga/Rombongan
+187,Nusantara,38,453000,3.7,2,Wisatawan Reguler
+188,Nusantara,18,268000,5.8,1,Anak Muda/Backpacker
+189,Nusantara,32,80000,1.4,2,Anak Muda/Backpacker
+190,Nusantara,42,437000,3.7,2,Wisatawan Reguler
+191,Mancanegara,39,773000,4.1,1,Wisatawan Premium
+192,Nusantara,33,625000,2.8,2,Anak Muda/Backpacker
+193,Nusantara,11,126000,1.9,2,Anak Muda/Backpacker
+194,Nusantara,38,562000,3.4,6,Keluarga/Rombongan
+195,Nusantara,31,335000,3.2,4,Keluarga/Rombongan
+196,Nusantara,40,152000,2.3,1,Wisatawan Reguler
+197,Nusantara,37,396000,1.6,2,Anak Muda/Backpacker
+198,Nusantara,8,321000,3.4,2,Anak Muda/Backpacker
+199,Nusantara,41,365000,1.3,6,Keluarga/Rombongan
+200,Nusantara,46,390000,4.9,2,Wisatawan Reguler
+201,Nusantara,18,650000,3.7,2,Anak Muda/Backpacker
+202,Nusantara,33,50000,3.9,2,Wisatawan Reguler
+203,Nusantara,23,281000,2.0,3,Anak Muda/Backpacker
+204,Nusantara,48,396000,3.0,2,Wisatawan Reguler
+205,Nusantara,19,316000,0.6,2,Anak Muda/Backpacker
+206,Nusantara,31,50000,3.8,2,Anak Muda/Backpacker
+207,Nusantara,38,377000,2.4,3,Wisatawan Reguler
+208,Nusantara,25,125000,2.6,3,Anak Muda/Backpacker
+209,Mancanegara,20,1306000,0.7,2,Wisatawan Premium
+210,Nusantara,32,434000,4.5,3,Wisatawan Reguler
+211,Nusantara,33,50000,5.5,3,Wisatawan Reguler
+212,Nusantara,35,381000,2.4,2,Anak Muda/Backpacker
+213,Nusantara,29,226000,2.1,6,Keluarga/Rombongan
+214,Nusantara,26,474000,3.1,4,Keluarga/Rombongan
+215,Nusantara,26,201000,3.6,1,Anak Muda/Backpacker
+216,Nusantara,9,409000,1.9,2,Anak Muda/Backpacker
+217,Nusantara,13,123000,5.2,1,Anak Muda/Backpacker
+218,Nusantara,23,110000,4.1,2,Anak Muda/Backpacker
+219,Nusantara,25,137000,2.4,3,Anak Muda/Backpacker
+220,Nusantara,28,483000,0.5,3,Anak Muda/Backpacker
+221,Nusantara,46,320000,4.3,3,Wisatawan Reguler
+222,Mancanegara,28,435000,2.9,1,Anak Muda/Backpacker
+223,Nusantara,35,50000,0.5,4,Keluarga/Rombongan
+224,Nusantara,17,136000,3.0,5,Keluarga/Rombongan
+225,Nusantara,32,533000,2.1,1,Anak Muda/Backpacker
+226,Nusantara,26,258000,3.1,1,Anak Muda/Backpacker
+227,Nusantara,40,149000,2.7,3,Wisatawan Reguler
+228,Nusantara,8,495000,2.1,1,Anak Muda/Backpacker
+229,Nusantara,29,684000,2.6,2,Anak Muda/Backpacker
+230,Nusantara,35,343000,4.1,2,Wisatawan Reguler
+231,Nusantara,22,348000,2.7,6,Keluarga/Rombongan
+232,Nusantara,17,194000,1.1,6,Keluarga/Rombongan
+233,Nusantara,36,82000,3.0,1,Anak Muda/Backpacker
+234,Nusantara,44,758000,1.8,1,Wisatawan Reguler
+235,Nusantara,51,523000,2.8,1,Wisatawan Reguler
+236,Mancanegara,46,855000,4.1,1,Wisatawan Premium
+237,Nusantara,27,332000,4.0,1,Anak Muda/Backpacker
+238,Nusantara,40,293000,2.1,2,Wisatawan Reguler
+239,Nusantara,12,269000,2.9,2,Anak Muda/Backpacker
+240,Nusantara,36,584000,3.3,2,Wisatawan Reguler
+241,Nusantara,30,332000,1.2,3,Anak Muda/Backpacker
+242,Nusantara,35,415000,2.2,2,Anak Muda/Backpacker
+243,Nusantara,8,240000,4.4,5,Keluarga/Rombongan
+244,Nusantara,51,189000,3.0,5,Wisatawan Reguler
+245,Mancanegara,35,995000,6.4,2,Wisatawan Premium
+246,Nusantara,22,422000,2.2,6,Keluarga/Rombongan
+247,Nusantara,11,629000,3.2,3,Anak Muda/Backpacker
+248,Nusantara,8,127000,4.3,5,Keluarga/Rombongan
+249,Nusantara,29,250000,1.8,2,Anak Muda/Backpacker
+250,Nusantara,58,588000,0.7,4,Wisatawan Reguler
+251,Nusantara,29,319000,6.9,2,Wisatawan Reguler
+252,Nusantara,38,330000,3.1,2,Wisatawan Reguler
+253,Nusantara,37,391000,3.7,2,Wisatawan Reguler
+254,Nusantara,31,113000,2.2,2,Anak Muda/Backpacker
+255,Nusantara,24,157000,1.5,2,Anak Muda/Backpacker
+256,Nusantara,11,145000,2.5,3,Anak Muda/Backpacker
+257,Nusantara,40,228000,2.4,2,Wisatawan Reguler
+258,Nusantara,20,551000,4.1,2,Anak Muda/Backpacker
+259,Nusantara,8,580000,3.5,2,Anak Muda/Backpacker
+260,Nusantara,31,279000,3.5,5,Keluarga/Rombongan
+261,Nusantara,9,230000,5.7,5,Keluarga/Rombongan
+262,Nusantara,19,392000,2.0,5,Keluarga/Rombongan
+263,Nusantara,21,476000,4.1,2,Anak Muda/Backpacker
+264,Nusantara,72,525000,3.4,4,Wisatawan Reguler
+265,Nusantara,49,646000,4.9,2,Wisatawan Reguler
+266,Nusantara,36,100000,1.1,5,Keluarga/Rombongan
+267,Nusantara,42,422000,3.7,3,Wisatawan Reguler
+268,Nusantara,10,50000,4.0,3,Anak Muda/Backpacker
+269,Nusantara,44,215000,3.8,4,Wisatawan Reguler
+270,Nusantara,32,243000,2.4,4,Keluarga/Rombongan
+271,Nusantara,35,146000,4.2,2,Wisatawan Reguler
+272,Nusantara,18,446000,4.2,3,Anak Muda/Backpacker
+273,Nusantara,34,779000,3.1,3,Wisatawan Premium
+274,Nusantara,29,445000,3.5,6,Keluarga/Rombongan
+275,Nusantara,43,550000,5.0,3,Wisatawan Reguler
+276,Nusantara,26,580000,3.9,5,Keluarga/Rombongan
+277,Nusantara,36,297000,3.0,5,Keluarga/Rombongan
+278,Nusantara,47,50000,3.3,5,Wisatawan Reguler
+279,Nusantara,21,175000,3.0,3,Anak Muda/Backpacker
+280,Nusantara,19,427000,3.7,2,Anak Muda/Backpacker
+281,Nusantara,34,642000,4.4,1,Wisatawan Premium
+282,Nusantara,42,388000,4.5,5,Keluarga/Rombongan
+283,Nusantara,32,50000,2.9,1,Anak Muda/Backpacker
+284,Nusantara,49,423000,3.0,2,Wisatawan Reguler
+285,Nusantara,43,177000,3.0,3,Wisatawan Reguler
+286,Nusantara,29,251000,2.8,2,Anak Muda/Backpacker
+287,Nusantara,55,270000,3.4,2,Wisatawan Reguler
+288,Nusantara,54,597000,5.3,2,Wisatawan Reguler
+289,Nusantara,22,344000,4.2,4,Keluarga/Rombongan
+290,Nusantara,48,271000,2.7,5,Wisatawan Reguler
+291,Nusantara,21,206000,3.5,2,Anak Muda/Backpacker
+292,Nusantara,14,281000,1.8,2,Anak Muda/Backpacker
+293,Nusantara,12,50000,1.9,2,Anak Muda/Backpacker
+294,Nusantara,36,548000,0.7,5,Keluarga/Rombongan
+295,Nusantara,40,85000,3.0,2,Wisatawan Reguler
+296,Nusantara,9,336000,1.6,3,Anak Muda/Backpacker
+297,Nusantara,47,231000,4.2,6,Keluarga/Rombongan
+298,Nusantara,38,507000,2.7,1,Wisatawan Reguler
+299,Nusantara,14,297000,2.9,2,Anak Muda/Backpacker
+300,Nusantara,21,348000,4.3,3,Anak Muda/Backpacker
+301,Nusantara,34,129000,4.3,4,Keluarga/Rombongan
+302,Nusantara,22,316000,3.4,1,Anak Muda/Backpacker
+303,Nusantara,13,465000,2.9,6,Keluarga/Rombongan
+304,Nusantara,9,324000,4.7,3,Anak Muda/Backpacker
+305,Nusantara,19,655000,1.7,3,Anak Muda/Backpacker
+306,Nusantara,8,566000,3.8,5,Keluarga/Rombongan
+307,Nusantara,28,133000,2.8,6,Keluarga/Rombongan
+308,Nusantara,40,603000,3.5,1,Wisatawan Reguler
+309,Nusantara,24,418000,2.5,1,Anak Muda/Backpacker
+310,Mancanegara,26,1190000,5.7,2,Wisatawan Premium
+311,Nusantara,23,333000,4.8,3,Anak Muda/Backpacker
+312,Nusantara,55,200000,1.7,2,Wisatawan Reguler
+313,Nusantara,8,292000,2.3,4,Keluarga/Rombongan
+314,Nusantara,22,439000,3.9,2,Anak Muda/Backpacker
+315,Nusantara,8,128000,2.0,2,Anak Muda/Backpacker
+316,Nusantara,23,103000,3.2,5,Keluarga/Rombongan
+317,Nusantara,30,50000,2.2,3,Anak Muda/Backpacker
+318,Nusantara,31,594000,4.1,3,Wisatawan Reguler
+319,Nusantara,38,181000,4.1,2,Wisatawan Reguler
+320,Nusantara,36,370000,2.7,2,Wisatawan Reguler
+321,Nusantara,38,322000,3.2,4,Wisatawan Reguler
+322,Mancanegara,26,251000,5.3,2,Anak Muda/Backpacker
+323,Nusantara,35,441000,1.4,4,Keluarga/Rombongan
+324,Nusantara,52,513000,3.4,3,Wisatawan Reguler
+325,Nusantara,28,434000,2.2,4,Keluarga/Rombongan
+326,Nusantara,33,421000,2.2,5,Keluarga/Rombongan
+327,Nusantara,35,791000,3.6,5,Keluarga/Rombongan
+328,Nusantara,37,578000,1.4,4,Keluarga/Rombongan
+329,Nusantara,41,266000,1.0,1,Wisatawan Reguler
+330,Nusantara,29,405000,2.4,4,Keluarga/Rombongan
+331,Nusantara,35,421000,5.0,1,Wisatawan Reguler
+332,Nusantara,32,226000,4.0,5,Keluarga/Rombongan
+333,Nusantara,31,362000,4.2,5,Keluarga/Rombongan
+334,Mancanegara,40,918000,3.5,3,Wisatawan Premium
+335,Nusantara,52,578000,3.8,6,Wisatawan Reguler
+336,Nusantara,14,290000,3.1,5,Keluarga/Rombongan
+337,Nusantara,42,202000,2.1,6,Keluarga/Rombongan
+338,Nusantara,25,310000,2.9,4,Keluarga/Rombongan
+339,Nusantara,63,365000,3.9,2,Wisatawan Reguler
+340,Mancanegara,50,1113000,0.5,1,Wisatawan Premium
+341,Mancanegara,17,1481000,0.6,2,Wisatawan Premium
+342,Nusantara,8,413000,4.5,1,Anak Muda/Backpacker
+343,Nusantara,25,50000,3.9,6,Keluarga/Rombongan
+344,Nusantara,8,50000,1.9,4,Keluarga/Rombongan
+345,Nusantara,35,65000,4.0,5,Keluarga/Rombongan
+346,Nusantara,28,50000,2.6,4,Keluarga/Rombongan
+347,Nusantara,35,375000,2.7,3,Wisatawan Reguler
+348,Nusantara,29,389000,2.8,4,Keluarga/Rombongan
+349,Nusantara,23,401000,3.0,3,Anak Muda/Backpacker
+350,Nusantara,23,50000,3.5,5,Keluarga/Rombongan
+351,Mancanegara,30,1605000,4.0,2,Wisatawan Premium
+352,Mancanegara,17,1486000,6.4,1,Wisatawan Premium
+353,Nusantara,54,265000,2.7,4,Wisatawan Reguler
+354,Nusantara,59,376000,2.5,1,Wisatawan Reguler
+355,Nusantara,26,542000,3.8,3,Anak Muda/Backpacker
+356,Nusantara,33,517000,3.6,5,Keluarga/Rombongan
+357,Nusantara,41,50000,3.5,6,Keluarga/Rombongan
+358,Nusantara,27,329000,2.4,5,Keluarga/Rombongan
+359,Nusantara,32,1011000,3.0,4,Wisatawan Premium
+360,Nusantara,8,229000,4.5,5,Keluarga/Rombongan
+361,Nusantara,30,584000,3.1,2,Anak Muda/Backpacker
+362,Nusantara,36,452000,0.7,4,Keluarga/Rombongan
+363,Nusantara,45,438000,3.8,2,Wisatawan Reguler
+364,Nusantara,8,52000,2.0,2,Anak Muda/Backpacker
+365,Nusantara,34,537000,4.5,3,Wisatawan Reguler
+366,Nusantara,19,295000,3.4,1,Anak Muda/Backpacker
+367,Nusantara,37,220000,5.5,1,Wisatawan Reguler
+368,Nusantara,24,636000,2.9,4,Keluarga/Rombongan
+369,Nusantara,38,320000,4.4,1,Wisatawan Reguler
+370,Nusantara,32,362000,4.7,5,Keluarga/Rombongan
+371,Nusantara,10,111000,2.3,1,Anak Muda/Backpacker
+372,Nusantara,37,161000,2.1,5,Keluarga/Rombongan
+373,Nusantara,30,248000,4.5,2,Anak Muda/Backpacker
+374,Nusantara,60,368000,2.0,3,Wisatawan Reguler
+375,Nusantara,12,460000,4.5,2,Anak Muda/Backpacker
+376,Nusantara,17,302000,2.3,4,Keluarga/Rombongan
+377,Nusantara,36,436000,4.1,3,Wisatawan Reguler
+378,Nusantara,34,280000,3.6,1,Anak Muda/Backpacker
+379,Nusantara,13,357000,2.7,3,Anak Muda/Backpacker
+380,Nusantara,43,798000,2.5,2,Wisatawan Premium
+381,Nusantara,33,367000,1.9,3,Anak Muda/Backpacker
+382,Nusantara,42,187000,3.0,2,Wisatawan Reguler
+383,Nusantara,26,328000,3.6,5,Keluarga/Rombongan
+384,Nusantara,43,598000,3.7,3,Wisatawan Reguler
+385,Nusantara,44,450000,1.1,6,Keluarga/Rombongan
+386,Nusantara,40,326000,4.5,5,Keluarga/Rombongan
+387,Nusantara,46,138000,3.6,1,Wisatawan Reguler
+388,Nusantara,26,575000,3.6,5,Keluarga/Rombongan
+389,Nusantara,62,363000,3.0,1,Wisatawan Reguler
+390,Nusantara,23,210000,4.7,6,Keluarga/Rombongan
+391,Nusantara,25,321000,2.9,5,Keluarga/Rombongan
+392,Nusantara,35,695000,4.2,2,Wisatawan Premium
+393,Nusantara,52,700000,4.5,5,Wisatawan Reguler
+394,Nusantara,37,1422000,3.6,3,Wisatawan Premium
+395,Nusantara,28,355000,5.2,2,Anak Muda/Backpacker
+396,Nusantara,19,754000,4.8,2,Wisatawan Premium
+397,Nusantara,28,428000,3.4,5,Keluarga/Rombongan
+398,Mancanegara,41,883000,4.2,1,Wisatawan Premium
+399,Nusantara,14,97000,1.8,2,Anak Muda/Backpacker
+400,Nusantara,38,362000,3.7,5,Keluarga/Rombongan
+401,Nusantara,30,50000,1.5,5,Keluarga/Rombongan
+402,Nusantara,33,443000,0.6,1,Anak Muda/Backpacker
+403,Nusantara,8,557000,0.6,4,Keluarga/Rombongan
+404,Nusantara,44,924000,0.5,6,Keluarga/Rombongan
+405,Nusantara,22,409000,2.7,2,Anak Muda/Backpacker
+406,Nusantara,40,62000,4.6,3,Wisatawan Reguler
+407,Nusantara,51,318000,5.5,4,Wisatawan Reguler
+408,Nusantara,29,352000,5.0,3,Wisatawan Reguler
+409,Nusantara,27,321000,4.7,1,Anak Muda/Backpacker
+410,Nusantara,23,228000,1.2,1,Anak Muda/Backpacker
+411,Nusantara,27,460000,0.5,2,Anak Muda/Backpacker
+412,Nusantara,24,363000,2.4,2,Anak Muda/Backpacker
+413,Nusantara,33,272000,1.7,2,Anak Muda/Backpacker
+414,Nusantara,51,368000,1.2,4,Wisatawan Reguler
+415,Nusantara,41,442000,0.5,5,Keluarga/Rombongan
+416,Nusantara,12,295000,3.5,1,Anak Muda/Backpacker
+417,Nusantara,40,339000,1.9,4,Wisatawan Reguler
+418,Nusantara,10,527000,2.8,4,Keluarga/Rombongan
+419,Nusantara,28,444000,1.3,3,Anak Muda/Backpacker
+420,Nusantara,22,488000,0.5,4,Keluarga/Rombongan
+421,Nusantara,49,402000,2.6,3,Wisatawan Reguler
+422,Nusantara,37,181000,4.0,4,Wisatawan Reguler
+423,Nusantara,13,81000,4.0,2,Anak Muda/Backpacker
+424,Nusantara,23,484000,2.8,5,Keluarga/Rombongan
+425,Nusantara,14,698000,2.9,3,Anak Muda/Backpacker
+426,Nusantara,38,231000,1.6,3,Wisatawan Reguler
+427,Nusantara,23,169000,3.2,4,Keluarga/Rombongan
+428,Nusantara,36,634000,3.5,3,Wisatawan Reguler
+429,Mancanegara,23,662000,3.0,1,Anak Muda/Backpacker
+430,Nusantara,34,345000,0.5,3,Anak Muda/Backpacker
+431,Nusantara,57,62000,1.9,3,Wisatawan Reguler
+432,Mancanegara,24,626000,2.6,1,Anak Muda/Backpacker
+433,Nusantara,54,454000,3.3,2,Wisatawan Reguler
+434,Mancanegara,41,1316000,5.9,3,Wisatawan Premium
+435,Nusantara,29,270000,2.1,3,Anak Muda/Backpacker
+436,Nusantara,34,362000,2.7,1,Anak Muda/Backpacker
+437,Nusantara,21,279000,2.7,1,Anak Muda/Backpacker
+438,Nusantara,36,971000,1.3,5,Keluarga/Rombongan
+439,Nusantara,56,1124000,4.2,1,Wisatawan Premium
+440,Nusantara,40,421000,4.7,4,Wisatawan Reguler
+441,Nusantara,32,495000,1.1,3,Anak Muda/Backpacker
+442,Nusantara,16,50000,2.8,4,Keluarga/Rombongan
+443,Nusantara,35,693000,2.9,5,Keluarga/Rombongan
+444,Nusantara,23,205000,0.5,2,Anak Muda/Backpacker
+445,Nusantara,26,211000,2.0,1,Anak Muda/Backpacker
+446,Nusantara,53,717000,0.8,2,Wisatawan Reguler
+447,Nusantara,43,383000,2.2,3,Wisatawan Reguler
+448,Nusantara,51,431000,3.9,2,Wisatawan Reguler
+449,Nusantara,57,575000,0.6,2,Wisatawan Reguler
+450,Mancanegara,55,1061000,3.4,2,Wisatawan Premium
+451,Nusantara,16,337000,4.1,2,Anak Muda/Backpacker
+452,Nusantara,43,61000,3.3,5,Keluarga/Rombongan
+453,Nusantara,27,298000,4.1,4,Keluarga/Rombongan
+454,Nusantara,37,289000,2.4,4,Keluarga/Rombongan
+455,Nusantara,37,191000,3.2,3,Wisatawan Reguler
+456,Mancanegara,38,916000,4.4,3,Wisatawan Premium
+457,Nusantara,20,520000,2.2,4,Keluarga/Rombongan
+458,Nusantara,22,554000,4.3,2,Anak Muda/Backpacker
+459,Nusantara,26,328000,2.1,3,Anak Muda/Backpacker
+460,Nusantara,49,272000,3.0,2,Wisatawan Reguler
+461,Nusantara,26,324000,4.2,2,Anak Muda/Backpacker
+462,Nusantara,30,490000,2.9,4,Keluarga/Rombongan
+463,Nusantara,27,298000,1.3,5,Keluarga/Rombongan
+464,Nusantara,45,324000,2.4,2,Wisatawan Reguler
+465,Nusantara,46,380000,2.4,2,Wisatawan Reguler
+466,Nusantara,39,516000,2.3,2,Wisatawan Reguler
+467,Mancanegara,23,984000,2.9,1,Wisatawan Premium
+468,Nusantara,36,270000,2.2,1,Anak Muda/Backpacker
+469,Nusantara,36,539000,2.9,3,Wisatawan Reguler
+470,Nusantara,8,429000,7.0,3,Anak Muda/Backpacker
+471,Nusantara,40,634000,4.3,3,Wisatawan Reguler
+472,Nusantara,63,445000,1.5,2,Wisatawan Reguler
+473,Nusantara,46,153000,3.1,2,Wisatawan Reguler
+474,Nusantara,49,349000,2.3,4,Wisatawan Reguler
+475,Nusantara,14,351000,4.3,2,Anak Muda/Backpacker
+476,Nusantara,21,286000,1.6,5,Keluarga/Rombongan
+477,Nusantara,9,718000,0.7,3,Anak Muda/Backpacker
+478,Nusantara,11,435000,4.6,1,Anak Muda/Backpacker
+479,Nusantara,37,656000,5.5,4,Wisatawan Premium
+480,Nusantara,18,511000,1.2,5,Keluarga/Rombongan
+481,Mancanegara,30,1072000,8.1,1,Wisatawan Premium
+482,Nusantara,43,374000,4.9,1,Wisatawan Reguler
+483,Nusantara,8,50000,0.6,6,Keluarga/Rombongan
+484,Nusantara,46,336000,2.7,1,Wisatawan Reguler
+485,Nusantara,20,148000,4.5,5,Keluarga/Rombongan
+486,Nusantara,38,332000,3.5,3,Wisatawan Reguler
+487,Nusantara,22,618000,2.8,6,Keluarga/Rombongan
+488,Nusantara,45,174000,4.4,6,Keluarga/Rombongan
+489,Nusantara,27,336000,2.3,2,Anak Muda/Backpacker
+490,Nusantara,17,156000,5.1,2,Anak Muda/Backpacker
+491,Nusantara,24,353000,2.1,5,Keluarga/Rombongan
+492,Nusantara,39,798000,2.9,5,Keluarga/Rombongan
+493,Nusantara,15,425000,5.7,2,Anak Muda/Backpacker
+494,Nusantara,23,408000,2.9,5,Keluarga/Rombongan
+495,Nusantara,30,684000,2.7,3,Anak Muda/Backpacker
+496,Nusantara,17,464000,4.4,3,Anak Muda/Backpacker
+497,Nusantara,12,296000,4.1,3,Anak Muda/Backpacker
+498,Nusantara,15,210000,5.3,4,Keluarga/Rombongan
+499,Nusantara,26,50000,1.7,4,Keluarga/Rombongan
+500,Nusantara,55,312000,3.0,6,Wisatawan Reguler
+501,Nusantara,33,321000,4.9,3,Wisatawan Reguler
+502,Nusantara,46,476000,1.8,3,Wisatawan Reguler
+503,Nusantara,34,368000,4.2,1,Wisatawan Reguler
+504,Nusantara,48,443000,3.2,4,Wisatawan Reguler
+505,Nusantara,30,648000,5.1,1,Wisatawan Premium
+506,Nusantara,49,478000,3.4,5,Wisatawan Reguler
+507,Nusantara,30,207000,3.2,5,Keluarga/Rombongan
+508,Nusantara,42,568000,4.3,4,Wisatawan Reguler
+509,Nusantara,31,101000,3.9,2,Anak Muda/Backpacker
+510,Nusantara,49,462000,3.3,1,Wisatawan Reguler
+511,Nusantara,8,169000,2.9,1,Anak Muda/Backpacker
+512,Nusantara,27,290000,2.1,4,Keluarga/Rombongan
+513,Nusantara,39,226000,2.9,3,Wisatawan Reguler
+514,Nusantara,20,517000,2.5,2,Anak Muda/Backpacker
+515,Mancanegara,37,329000,4.4,2,Wisatawan Reguler
+516,Nusantara,59,561000,4.9,3,Wisatawan Reguler
+517,Nusantara,32,510000,2.3,2,Anak Muda/Backpacker
+518,Nusantara,35,209000,2.1,4,Keluarga/Rombongan
+519,Nusantara,8,61000,1.5,3,Anak Muda/Backpacker
+520,Nusantara,33,527000,4.0,3,Wisatawan Reguler
+521,Nusantara,33,533000,4.2,2,Wisatawan Reguler
+522,Nusantara,8,276000,2.6,2,Anak Muda/Backpacker
+523,Mancanegara,20,1446000,2.9,1,Wisatawan Premium
+524,Nusantara,26,50000,3.8,2,Anak Muda/Backpacker
+525,Nusantara,24,323000,3.0,5,Keluarga/Rombongan
+526,Nusantara,18,331000,1.6,3,Anak Muda/Backpacker
+527,Nusantara,21,622000,3.8,3,Anak Muda/Backpacker
+528,Nusantara,30,50000,3.6,3,Anak Muda/Backpacker
+529,Mancanegara,43,1366000,3.1,1,Wisatawan Premium
+530,Nusantara,21,562000,4.9,3,Anak Muda/Backpacker
+531,Nusantara,29,438000,0.7,4,Keluarga/Rombongan
+532,Nusantara,8,247000,3.2,2,Anak Muda/Backpacker
+533,Nusantara,25,486000,3.4,5,Keluarga/Rombongan
+534,Nusantara,35,648000,4.0,4,Wisatawan Reguler
+535,Mancanegara,30,902000,4.3,2,Wisatawan Premium
+536,Nusantara,41,273000,3.8,3,Wisatawan Reguler
+537,Nusantara,13,303000,2.9,3,Anak Muda/Backpacker
+538,Nusantara,8,130000,2.9,3,Anak Muda/Backpacker
+539,Mancanegara,42,1007000,4.5,1,Wisatawan Premium
+540,Nusantara,28,128000,4.8,4,Keluarga/Rombongan
+541,Nusantara,29,424000,2.7,2,Anak Muda/Backpacker
+542,Nusantara,34,264000,2.4,3,Wisatawan Reguler
+543,Nusantara,28,270000,3.3,6,Keluarga/Rombongan
+544,Nusantara,37,285000,2.3,2,Wisatawan Reguler
+545,Nusantara,30,185000,3.1,2,Anak Muda/Backpacker
+546,Mancanegara,45,1696000,3.3,1,Wisatawan Premium
+547,Nusantara,25,290000,4.4,4,Keluarga/Rombongan
+548,Nusantara,62,50000,2.9,6,Wisatawan Reguler
+549,Nusantara,25,480000,2.9,6,Keluarga/Rombongan
+550,Nusantara,37,111000,0.9,2,Anak Muda/Backpacker
+551,Nusantara,28,256000,3.7,6,Keluarga/Rombongan
+552,Nusantara,10,74000,2.5,2,Anak Muda/Backpacker
+553,Nusantara,41,129000,4.9,1,Wisatawan Reguler
+554,Nusantara,36,102000,3.8,3,Wisatawan Reguler
+555,Mancanegara,33,826000,4.0,2,Wisatawan Premium
+556,Nusantara,53,85000,5.1,2,Wisatawan Reguler
+557,Nusantara,24,266000,4.0,1,Anak Muda/Backpacker
+558,Nusantara,25,364000,2.0,6,Keluarga/Rombongan
+559,Nusantara,24,376000,0.5,4,Keluarga/Rombongan
+560,Nusantara,45,222000,1.2,2,Wisatawan Reguler
+561,Nusantara,44,290000,5.4,6,Keluarga/Rombongan
+562,Nusantara,29,269000,1.2,3,Anak Muda/Backpacker
+563,Nusantara,53,516000,2.2,3,Wisatawan Reguler
+564,Nusantara,49,186000,4.9,4,Wisatawan Reguler
+565,Nusantara,37,391000,2.6,4,Keluarga/Rombongan
+566,Nusantara,25,459000,2.8,2,Anak Muda/Backpacker
+567,Nusantara,29,420000,2.4,6,Keluarga/Rombongan
+568,Nusantara,50,494000,2.5,4,Wisatawan Reguler
+569,Nusantara,25,213000,5.4,2,Anak Muda/Backpacker
+570,Nusantara,12,426000,5.7,3,Anak Muda/Backpacker
+571,Nusantara,15,530000,2.0,5,Keluarga/Rombongan
+572,Nusantara,50,544000,3.0,4,Wisatawan Reguler
+573,Nusantara,25,126000,0.7,5,Keluarga/Rombongan
+574,Nusantara,22,468000,2.5,1,Anak Muda/Backpacker
+575,Nusantara,31,685000,2.5,5,Keluarga/Rombongan
+576,Nusantara,50,242000,4.4,1,Wisatawan Reguler
+577,Nusantara,39,246000,4.4,6,Keluarga/Rombongan
+578,Nusantara,25,395000,2.4,4,Keluarga/Rombongan
+579,Nusantara,33,338000,2.3,1,Anak Muda/Backpacker
+580,Nusantara,22,306000,1.7,5,Keluarga/Rombongan
+581,Nusantara,34,547000,0.5,4,Keluarga/Rombongan
+582,Nusantara,12,286000,3.3,3,Anak Muda/Backpacker
+583,Nusantara,35,333000,3.5,1,Anak Muda/Backpacker
+584,Nusantara,29,658000,2.0,6,Keluarga/Rombongan
+585,Nusantara,26,447000,2.6,6,Keluarga/Rombongan
+586,Mancanegara,50,1386000,7.1,1,Wisatawan Premium
+587,Nusantara,25,332000,1.7,2,Anak Muda/Backpacker
+588,Nusantara,36,328000,1.3,4,Keluarga/Rombongan
+589,Nusantara,26,419000,2.2,1,Anak Muda/Backpacker
+590,Nusantara,11,531000,2.9,2,Anak Muda/Backpacker
+591,Nusantara,28,106000,4.0,3,Anak Muda/Backpacker
+592,Nusantara,30,352000,0.8,2,Anak Muda/Backpacker
+593,Nusantara,25,288000,3.2,2,Anak Muda/Backpacker
+594,Nusantara,30,514000,1.6,6,Keluarga/Rombongan
+595,Nusantara,42,313000,1.9,2,Wisatawan Reguler
+596,Nusantara,14,139000,1.1,6,Keluarga/Rombongan
+597,Nusantara,20,416000,1.9,5,Keluarga/Rombongan
+598,Nusantara,31,340000,6.0,2,Wisatawan Reguler
+599,Nusantara,39,726000,0.9,5,Keluarga/Rombongan
+600,Nusantara,25,268000,1.3,2,Anak Muda/Backpacker
+601,Nusantara,27,523000,3.0,3,Anak Muda/Backpacker
+602,Nusantara,27,190000,3.3,3,Anak Muda/Backpacker
+603,Nusantara,32,365000,4.9,4,Keluarga/Rombongan
+604,Nusantara,23,294000,2.9,4,Keluarga/Rombongan
+605,Nusantara,23,397000,3.2,6,Keluarga/Rombongan
+606,Nusantara,40,586000,4.0,3,Wisatawan Reguler
+607,Nusantara,42,461000,2.7,2,Wisatawan Reguler
+608,Nusantara,38,197000,2.8,2,Wisatawan Reguler
+609,Nusantara,27,414000,4.9,4,Keluarga/Rombongan
+610,Nusantara,14,774000,4.4,4,Wisatawan Premium
+611,Mancanegara,23,885000,6.5,3,Wisatawan Premium
+612,Nusantara,37,694000,0.9,6,Keluarga/Rombongan
+613,Nusantara,24,104000,1.6,3,Anak Muda/Backpacker
+614,Nusantara,40,207000,1.4,2,Wisatawan Reguler
+615,Nusantara,26,336000,3.9,4,Keluarga/Rombongan
+616,Nusantara,16,344000,3.6,6,Keluarga/Rombongan
+617,Nusantara,21,292000,2.0,4,Keluarga/Rombongan
+618,Nusantara,9,268000,2.8,2,Anak Muda/Backpacker
+619,Nusantara,25,257000,3.2,3,Anak Muda/Backpacker
+620,Nusantara,36,181000,3.1,5,Keluarga/Rombongan
+621,Nusantara,22,472000,3.1,6,Keluarga/Rombongan
+622,Nusantara,33,281000,3.7,2,Wisatawan Reguler
+623,Nusantara,31,255000,2.4,4,Keluarga/Rombongan
+624,Nusantara,19,533000,1.3,2,Anak Muda/Backpacker
+625,Nusantara,8,703000,2.4,2,Anak Muda/Backpacker
+626,Mancanegara,44,1070000,5.9,1,Wisatawan Premium
+627,Nusantara,37,693000,4.2,3,Wisatawan Premium
+628,Nusantara,23,607000,3.0,3,Anak Muda/Backpacker
+629,Nusantara,38,283000,5.1,5,Keluarga/Rombongan
+630,Nusantara,8,314000,3.5,5,Keluarga/Rombongan
+631,Nusantara,25,339000,4.5,4,Keluarga/Rombongan
+632,Nusantara,26,161000,3.4,4,Keluarga/Rombongan
+633,Nusantara,28,492000,4.1,1,Anak Muda/Backpacker
+634,Nusantara,22,485000,2.9,6,Keluarga/Rombongan
+635,Nusantara,41,229000,3.4,2,Wisatawan Reguler
+636,Nusantara,29,298000,3.5,4,Keluarga/Rombongan
+637,Nusantara,37,521000,2.8,2,Wisatawan Reguler
+638,Nusantara,34,438000,3.7,3,Wisatawan Reguler
+639,Nusantara,45,364000,1.1,2,Wisatawan Reguler
+640,Nusantara,15,263000,1.2,5,Keluarga/Rombongan
+641,Nusantara,9,395000,2.9,3,Anak Muda/Backpacker
+642,Nusantara,20,187000,2.3,1,Anak Muda/Backpacker
+643,Nusantara,28,252000,2.5,4,Keluarga/Rombongan
+644,Nusantara,23,939000,3.5,3,Wisatawan Premium
+645,Nusantara,18,498000,2.7,6,Keluarga/Rombongan
+646,Nusantara,37,510000,3.6,2,Wisatawan Reguler
+647,Nusantara,46,355000,5.3,4,Wisatawan Reguler
+648,Nusantara,33,355000,1.4,2,Anak Muda/Backpacker
+649,Nusantara,25,392000,3.0,1,Anak Muda/Backpacker
+650,Nusantara,32,77000,5.3,2,Wisatawan Reguler
+651,Nusantara,26,240000,5.0,3,Anak Muda/Backpacker
+652,Nusantara,29,445000,3.1,2,Anak Muda/Backpacker
+653,Nusantara,24,377000,3.3,5,Keluarga/Rombongan
+654,Nusantara,39,162000,2.3,6,Keluarga/Rombongan
+655,Nusantara,43,151000,2.1,5,Keluarga/Rombongan
+656,Nusantara,28,143000,4.1,3,Anak Muda/Backpacker
+657,Nusantara,37,344000,2.3,1,Anak Muda/Backpacker
+658,Mancanegara,44,751000,4.6,1,Wisatawan Premium
+659,Nusantara,32,253000,1.8,4,Keluarga/Rombongan
+660,Mancanegara,32,952000,3.3,3,Wisatawan Premium
+661,Nusantara,38,318000,3.7,3,Wisatawan Reguler
+662,Nusantara,31,96000,3.7,3,Anak Muda/Backpacker
+663,Nusantara,26,527000,1.5,4,Keluarga/Rombongan
+664,Nusantara,45,638000,3.1,3,Wisatawan Reguler
+665,Nusantara,44,156000,3.5,3,Wisatawan Reguler
+666,Nusantara,36,87000,3.6,4,Keluarga/Rombongan
+667,Nusantara,17,472000,1.7,2,Anak Muda/Backpacker
+668,Nusantara,52,197000,4.8,6,Wisatawan Reguler
+669,Nusantara,45,539000,2.5,1,Wisatawan Reguler
+670,Nusantara,23,444000,5.4,2,Anak Muda/Backpacker
+671,Nusantara,39,60000,3.6,4,Wisatawan Reguler
+672,Nusantara,58,658000,2.0,3,Wisatawan Reguler
+673,Nusantara,46,338000,1.0,2,Wisatawan Reguler
+674,Nusantara,50,218000,4.4,3,Wisatawan Reguler
+675,Nusantara,27,402000,1.9,2,Anak Muda/Backpacker
+676,Nusantara,27,339000,3.1,4,Keluarga/Rombongan
+677,Nusantara,23,726000,2.9,2,Anak Muda/Backpacker
+678,Nusantara,21,278000,1.9,2,Anak Muda/Backpacker
+679,Nusantara,32,241000,3.0,4,Keluarga/Rombongan
+680,Nusantara,18,279000,0.5,6,Keluarga/Rombongan
+681,Nusantara,41,574000,4.8,3,Wisatawan Reguler
+682,Nusantara,17,542000,3.1,5,Keluarga/Rombongan
+683,Nusantara,56,301000,4.7,3,Wisatawan Reguler
+684,Nusantara,24,139000,1.4,5,Keluarga/Rombongan
+685,Nusantara,31,433000,0.6,1,Anak Muda/Backpacker
+686,Nusantara,37,445000,4.8,3,Wisatawan Reguler
+687,Nusantara,31,367000,1.7,3,Anak Muda/Backpacker
+688,Nusantara,13,454000,2.3,3,Anak Muda/Backpacker
+689,Mancanegara,50,966000,4.6,2,Wisatawan Premium
+690,Nusantara,48,450000,3.9,2,Wisatawan Reguler
+691,Nusantara,19,292000,2.1,2,Anak Muda/Backpacker
+692,Nusantara,12,283000,2.9,1,Anak Muda/Backpacker
+693,Nusantara,24,532000,2.8,6,Keluarga/Rombongan
+694,Nusantara,12,506000,1.4,5,Keluarga/Rombongan
+695,Nusantara,13,333000,3.7,5,Keluarga/Rombongan
+696,Nusantara,30,364000,5.0,4,Keluarga/Rombongan
+697,Mancanegara,67,890000,1.9,2,Wisatawan Reguler
+698,Nusantara,33,480000,1.8,3,Anak Muda/Backpacker
+699,Nusantara,8,86000,2.7,3,Anak Muda/Backpacker
+700,Nusantara,14,370000,2.8,2,Anak Muda/Backpacker
+701,Nusantara,33,62000,3.6,3,Wisatawan Reguler
+702,Nusantara,44,197000,4.8,4,Wisatawan Reguler
+703,Nusantara,17,50000,4.4,2,Anak Muda/Backpacker
+704,Nusantara,45,171000,2.4,1,Wisatawan Reguler
+705,Nusantara,29,531000,3.3,3,Anak Muda/Backpacker
+706,Nusantara,30,50000,1.6,3,Anak Muda/Backpacker
+707,Nusantara,26,393000,4.9,4,Keluarga/Rombongan
+708,Nusantara,29,395000,2.8,2,Anak Muda/Backpacker
+709,Nusantara,32,412000,2.5,2,Anak Muda/Backpacker
+710,Nusantara,40,366000,3.5,3,Wisatawan Reguler
+711,Nusantara,46,448000,1.7,2,Wisatawan Reguler
+712,Mancanegara,30,1297000,4.3,2,Wisatawan Premium
+713,Nusantara,25,393000,3.6,3,Anak Muda/Backpacker
+714,Nusantara,28,84000,2.7,6,Keluarga/Rombongan
+715,Nusantara,16,609000,2.6,1,Anak Muda/Backpacker
+716,Nusantara,8,976000,0.5,3,Anak Muda/Backpacker
+717,Nusantara,33,196000,0.6,3,Anak Muda/Backpacker
+718,Nusantara,20,509000,1.4,2,Anak Muda/Backpacker
+719,Nusantara,42,305000,4.0,3,Wisatawan Reguler
+720,Nusantara,10,50000,3.5,3,Anak Muda/Backpacker
+721,Nusantara,23,606000,2.4,1,Anak Muda/Backpacker
+722,Nusantara,52,271000,2.2,2,Wisatawan Reguler
+723,Nusantara,35,414000,7.1,3,Wisatawan Reguler
+724,Nusantara,27,150000,2.5,4,Keluarga/Rombongan
+725,Nusantara,12,625000,3.4,3,Anak Muda/Backpacker
+726,Nusantara,36,381000,3.9,3,Wisatawan Reguler
+727,Nusantara,40,360000,2.7,3,Wisatawan Reguler
+728,Nusantara,35,407000,2.2,5,Keluarga/Rombongan
+729,Nusantara,24,60000,2.2,5,Keluarga/Rombongan
+730,Nusantara,37,50000,3.8,3,Wisatawan Reguler
+731,Nusantara,30,294000,2.9,1,Anak Muda/Backpacker
+732,Nusantara,30,531000,4.2,1,Anak Muda/Backpacker
+733,Mancanegara,48,829000,5.5,1,Wisatawan Premium
+734,Nusantara,56,153000,4.5,4,Wisatawan Reguler
+735,Nusantara,29,89000,3.0,6,Keluarga/Rombongan
+736,Nusantara,42,377000,1.1,4,Wisatawan Reguler
+737,Nusantara,23,468000,2.8,4,Keluarga/Rombongan
+738,Nusantara,30,315000,2.5,2,Anak Muda/Backpacker
+739,Nusantara,10,204000,4.7,4,Keluarga/Rombongan
+740,Mancanegara,51,1227000,4.1,1,Wisatawan Premium
+741,Nusantara,19,331000,3.4,2,Anak Muda/Backpacker
+742,Nusantara,26,520000,0.6,4,Keluarga/Rombongan
+743,Nusantara,42,322000,5.3,2,Wisatawan Reguler
+744,Nusantara,33,264000,4.1,6,Keluarga/Rombongan
+745,Nusantara,36,557000,0.5,2,Anak Muda/Backpacker
+746,Nusantara,8,50000,1.0,5,Keluarga/Rombongan
+747,Nusantara,38,228000,1.6,2,Wisatawan Reguler
+748,Nusantara,33,184000,4.2,3,Wisatawan Reguler
+749,Nusantara,23,529000,2.8,5,Keluarga/Rombongan
+750,Nusantara,58,628000,4.6,4,Wisatawan Reguler
+751,Nusantara,13,292000,2.2,3,Anak Muda/Backpacker
+752,Nusantara,26,428000,2.8,1,Anak Muda/Backpacker
+753,Nusantara,10,375000,3.7,6,Keluarga/Rombongan
+754,Nusantara,33,243000,1.5,4,Keluarga/Rombongan
+755,Nusantara,42,217000,4.5,4,Wisatawan Reguler
+756,Nusantara,23,289000,0.5,2,Anak Muda/Backpacker
+757,Nusantara,25,655000,1.5,6,Keluarga/Rombongan
+758,Nusantara,23,521000,4.9,4,Keluarga/Rombongan
+759,Nusantara,15,572000,4.5,3,Anak Muda/Backpacker
+760,Nusantara,13,362000,3.7,5,Keluarga/Rombongan
+761,Nusantara,51,290000,4.9,6,Wisatawan Reguler
+762,Nusantara,26,306000,1.8,3,Anak Muda/Backpacker
+763,Nusantara,17,530000,2.4,1,Anak Muda/Backpacker
+764,Nusantara,22,435000,0.5,2,Anak Muda/Backpacker
+765,Nusantara,27,488000,3.8,2,Anak Muda/Backpacker
+766,Nusantara,21,364000,0.5,2,Anak Muda/Backpacker
+767,Nusantara,26,427000,3.3,4,Keluarga/Rombongan
+768,Nusantara,32,154000,2.2,4,Keluarga/Rombongan
+769,Mancanegara,36,1163000,2.5,1,Wisatawan Premium
+770,Nusantara,46,230000,2.7,5,Wisatawan Reguler
+771,Nusantara,16,802000,1.6,4,Keluarga/Rombongan
+772,Nusantara,33,295000,2.8,5,Keluarga/Rombongan
+773,Nusantara,58,289000,3.8,3,Wisatawan Reguler
+774,Nusantara,24,50000,2.8,2,Anak Muda/Backpacker
+775,Nusantara,14,223000,1.8,1,Anak Muda/Backpacker
+776,Nusantara,37,509000,2.8,3,Wisatawan Reguler
+777,Nusantara,41,215000,3.5,2,Wisatawan Reguler
+778,Nusantara,18,150000,3.9,5,Keluarga/Rombongan
+779,Mancanegara,43,1144000,5.2,1,Wisatawan Premium
+780,Nusantara,32,624000,1.6,4,Keluarga/Rombongan
+781,Nusantara,28,543000,2.4,2,Anak Muda/Backpacker
+782,Nusantara,34,432000,4.5,4,Keluarga/Rombongan
+783,Nusantara,46,381000,2.7,1,Wisatawan Reguler
+784,Nusantara,28,191000,4.2,5,Keluarga/Rombongan
+785,Nusantara,35,53000,3.8,6,Keluarga/Rombongan
+786,Nusantara,58,50000,2.5,4,Wisatawan Reguler
+787,Nusantara,30,287000,4.3,6,Keluarga/Rombongan
+788,Nusantara,17,263000,1.4,5,Keluarga/Rombongan
+789,Mancanegara,27,1268000,4.4,3,Wisatawan Premium
+790,Nusantara,30,226000,3.0,6,Keluarga/Rombongan
+791,Nusantara,37,180000,4.0,6,Keluarga/Rombongan
+792,Nusantara,31,611000,1.5,6,Keluarga/Rombongan
+793,Nusantara,12,74000,3.8,1,Anak Muda/Backpacker
+794,Nusantara,25,220000,5.1,1,Anak Muda/Backpacker
+795,Nusantara,40,290000,5.7,1,Wisatawan Reguler
+796,Nusantara,44,234000,2.0,6,Keluarga/Rombongan
+797,Nusantara,12,219000,0.5,4,Keluarga/Rombongan
+798,Nusantara,8,127000,2.4,2,Anak Muda/Backpacker
+799,Nusantara,38,750000,3.0,6,Keluarga/Rombongan
+800,Nusantara,8,265000,0.9,3,Anak Muda/Backpacker
+801,Nusantara,8,651000,2.3,3,Anak Muda/Backpacker
+802,Nusantara,21,532000,2.0,4,Keluarga/Rombongan
+803,Nusantara,38,472000,2.9,3,Wisatawan Reguler
+804,Mancanegara,38,933000,2.5,1,Wisatawan Premium
+805,Nusantara,25,566000,1.1,3,Anak Muda/Backpacker
+806,Nusantara,34,257000,0.8,3,Anak Muda/Backpacker
+807,Nusantara,39,293000,0.5,6,Keluarga/Rombongan
+808,Nusantara,16,594000,1.8,3,Anak Muda/Backpacker
+809,Nusantara,19,625000,3.1,4,Keluarga/Rombongan
+810,Nusantara,39,622000,2.8,6,Keluarga/Rombongan
+811,Nusantara,40,420000,1.6,5,Keluarga/Rombongan
+812,Nusantara,19,396000,3.2,2,Anak Muda/Backpacker
+813,Nusantara,29,262000,3.2,6,Keluarga/Rombongan
+814,Nusantara,34,69000,2.2,4,Keluarga/Rombongan
+815,Nusantara,13,409000,3.3,3,Anak Muda/Backpacker
+816,Nusantara,27,555000,2.4,1,Anak Muda/Backpacker
+817,Nusantara,31,183000,2.8,3,Anak Muda/Backpacker
+818,Nusantara,8,357000,1.4,3,Anak Muda/Backpacker
+819,Nusantara,38,543000,5.0,1,Wisatawan Reguler
+820,Nusantara,11,468000,2.4,2,Anak Muda/Backpacker
+821,Nusantara,42,499000,3.3,2,Wisatawan Reguler
+822,Nusantara,34,430000,3.3,2,Wisatawan Reguler
+823,Nusantara,28,74000,3.4,1,Anak Muda/Backpacker
+824,Nusantara,32,470000,0.5,1,Anak Muda/Backpacker
+825,Nusantara,8,149000,4.4,2,Anak Muda/Backpacker
+826,Nusantara,41,370000,3.7,3,Wisatawan Reguler
+827,Nusantara,22,564000,5.0,2,Anak Muda/Backpacker
+828,Nusantara,18,566000,3.7,5,Keluarga/Rombongan
+829,Nusantara,36,129000,3.8,2,Wisatawan Reguler
+830,Nusantara,39,74000,3.3,6,Keluarga/Rombongan
+831,Nusantara,29,592000,3.8,4,Keluarga/Rombongan
+832,Nusantara,17,556000,1.4,3,Anak Muda/Backpacker
+833,Nusantara,43,444000,3.6,6,Keluarga/Rombongan
+834,Nusantara,74,458000,3.1,4,Wisatawan Reguler
+835,Nusantara,27,231000,3.0,2,Anak Muda/Backpacker
+836,Nusantara,28,106000,4.7,4,Keluarga/Rombongan
+837,Mancanegara,44,1318000,1.1,3,Wisatawan Premium
+838,Nusantara,40,235000,1.9,2,Wisatawan Reguler
+839,Nusantara,37,253000,1.2,3,Wisatawan Reguler
+840,Nusantara,23,183000,4.8,2,Anak Muda/Backpacker
+841,Nusantara,47,489000,2.1,2,Wisatawan Reguler
+842,Nusantara,13,152000,3.8,4,Keluarga/Rombongan
+843,Nusantara,39,414000,5.0,2,Wisatawan Reguler
+844,Nusantara,36,511000,1.3,3,Wisatawan Reguler
+845,Nusantara,27,412000,3.8,5,Keluarga/Rombongan
+846,Nusantara,20,533000,3.5,5,Keluarga/Rombongan
+847,Nusantara,8,337000,2.7,5,Keluarga/Rombongan
+848,Nusantara,15,461000,5.8,1,Anak Muda/Backpacker
+849,Nusantara,15,78000,2.5,3,Anak Muda/Backpacker
+850,Nusantara,26,311000,3.6,4,Keluarga/Rombongan
+851,Nusantara,28,294000,5.4,3,Wisatawan Reguler
+852,Nusantara,35,431000,2.8,6,Keluarga/Rombongan
+853,Nusantara,16,452000,3.3,3,Anak Muda/Backpacker
+854,Nusantara,37,227000,4.4,3,Wisatawan Reguler
+855,Nusantara,13,139000,3.1,2,Anak Muda/Backpacker
+856,Nusantara,36,178000,4.7,2,Wisatawan Reguler
+857,Nusantara,31,160000,4.6,3,Wisatawan Reguler
+858,Nusantara,38,144000,1.3,6,Keluarga/Rombongan
+859,Nusantara,16,485000,3.7,5,Keluarga/Rombongan
+860,Nusantara,18,659000,4.2,5,Keluarga/Rombongan
+861,Nusantara,12,206000,3.1,1,Anak Muda/Backpacker
+862,Nusantara,33,344000,2.8,3,Wisatawan Reguler
+863,Nusantara,33,406000,3.3,2,Anak Muda/Backpacker
+864,Nusantara,35,602000,3.2,3,Wisatawan Reguler
+865,Mancanegara,23,1412000,4.8,3,Wisatawan Premium
+866,Nusantara,23,573000,2.7,4,Keluarga/Rombongan
+867,Nusantara,20,366000,3.4,5,Keluarga/Rombongan
+868,Nusantara,29,354000,3.0,3,Anak Muda/Backpacker
+869,Nusantara,15,267000,3.9,1,Anak Muda/Backpacker
+870,Nusantara,66,444000,4.5,2,Wisatawan Reguler
+871,Nusantara,26,462000,3.5,3,Anak Muda/Backpacker
+872,Nusantara,25,297000,3.9,5,Keluarga/Rombongan
+873,Nusantara,40,210000,3.6,5,Keluarga/Rombongan
+874,Mancanegara,31,1678000,5.3,2,Wisatawan Premium
+875,Nusantara,23,249000,4.4,4,Keluarga/Rombongan
+876,Nusantara,34,72000,3.7,5,Keluarga/Rombongan
+877,Nusantara,23,332000,1.3,3,Anak Muda/Backpacker
+878,Nusantara,20,218000,3.6,1,Anak Muda/Backpacker
+879,Nusantara,56,428000,3.9,2,Wisatawan Reguler
+880,Nusantara,39,396000,3.7,4,Wisatawan Reguler
+881,Nusantara,41,110000,5.9,1,Wisatawan Reguler
+882,Nusantara,47,314000,4.5,1,Wisatawan Reguler
+883,Nusantara,50,539000,3.0,4,Wisatawan Reguler
+884,Nusantara,8,505000,0.9,4,Keluarga/Rombongan
+885,Nusantara,11,374000,2.6,4,Keluarga/Rombongan
+886,Nusantara,20,50000,0.5,5,Keluarga/Rombongan
+887,Nusantara,31,178000,2.6,3,Anak Muda/Backpacker
+888,Nusantara,33,328000,2.3,5,Keluarga/Rombongan
+889,Nusantara,17,414000,2.4,2,Anak Muda/Backpacker
+890,Mancanegara,34,2925000,2.0,2,Wisatawan Premium
+891,Nusantara,8,312000,4.9,3,Anak Muda/Backpacker
+892,Nusantara,34,364000,5.0,3,Wisatawan Reguler
+893,Nusantara,25,193000,2.7,3,Anak Muda/Backpacker
+894,Nusantara,25,206000,3.6,6,Keluarga/Rombongan
+895,Nusantara,24,544000,2.5,2,Anak Muda/Backpacker
+896,Nusantara,40,350000,0.8,1,Anak Muda/Backpacker
+897,Nusantara,40,458000,2.0,4,Wisatawan Reguler
+898,Nusantara,26,503000,2.8,2,Anak Muda/Backpacker
+899,Nusantara,34,261000,3.3,5,Keluarga/Rombongan
+900,Nusantara,37,339000,3.2,1,Wisatawan Reguler
+901,Nusantara,31,370000,2.1,1,Anak Muda/Backpacker
+902,Nusantara,41,469000,1.6,2,Wisatawan Reguler
+903,Nusantara,17,577000,4.9,4,Keluarga/Rombongan
+904,Nusantara,40,588000,3.9,2,Wisatawan Reguler
+905,Nusantara,44,236000,1.7,3,Wisatawan Reguler
+906,Nusantara,34,468000,2.3,1,Anak Muda/Backpacker
+907,Nusantara,23,357000,1.3,5,Keluarga/Rombongan
+908,Nusantara,38,184000,1.5,1,Anak Muda/Backpacker
+909,Nusantara,35,235000,3.4,4,Keluarga/Rombongan
+910,Nusantara,9,368000,5.7,2,Anak Muda/Backpacker
+911,Nusantara,27,348000,3.3,5,Keluarga/Rombongan
+912,Nusantara,47,308000,2.5,5,Wisatawan Reguler
+913,Nusantara,34,710000,3.6,1,Wisatawan Premium
+914,Mancanegara,33,1305000,7.3,1,Wisatawan Premium
+915,Nusantara,30,369000,2.0,3,Anak Muda/Backpacker
+916,Nusantara,31,485000,1.1,1,Anak Muda/Backpacker
+917,Nusantara,25,271000,2.2,5,Keluarga/Rombongan
+918,Nusantara,8,331000,3.1,6,Keluarga/Rombongan
+919,Mancanegara,26,978000,3.9,1,Wisatawan Premium
+920,Nusantara,29,788000,2.7,2,Wisatawan Premium
+921,Nusantara,40,384000,3.3,1,Wisatawan Reguler
+922,Nusantara,34,705000,4.6,3,Wisatawan Premium
+923,Nusantara,19,282000,4.2,4,Keluarga/Rombongan
+924,Nusantara,24,734000,3.1,2,Anak Muda/Backpacker
+925,Nusantara,33,273000,4.2,4,Keluarga/Rombongan
+926,Nusantara,25,499000,2.8,3,Anak Muda/Backpacker
+927,Nusantara,44,247000,3.3,1,Wisatawan Reguler
+928,Nusantara,32,336000,1.7,2,Anak Muda/Backpacker
+929,Nusantara,36,50000,1.7,4,Keluarga/Rombongan
+930,Nusantara,8,336000,5.1,2,Anak Muda/Backpacker
+931,Nusantara,34,147000,1.4,5,Keluarga/Rombongan
+932,Nusantara,38,198000,3.9,4,Wisatawan Reguler
+933,Nusantara,19,344000,2.7,2,Anak Muda/Backpacker
+934,Nusantara,30,959000,3.2,3,Wisatawan Premium
+935,Nusantara,23,319000,4.5,6,Keluarga/Rombongan
+936,Nusantara,13,266000,1.8,5,Keluarga/Rombongan
+937,Nusantara,23,261000,3.1,3,Anak Muda/Backpacker
+938,Nusantara,8,341000,3.0,4,Keluarga/Rombongan
+939,Nusantara,28,481000,1.6,3,Anak Muda/Backpacker
+940,Nusantara,15,296000,4.8,4,Keluarga/Rombongan
+941,Nusantara,20,524000,2.2,2,Anak Muda/Backpacker
+942,Nusantara,39,376000,2.0,5,Keluarga/Rombongan
+943,Nusantara,22,50000,3.6,2,Anak Muda/Backpacker
+944,Nusantara,37,246000,2.7,5,Keluarga/Rombongan
+945,Nusantara,30,101000,1.4,3,Anak Muda/Backpacker
+946,Nusantara,10,448000,3.9,1,Anak Muda/Backpacker
+947,Nusantara,32,980000,3.8,5,Wisatawan Premium
+948,Nusantara,37,254000,3.0,4,Keluarga/Rombongan
+949,Nusantara,13,1218000,4.5,4,Wisatawan Premium
+950,Nusantara,38,600000,1.2,5,Keluarga/Rombongan
+951,Nusantara,48,325000,6.0,3,Wisatawan Reguler
+952,Nusantara,23,261000,3.8,2,Anak Muda/Backpacker
+953,Nusantara,28,247000,4.1,6,Keluarga/Rombongan
+954,Nusantara,26,552000,1.2,2,Anak Muda/Backpacker
+955,Nusantara,30,552000,2.2,3,Anak Muda/Backpacker
+956,Nusantara,37,242000,2.3,4,Keluarga/Rombongan
+957,Nusantara,45,347000,2.0,3,Wisatawan Reguler
+958,Mancanegara,52,1443000,4.6,1,Wisatawan Premium
+959,Nusantara,35,270000,4.2,5,Keluarga/Rombongan
+960,Nusantara,21,389000,1.5,6,Keluarga/Rombongan
+961,Nusantara,42,382000,2.8,5,Keluarga/Rombongan
+962,Nusantara,40,606000,2.3,2,Wisatawan Reguler
+963,Nusantara,30,50000,1.3,3,Anak Muda/Backpacker
+964,Nusantara,48,398000,3.0,4,Wisatawan Reguler
+965,Nusantara,30,695000,2.1,3,Anak Muda/Backpacker
+966,Nusantara,31,555000,2.6,3,Anak Muda/Backpacker
+967,Nusantara,31,532000,2.1,2,Anak Muda/Backpacker
+968,Nusantara,36,354000,2.3,4,Keluarga/Rombongan
+969,Mancanegara,47,913000,2.4,2,Wisatawan Premium
+970,Nusantara,38,117000,3.4,3,Wisatawan Reguler
+971,Nusantara,36,359000,0.5,3,Anak Muda/Backpacker
+972,Nusantara,51,642000,1.2,4,Wisatawan Reguler
+973,Nusantara,50,517000,3.5,1,Wisatawan Reguler
+974,Nusantara,46,544000,3.6,1,Wisatawan Reguler
+975,Nusantara,41,295000,2.5,6,Keluarga/Rombongan
+976,Nusantara,20,281000,3.5,5,Keluarga/Rombongan
+977,Nusantara,54,408000,3.7,4,Wisatawan Reguler
+978,Nusantara,29,98000,2.8,1,Anak Muda/Backpacker
+979,Nusantara,35,279000,2.9,3,Wisatawan Reguler
+980,Nusantara,33,459000,0.7,1,Anak Muda/Backpacker
+981,Mancanegara,35,596000,6.5,1,Wisatawan Premium
+982,Nusantara,32,253000,1.0,3,Anak Muda/Backpacker
+983,Nusantara,17,224000,4.0,5,Keluarga/Rombongan
+984,Nusantara,28,50000,3.5,5,Keluarga/Rombongan
+985,Mancanegara,41,587000,3.8,1,Wisatawan Reguler
+986,Nusantara,15,504000,2.4,2,Anak Muda/Backpacker
+987,Nusantara,36,259000,1.5,4,Keluarga/Rombongan
+988,Nusantara,48,495000,2.3,2,Wisatawan Reguler
+989,Nusantara,49,50000,3.7,1,Wisatawan Reguler
+990,Nusantara,33,80000,2.4,3,Anak Muda/Backpacker
+991,Nusantara,29,142000,5.0,4,Keluarga/Rombongan
+992,Nusantara,28,228000,5.3,2,Anak Muda/Backpacker
+993,Nusantara,39,101000,3.9,4,Wisatawan Reguler
+994,Nusantara,42,570000,2.9,6,Keluarga/Rombongan
+995,Nusantara,10,66000,3.7,5,Keluarga/Rombongan
+996,Nusantara,43,50000,2.4,4,Wisatawan Reguler
+997,Nusantara,10,94000,3.7,6,Keluarga/Rombongan
+998,Nusantara,37,429000,2.7,1,Wisatawan Reguler
+999,Nusantara,38,495000,3.4,4,Wisatawan Reguler
+1000,Nusantara,30,241000,2.6,3,Anak Muda/Backpacker
+1001,Nusantara,12,146000,2.6,4,Keluarga/Rombongan
+1002,Nusantara,9,580000,4.8,2,Anak Muda/Backpacker
+1003,Nusantara,29,538000,5.1,6,Keluarga/Rombongan
+1004,Nusantara,8,262000,2.5,2,Anak Muda/Backpacker
+1005,Nusantara,42,80000,4.1,3,Wisatawan Reguler
+1006,Nusantara,8,902000,2.8,4,Keluarga/Rombongan
+1007,Nusantara,29,50000,5.5,3,Wisatawan Reguler
+1008,Nusantara,26,397000,1.5,3,Anak Muda/Backpacker
+1009,Nusantara,29,114000,1.5,4,Keluarga/Rombongan
+1010,Nusantara,33,50000,2.2,3,Anak Muda/Backpacker
+1011,Nusantara,8,368000,3.5,2,Anak Muda/Backpacker
+1012,Nusantara,8,146000,1.6,3,Anak Muda/Backpacker
+1013,Mancanegara,31,1451000,4.5,1,Wisatawan Premium
+1014,Nusantara,9,596000,3.1,2,Anak Muda/Backpacker
+1015,Nusantara,31,118000,4.5,6,Keluarga/Rombongan
+1016,Nusantara,22,50000,0.8,2,Anak Muda/Backpacker
+1017,Nusantara,25,451000,4.9,5,Keluarga/Rombongan
+1018,Nusantara,31,214000,2.3,4,Keluarga/Rombongan
+1019,Nusantara,58,411000,4.5,4,Wisatawan Reguler
+1020,Nusantara,21,403000,3.9,1,Anak Muda/Backpacker
+1021,Nusantara,61,594000,4.5,3,Wisatawan Reguler
+1022,Nusantara,11,584000,1.7,4,Keluarga/Rombongan
+1023,Nusantara,46,117000,2.3,5,Keluarga/Rombongan
+1024,Nusantara,41,966000,3.5,4,Wisatawan Premium
+1025,Mancanegara,32,670000,5.2,3,Wisatawan Premium
+1026,Nusantara,56,194000,2.8,6,Wisatawan Reguler
+1027,Nusantara,47,409000,4.4,1,Wisatawan Reguler
+1028,Nusantara,42,610000,0.8,3,Wisatawan Reguler
+1029,Nusantara,8,421000,4.4,3,Anak Muda/Backpacker
+1030,Nusantara,16,234000,2.4,4,Keluarga/Rombongan
+1031,Nusantara,26,278000,5.4,6,Keluarga/Rombongan
+1032,Mancanegara,30,785000,2.1,1,Wisatawan Premium
+1033,Nusantara,32,529000,0.7,6,Keluarga/Rombongan
+1034,Nusantara,27,529000,2.4,2,Anak Muda/Backpacker
+1035,Nusantara,36,189000,3.2,2,Wisatawan Reguler
+1036,Nusantara,37,77000,3.2,2,Wisatawan Reguler
+1037,Nusantara,41,418000,2.6,1,Wisatawan Reguler
+1038,Nusantara,13,50000,2.9,4,Keluarga/Rombongan
+1039,Nusantara,8,210000,3.6,3,Anak Muda/Backpacker
+1040,Nusantara,23,324000,3.8,2,Anak Muda/Backpacker
+1041,Nusantara,19,545000,3.8,4,Keluarga/Rombongan
+1042,Nusantara,29,143000,0.6,4,Keluarga/Rombongan
+1043,Nusantara,8,398000,4.4,1,Anak Muda/Backpacker
+1044,Nusantara,18,345000,3.3,4,Keluarga/Rombongan
+1045,Nusantara,16,408000,3.6,5,Keluarga/Rombongan
+1046,Nusantara,52,214000,4.7,3,Wisatawan Reguler
+1047,Nusantara,46,276000,5.2,2,Wisatawan Reguler
+1048,Mancanegara,32,1354000,5.8,1,Wisatawan Premium
+1049,Nusantara,33,236000,6.1,1,Wisatawan Reguler
+1050,Nusantara,45,262000,4.3,4,Wisatawan Reguler
+1051,Nusantara,44,620000,2.0,4,Wisatawan Reguler
+1052,Nusantara,22,280000,4.1,4,Keluarga/Rombongan
+1053,Nusantara,13,332000,0.6,4,Keluarga/Rombongan
+1054,Nusantara,51,731000,1.6,3,Wisatawan Reguler
+1055,Nusantara,26,664000,2.4,1,Anak Muda/Backpacker
+1056,Nusantara,45,50000,2.4,2,Wisatawan Reguler
+1057,Nusantara,41,552000,1.2,2,Wisatawan Reguler
+1058,Nusantara,47,358000,2.3,2,Wisatawan Reguler
+1059,Nusantara,33,160000,2.7,6,Keluarga/Rombongan
+1060,Nusantara,19,117000,2.5,3,Anak Muda/Backpacker
+1061,Nusantara,56,50000,3.6,2,Wisatawan Reguler
+1062,Nusantara,39,299000,3.2,2,Wisatawan Reguler
+1063,Nusantara,8,474000,3.0,1,Anak Muda/Backpacker
+1064,Nusantara,28,570000,7.2,2,Wisatawan Premium
+1065,Nusantara,38,757000,1.8,1,Wisatawan Premium
+1066,Nusantara,9,197000,3.7,4,Keluarga/Rombongan
+1067,Nusantara,12,765000,1.0,6,Keluarga/Rombongan
+1068,Nusantara,15,323000,2.9,3,Anak Muda/Backpacker
+1069,Nusantara,36,271000,4.4,5,Keluarga/Rombongan
+1070,Nusantara,8,298000,1.4,1,Anak Muda/Backpacker
+1071,Nusantara,8,591000,3.2,4,Keluarga/Rombongan
+1072,Nusantara,40,329000,2.1,2,Wisatawan Reguler
+1073,Nusantara,9,123000,3.5,2,Anak Muda/Backpacker
+1074,Nusantara,18,436000,2.9,3,Anak Muda/Backpacker
+1075,Nusantara,29,214000,3.1,1,Anak Muda/Backpacker
+1076,Nusantara,25,89000,3.1,1,Anak Muda/Backpacker
+1077,Mancanegara,33,1222000,4.8,3,Wisatawan Premium
+1078,Mancanegara,43,189000,5.6,1,Wisatawan Reguler
+1079,Nusantara,23,731000,5.2,3,Wisatawan Premium
+1080,Nusantara,8,359000,2.3,4,Keluarga/Rombongan
+1081,Nusantara,24,491000,0.5,4,Keluarga/Rombongan
+1082,Nusantara,25,386000,1.5,4,Keluarga/Rombongan
+1083,Nusantara,21,243000,2.8,1,Anak Muda/Backpacker
+1084,Nusantara,26,217000,5.1,5,Keluarga/Rombongan
+1085,Nusantara,32,140000,2.4,3,Anak Muda/Backpacker
+1086,Nusantara,35,236000,2.5,4,Keluarga/Rombongan
+1087,Nusantara,21,50000,0.9,2,Anak Muda/Backpacker
+1088,Nusantara,21,567000,4.0,3,Anak Muda/Backpacker
+1089,Nusantara,32,492000,3.5,6,Keluarga/Rombongan
+1090,Nusantara,56,376000,4.1,4,Wisatawan Reguler
+1091,Nusantara,31,496000,3.9,3,Wisatawan Reguler
+1092,Nusantara,35,318000,2.6,6,Keluarga/Rombongan
+1093,Nusantara,42,170000,3.2,2,Wisatawan Reguler
+1094,Nusantara,21,327000,1.9,4,Keluarga/Rombongan
+1095,Nusantara,39,84000,0.7,5,Keluarga/Rombongan
+1096,Nusantara,50,50000,1.7,4,Wisatawan Reguler
+1097,Nusantara,10,1455000,1.7,4,Wisatawan Premium
+1098,Nusantara,44,461000,3.6,4,Wisatawan Reguler
+1099,Nusantara,27,469000,1.5,3,Anak Muda/Backpacker
+1100,Mancanegara,36,597000,2.7,2,Wisatawan Reguler
+1101,Nusantara,25,149000,3.9,1,Anak Muda/Backpacker
+1102,Nusantara,25,514000,3.3,2,Anak Muda/Backpacker
+1103,Nusantara,15,93000,4.7,6,Keluarga/Rombongan
+1104,Nusantara,19,226000,1.9,6,Keluarga/Rombongan
+1105,Nusantara,26,715000,4.6,4,Wisatawan Premium
+1106,Nusantara,25,441000,2.5,6,Keluarga/Rombongan
+1107,Nusantara,33,354000,5.3,5,Keluarga/Rombongan
+1108,Nusantara,28,70000,2.0,4,Keluarga/Rombongan
+1109,Nusantara,17,361000,4.5,3,Anak Muda/Backpacker
+1110,Nusantara,13,258000,6.3,6,Keluarga/Rombongan
+1111,Nusantara,22,322000,3.2,6,Keluarga/Rombongan
+1112,Nusantara,18,153000,3.5,5,Keluarga/Rombongan
+1113,Nusantara,30,50000,3.1,1,Anak Muda/Backpacker
+1114,Nusantara,27,672000,4.4,3,Wisatawan Premium
+1115,Nusantara,20,104000,5.4,2,Anak Muda/Backpacker
+1116,Nusantara,26,297000,3.0,6,Keluarga/Rombongan
+1117,Nusantara,16,630000,2.6,2,Anak Muda/Backpacker
+1118,Nusantara,38,349000,3.1,3,Wisatawan Reguler
+1119,Nusantara,25,416000,3.8,5,Keluarga/Rombongan
+1120,Nusantara,29,493000,3.3,2,Anak Muda/Backpacker
+1121,Nusantara,17,50000,2.8,2,Anak Muda/Backpacker
+1122,Nusantara,38,765000,3.5,3,Wisatawan Premium
+1123,Nusantara,30,213000,2.3,1,Anak Muda/Backpacker
+1124,Nusantara,9,179000,2.4,5,Keluarga/Rombongan
+1125,Nusantara,65,244000,2.5,5,Wisatawan Reguler
+1126,Nusantara,28,253000,0.5,3,Anak Muda/Backpacker
+1127,Nusantara,47,331000,1.4,5,Keluarga/Rombongan
+1128,Nusantara,14,448000,2.7,2,Anak Muda/Backpacker
+1129,Mancanegara,33,823000,5.8,1,Wisatawan Premium
+1130,Nusantara,50,262000,4.7,2,Wisatawan Reguler
+1131,Nusantara,40,52000,3.7,4,Wisatawan Reguler
+1132,Nusantara,29,340000,3.7,6,Keluarga/Rombongan
+1133,Nusantara,36,325000,2.5,5,Keluarga/Rombongan
+1134,Nusantara,24,243000,0.8,3,Anak Muda/Backpacker
+1135,Nusantara,41,350000,4.2,2,Wisatawan Reguler
+1136,Nusantara,43,620000,2.8,2,Wisatawan Reguler
+1137,Nusantara,40,620000,4.7,2,Wisatawan Reguler
+1138,Nusantara,33,74000,3.4,5,Keluarga/Rombongan
+1139,Nusantara,31,417000,2.9,4,Keluarga/Rombongan
+1140,Nusantara,32,552000,5.4,4,Keluarga/Rombongan
+1141,Nusantara,32,331000,3.7,3,Wisatawan Reguler
+1142,Nusantara,23,124000,3.7,1,Anak Muda/Backpacker
+1143,Nusantara,23,423000,4.0,2,Anak Muda/Backpacker
+1144,Nusantara,13,507000,1.2,2,Anak Muda/Backpacker
+1145,Nusantara,51,467000,3.9,5,Wisatawan Reguler
+1146,Nusantara,24,487000,2.6,3,Anak Muda/Backpacker
+1147,Nusantara,32,279000,2.3,5,Keluarga/Rombongan
+1148,Nusantara,20,506000,3.8,2,Anak Muda/Backpacker
+1149,Nusantara,8,329000,6.8,4,Keluarga/Rombongan
+1150,Nusantara,36,465000,1.2,1,Anak Muda/Backpacker
+1151,Nusantara,29,334000,4.5,2,Anak Muda/Backpacker
+1152,Nusantara,34,50000,2.6,2,Anak Muda/Backpacker
+1153,Nusantara,44,445000,6.1,6,Keluarga/Rombongan
+1154,Nusantara,24,507000,2.9,1,Anak Muda/Backpacker
+1155,Nusantara,48,440000,3.0,2,Wisatawan Reguler
+1156,Nusantara,35,292000,2.1,5,Keluarga/Rombongan
+1157,Nusantara,41,101000,2.7,1,Wisatawan Reguler
+1158,Nusantara,8,313000,3.6,1,Anak Muda/Backpacker
+1159,Nusantara,19,50000,4.1,3,Anak Muda/Backpacker
+1160,Nusantara,28,558000,1.4,3,Anak Muda/Backpacker
+1161,Nusantara,31,104000,3.1,1,Anak Muda/Backpacker
+1162,Nusantara,67,238000,2.4,4,Wisatawan Reguler
+1163,Nusantara,45,108000,3.3,1,Wisatawan Reguler
+1164,Nusantara,9,433000,3.0,2,Anak Muda/Backpacker
+1165,Nusantara,39,449000,1.4,5,Keluarga/Rombongan
+1166,Nusantara,53,704000,3.7,2,Wisatawan Reguler
+1167,Nusantara,27,534000,4.2,2,Anak Muda/Backpacker
+1168,Nusantara,8,406000,0.6,4,Keluarga/Rombongan
+1169,Mancanegara,31,1152000,4.2,1,Wisatawan Premium
+1170,Nusantara,38,50000,0.6,3,Wisatawan Reguler
+1171,Nusantara,34,210000,5.5,4,Wisatawan Reguler
+1172,Mancanegara,38,1311000,5.3,1,Wisatawan Premium
+1173,Nusantara,8,50000,2.9,6,Keluarga/Rombongan
+1174,Nusantara,30,438000,1.4,4,Keluarga/Rombongan
+1175,Nusantara,35,50000,3.5,4,Keluarga/Rombongan
+1176,Nusantara,42,372000,0.9,4,Wisatawan Reguler
+1177,Nusantara,8,352000,3.7,6,Keluarga/Rombongan
+1178,Nusantara,30,279000,1.6,3,Anak Muda/Backpacker
+1179,Nusantara,19,346000,2.8,4,Keluarga/Rombongan
+1180,Nusantara,28,67000,2.5,1,Anak Muda/Backpacker
+1181,Nusantara,24,295000,2.4,2,Anak Muda/Backpacker
+1182,Nusantara,25,344000,3.7,5,Keluarga/Rombongan
+1183,Nusantara,8,430000,2.1,4,Keluarga/Rombongan
+1184,Nusantara,28,141000,3.0,6,Keluarga/Rombongan
+1185,Nusantara,23,434000,3.6,2,Anak Muda/Backpacker
+1186,Nusantara,36,188000,3.3,4,Keluarga/Rombongan
+1187,Nusantara,31,425000,3.8,2,Anak Muda/Backpacker
+1188,Nusantara,47,406000,1.4,5,Keluarga/Rombongan
+1189,Mancanegara,43,819000,5.7,3,Wisatawan Premium
+1190,Nusantara,8,320000,5.0,5,Keluarga/Rombongan
+1191,Nusantara,27,418000,1.0,2,Anak Muda/Backpacker
+1192,Nusantara,16,191000,3.0,2,Anak Muda/Backpacker
+1193,Nusantara,31,442000,5.5,3,Wisatawan Reguler
+1194,Nusantara,50,228000,1.3,3,Wisatawan Reguler
+1195,Nusantara,35,312000,1.1,1,Anak Muda/Backpacker
+1196,Mancanegara,22,1479000,4.0,3,Wisatawan Premium
+1197,Nusantara,36,149000,0.9,5,Keluarga/Rombongan
+1198,Nusantara,54,679000,5.6,3,Wisatawan Reguler
+1199,Nusantara,41,470000,2.5,3,Wisatawan Reguler
+1200,Nusantara,32,50000,3.8,5,Keluarga/Rombongan
+1201,Nusantara,33,363000,2.9,2,Anak Muda/Backpacker
+1202,Nusantara,11,435000,1.9,1,Anak Muda/Backpacker
+1203,Nusantara,34,312000,0.5,4,Keluarga/Rombongan
+1204,Nusantara,24,299000,4.4,3,Anak Muda/Backpacker
+1205,Nusantara,8,651000,3.8,1,Anak Muda/Backpacker
+1206,Nusantara,8,331000,2.6,1,Anak Muda/Backpacker
+1207,Nusantara,29,285000,3.7,4,Keluarga/Rombongan
+1208,Nusantara,43,563000,4.4,3,Wisatawan Reguler
+1209,Nusantara,28,389000,2.8,3,Anak Muda/Backpacker
+1210,Nusantara,13,556000,1.7,1,Anak Muda/Backpacker
+1211,Nusantara,42,477000,3.4,4,Wisatawan Reguler
+1212,Nusantara,36,50000,2.3,1,Anak Muda/Backpacker
+1213,Nusantara,51,318000,3.1,2,Wisatawan Reguler
+1214,Nusantara,32,496000,1.1,3,Anak Muda/Backpacker
+1215,Nusantara,31,601000,1.0,2,Anak Muda/Backpacker
+1216,Nusantara,41,294000,3.5,6,Keluarga/Rombongan
+1217,Nusantara,21,365000,4.2,4,Keluarga/Rombongan
+1218,Nusantara,27,407000,3.0,6,Keluarga/Rombongan
+1219,Nusantara,23,276000,0.9,2,Anak Muda/Backpacker
+1220,Nusantara,34,441000,3.7,2,Wisatawan Reguler
+1221,Nusantara,9,136000,2.1,2,Anak Muda/Backpacker
+1222,Nusantara,46,615000,3.7,6,Keluarga/Rombongan
+1223,Nusantara,9,525000,0.6,2,Anak Muda/Backpacker
+1224,Nusantara,29,295000,1.5,1,Anak Muda/Backpacker
+1225,Nusantara,30,176000,1.4,1,Anak Muda/Backpacker
+1226,Nusantara,34,182000,0.5,2,Anak Muda/Backpacker
+1227,Nusantara,18,457000,2.0,4,Keluarga/Rombongan
+1228,Nusantara,61,469000,3.2,1,Wisatawan Reguler
+1229,Nusantara,15,50000,5.2,5,Keluarga/Rombongan
+1230,Nusantara,32,50000,2.7,5,Keluarga/Rombongan
+1231,Nusantara,23,50000,4.8,1,Anak Muda/Backpacker
+1232,Nusantara,18,94000,2.8,3,Anak Muda/Backpacker
+1233,Nusantara,40,345000,4.4,6,Keluarga/Rombongan
+1234,Nusantara,23,163000,1.7,5,Keluarga/Rombongan
+1235,Nusantara,34,50000,3.2,5,Keluarga/Rombongan
+1236,Nusantara,38,756000,1.6,2,Wisatawan Reguler
+1237,Nusantara,19,198000,4.1,4,Keluarga/Rombongan
+1238,Nusantara,35,143000,2.5,2,Anak Muda/Backpacker
+1239,Nusantara,9,82000,2.2,3,Anak Muda/Backpacker
+1240,Nusantara,48,428000,2.9,1,Wisatawan Reguler
+1241,Nusantara,8,411000,1.7,2,Anak Muda/Backpacker
+1242,Nusantara,33,503000,4.1,1,Anak Muda/Backpacker
+1243,Nusantara,31,220000,2.7,4,Keluarga/Rombongan
+1244,Mancanegara,41,747000,5.9,2,Wisatawan Premium
+1245,Nusantara,33,521000,4.7,3,Wisatawan Reguler
+1246,Nusantara,42,163000,2.1,3,Wisatawan Reguler
+1247,Nusantara,41,152000,2.4,2,Wisatawan Reguler
+1248,Mancanegara,32,958000,4.4,1,Wisatawan Premium
+1249,Nusantara,44,50000,2.7,4,Wisatawan Reguler
+1250,Nusantara,11,238000,2.9,4,Keluarga/Rombongan
+1251,Nusantara,15,504000,4.2,4,Keluarga/Rombongan
+1252,Nusantara,25,829000,2.5,6,Keluarga/Rombongan
+1253,Nusantara,20,428000,4.1,2,Anak Muda/Backpacker
+1254,Nusantara,18,118000,4.3,1,Anak Muda/Backpacker
+1255,Nusantara,53,182000,2.7,3,Wisatawan Reguler
+1256,Nusantara,28,103000,0.9,5,Keluarga/Rombongan
+1257,Nusantara,34,241000,3.0,6,Keluarga/Rombongan
+1258,Nusantara,32,695000,3.0,5,Keluarga/Rombongan
+1259,Nusantara,26,410000,3.0,2,Anak Muda/Backpacker
+1260,Nusantara,33,586000,3.1,1,Anak Muda/Backpacker
+1261,Nusantara,33,179000,3.3,6,Keluarga/Rombongan
+1262,Nusantara,40,244000,2.7,4,Wisatawan Reguler
+1263,Nusantara,45,50000,3.0,2,Wisatawan Reguler
+1264,Nusantara,39,196000,2.5,5,Keluarga/Rombongan
+1265,Nusantara,37,400000,2.8,3,Wisatawan Reguler
+1266,Nusantara,20,71000,3.7,4,Keluarga/Rombongan
+1267,Nusantara,36,280000,3.7,3,Wisatawan Reguler
+1268,Nusantara,38,238000,2.4,2,Wisatawan Reguler
+1269,Nusantara,26,584000,5.3,5,Keluarga/Rombongan
+1270,Nusantara,27,523000,2.6,3,Anak Muda/Backpacker
+1271,Nusantara,25,570000,3.2,4,Keluarga/Rombongan
+1272,Mancanegara,33,851000,5.3,1,Wisatawan Premium
+1273,Nusantara,27,362000,3.8,6,Keluarga/Rombongan
+1274,Nusantara,20,285000,3.9,5,Keluarga/Rombongan
+1275,Nusantara,22,264000,4.0,6,Keluarga/Rombongan
+1276,Nusantara,12,419000,2.8,6,Keluarga/Rombongan
+1277,Nusantara,45,144000,1.9,2,Wisatawan Reguler
+1278,Nusantara,39,404000,3.0,3,Wisatawan Reguler
+1279,Mancanegara,49,1338000,2.8,2,Wisatawan Premium
+1280,Nusantara,20,299000,4.1,4,Keluarga/Rombongan
+1281,Nusantara,41,356000,2.3,5,Keluarga/Rombongan
+1282,Nusantara,29,76000,4.1,4,Keluarga/Rombongan
+1283,Nusantara,12,297000,2.1,1,Anak Muda/Backpacker
+1284,Nusantara,53,357000,2.0,3,Wisatawan Reguler
+1285,Nusantara,23,213000,2.7,4,Keluarga/Rombongan
+1286,Nusantara,43,630000,0.5,6,Keluarga/Rombongan
+1287,Nusantara,32,104000,5.2,5,Keluarga/Rombongan
+1288,Nusantara,51,327000,3.5,4,Wisatawan Reguler
+1289,Nusantara,22,735000,3.8,5,Keluarga/Rombongan
+1290,Nusantara,42,79000,1.0,1,Wisatawan Reguler
+1291,Nusantara,55,247000,2.1,6,Wisatawan Reguler
+1292,Nusantara,32,476000,4.2,5,Keluarga/Rombongan
+1293,Nusantara,21,429000,2.3,5,Keluarga/Rombongan
+1294,Nusantara,31,477000,1.0,5,Keluarga/Rombongan
+1295,Nusantara,11,255000,2.5,5,Keluarga/Rombongan
+1296,Nusantara,43,386000,2.3,4,Wisatawan Reguler
+1297,Nusantara,46,306000,0.9,6,Keluarga/Rombongan
+1298,Nusantara,8,662000,3.8,1,Anak Muda/Backpacker
+1299,Nusantara,43,124000,1.7,2,Wisatawan Reguler
+1300,Nusantara,38,551000,4.4,4,Wisatawan Reguler
+1301,Nusantara,21,50000,2.1,5,Keluarga/Rombongan
+1302,Mancanegara,25,828000,5.4,3,Wisatawan Premium
+1303,Mancanegara,22,719000,5.6,2,Wisatawan Premium
+1304,Nusantara,39,507000,3.0,5,Keluarga/Rombongan
+1305,Nusantara,27,285000,2.3,2,Anak Muda/Backpacker
+1306,Nusantara,43,577000,3.6,4,Wisatawan Reguler
+1307,Nusantara,36,812000,3.4,4,Wisatawan Premium
+1308,Nusantara,29,282000,3.4,3,Anak Muda/Backpacker
+1309,Nusantara,34,244000,2.6,6,Keluarga/Rombongan
+1310,Nusantara,23,509000,3.4,5,Keluarga/Rombongan
+1311,Nusantara,20,151000,5.2,2,Anak Muda/Backpacker
+1312,Nusantara,48,254000,3.6,3,Wisatawan Reguler
+1313,Nusantara,28,439000,2.4,5,Keluarga/Rombongan
+1314,Nusantara,57,50000,3.7,2,Wisatawan Reguler
+1315,Nusantara,26,453000,3.9,4,Keluarga/Rombongan
+1316,Nusantara,46,481000,2.3,5,Keluarga/Rombongan
+1317,Nusantara,19,50000,0.5,4,Keluarga/Rombongan
+1318,Nusantara,15,964000,3.2,5,Keluarga/Rombongan
+1319,Nusantara,36,454000,2.3,2,Wisatawan Reguler
+1320,Nusantara,17,537000,2.5,3,Anak Muda/Backpacker
+1321,Nusantara,32,1035000,1.8,2,Wisatawan Premium
+1322,Nusantara,33,90000,2.9,6,Keluarga/Rombongan
+1323,Nusantara,17,521000,3.9,6,Keluarga/Rombongan
+1324,Nusantara,18,431000,3.4,3,Anak Muda/Backpacker
+1325,Nusantara,18,500000,2.3,3,Anak Muda/Backpacker
+1326,Nusantara,23,517000,2.1,1,Anak Muda/Backpacker
+1327,Nusantara,23,298000,5.3,6,Keluarga/Rombongan
+1328,Nusantara,44,197000,2.5,4,Wisatawan Reguler
+1329,Nusantara,24,566000,3.7,4,Keluarga/Rombongan
+1330,Nusantara,38,473000,2.3,1,Wisatawan Reguler
+1331,Nusantara,39,174000,1.7,5,Keluarga/Rombongan
+1332,Nusantara,8,422000,4.7,5,Keluarga/Rombongan
+1333,Nusantara,20,385000,2.8,3,Anak Muda/Backpacker
+1334,Nusantara,44,121000,3.3,2,Wisatawan Reguler
+1335,Nusantara,41,510000,4.8,3,Wisatawan Reguler
+1336,Nusantara,27,50000,4.7,2,Anak Muda/Backpacker
+1337,Nusantara,14,159000,5.0,2,Anak Muda/Backpacker
+1338,Nusantara,28,531000,4.2,2,Anak Muda/Backpacker
+1339,Nusantara,43,302000,1.5,5,Keluarga/Rombongan
+1340,Nusantara,44,418000,1.1,3,Wisatawan Reguler
+1341,Nusantara,30,193000,1.7,2,Anak Muda/Backpacker
+1342,Nusantara,48,376000,4.6,2,Wisatawan Reguler
+1343,Nusantara,34,586000,3.4,2,Wisatawan Reguler
+1344,Nusantara,8,50000,4.1,4,Keluarga/Rombongan
+1345,Nusantara,48,429000,5.5,4,Wisatawan Reguler
+1346,Nusantara,33,92000,4.2,4,Keluarga/Rombongan
+1347,Nusantara,30,184000,2.4,4,Keluarga/Rombongan
+1348,Nusantara,21,243000,1.3,6,Keluarga/Rombongan
+1349,Nusantara,8,349000,3.6,4,Keluarga/Rombongan
+1350,Nusantara,25,697000,3.0,6,Keluarga/Rombongan
+1351,Nusantara,39,61000,2.4,6,Keluarga/Rombongan
+1352,Nusantara,46,217000,3.9,2,Wisatawan Reguler
+1353,Nusantara,43,428000,3.2,6,Keluarga/Rombongan
+1354,Nusantara,22,153000,1.7,6,Keluarga/Rombongan
+1355,Nusantara,23,50000,2.1,3,Anak Muda/Backpacker
+1356,Nusantara,32,233000,4.3,3,Wisatawan Reguler
+1357,Nusantara,32,427000,3.6,4,Keluarga/Rombongan
+1358,Nusantara,40,544000,3.5,3,Wisatawan Reguler
+1359,Nusantara,24,365000,2.8,4,Keluarga/Rombongan
+1360,Nusantara,8,50000,2.8,4,Keluarga/Rombongan
+1361,Nusantara,17,358000,1.1,5,Keluarga/Rombongan
+1362,Nusantara,27,296000,3.3,5,Keluarga/Rombongan
+1363,Nusantara,30,128000,1.3,1,Anak Muda/Backpacker
+1364,Nusantara,26,50000,2.9,3,Anak Muda/Backpacker
+1365,Nusantara,22,456000,4.4,3,Anak Muda/Backpacker
+1366,Mancanegara,42,1018000,5.0,1,Wisatawan Premium
+1367,Nusantara,24,892000,4.2,4,Wisatawan Premium
+1368,Nusantara,39,607000,3.0,2,Wisatawan Reguler
+1369,Nusantara,24,83000,3.6,3,Anak Muda/Backpacker
+1370,Mancanegara,42,1452000,2.2,1,Wisatawan Premium
+1371,Nusantara,25,670000,2.6,5,Keluarga/Rombongan
+1372,Nusantara,8,343000,3.1,3,Anak Muda/Backpacker
+1373,Mancanegara,32,674000,3.1,1,Anak Muda/Backpacker
+1374,Nusantara,23,234000,2.3,3,Anak Muda/Backpacker
+1375,Mancanegara,33,861000,3.4,3,Wisatawan Premium
+1376,Nusantara,23,303000,5.8,1,Anak Muda/Backpacker
+1377,Nusantara,18,134000,4.4,1,Anak Muda/Backpacker
+1378,Nusantara,56,328000,3.9,4,Wisatawan Reguler
+1379,Nusantara,44,173000,4.7,4,Wisatawan Reguler
+1380,Nusantara,16,159000,2.4,2,Anak Muda/Backpacker
+1381,Nusantara,23,476000,3.5,4,Keluarga/Rombongan
+1382,Mancanegara,33,1470000,3.3,2,Wisatawan Premium
+1383,Nusantara,11,387000,3.3,3,Anak Muda/Backpacker
+1384,Nusantara,61,316000,2.7,1,Wisatawan Reguler
+1385,Mancanegara,37,1195000,2.9,1,Wisatawan Premium
+1386,Nusantara,32,204000,4.5,1,Anak Muda/Backpacker
+1387,Nusantara,39,50000,3.9,1,Wisatawan Reguler
+1388,Nusantara,13,290000,4.1,6,Keluarga/Rombongan
+1389,Nusantara,23,622000,3.6,3,Anak Muda/Backpacker
+1390,Nusantara,50,462000,1.8,1,Wisatawan Reguler
+1391,Nusantara,23,50000,2.1,1,Anak Muda/Backpacker
+1392,Nusantara,29,356000,5.9,4,Keluarga/Rombongan
+1393,Nusantara,22,282000,3.0,2,Anak Muda/Backpacker
+1394,Nusantara,42,182000,3.0,6,Keluarga/Rombongan
+1395,Nusantara,44,343000,2.8,4,Wisatawan Reguler
+1396,Nusantara,35,653000,3.7,6,Keluarga/Rombongan
+1397,Nusantara,28,556000,1.8,6,Keluarga/Rombongan
+1398,Nusantara,34,269000,1.7,5,Keluarga/Rombongan
+1399,Mancanegara,40,844000,4.6,1,Wisatawan Premium
+1400,Nusantara,35,466000,2.0,4,Keluarga/Rombongan
+1401,Nusantara,8,270000,2.3,2,Anak Muda/Backpacker
+1402,Nusantara,8,751000,2.7,2,Anak Muda/Backpacker
+1403,Nusantara,43,338000,2.9,5,Keluarga/Rombongan
+1404,Nusantara,41,286000,4.5,1,Wisatawan Reguler
+1405,Nusantara,51,338000,3.1,3,Wisatawan Reguler
+1406,Nusantara,8,296000,1.2,3,Anak Muda/Backpacker
+1407,Nusantara,41,286000,1.7,4,Wisatawan Reguler
+1408,Nusantara,21,50000,4.3,5,Keluarga/Rombongan
+1409,Nusantara,43,552000,3.1,4,Wisatawan Reguler
+1410,Nusantara,38,305000,2.8,5,Keluarga/Rombongan
+1411,Nusantara,54,677000,3.0,3,Wisatawan Reguler
+1412,Nusantara,38,656000,1.0,3,Wisatawan Reguler
+1413,Nusantara,37,634000,5.6,2,Wisatawan Premium
+1414,Nusantara,31,213000,3.4,1,Anak Muda/Backpacker
+1415,Nusantara,19,244000,2.4,2,Anak Muda/Backpacker
+1416,Nusantara,35,511000,1.9,1,Anak Muda/Backpacker
+1417,Nusantara,28,336000,2.8,2,Anak Muda/Backpacker
+1418,Nusantara,44,335000,1.9,5,Keluarga/Rombongan
+1419,Mancanegara,31,1450000,3.8,1,Wisatawan Premium
+1420,Nusantara,18,438000,4.0,3,Anak Muda/Backpacker
+1421,Nusantara,49,333000,1.4,4,Wisatawan Reguler
+1422,Nusantara,16,388000,4.2,5,Keluarga/Rombongan
+1423,Nusantara,28,329000,3.3,2,Anak Muda/Backpacker
+1424,Nusantara,12,226000,3.2,1,Anak Muda/Backpacker
+1425,Nusantara,53,354000,4.0,2,Wisatawan Reguler
+1426,Nusantara,16,318000,6.9,2,Anak Muda/Backpacker
+1427,Mancanegara,40,809000,3.2,3,Wisatawan Premium
+1428,Nusantara,34,462000,2.6,1,Anak Muda/Backpacker
+1429,Nusantara,61,364000,3.4,4,Wisatawan Reguler
+1430,Nusantara,40,252000,1.4,3,Wisatawan Reguler
+1431,Nusantara,22,195000,4.6,1,Anak Muda/Backpacker
+1432,Nusantara,25,318000,1.0,2,Anak Muda/Backpacker
+1433,Nusantara,33,544000,5.4,5,Keluarga/Rombongan
+1434,Nusantara,28,215000,3.0,6,Keluarga/Rombongan
+1435,Nusantara,38,308000,4.0,2,Wisatawan Reguler
+1436,Nusantara,30,176000,1.9,1,Anak Muda/Backpacker
+1437,Nusantara,37,68000,2.3,4,Keluarga/Rombongan
+1438,Nusantara,36,273000,2.1,2,Anak Muda/Backpacker
+1439,Nusantara,19,285000,3.6,2,Anak Muda/Backpacker
+1440,Mancanegara,19,842000,2.7,2,Wisatawan Premium
+1441,Nusantara,12,278000,5.8,5,Keluarga/Rombongan
+1442,Nusantara,28,409000,5.2,3,Wisatawan Reguler
+1443,Nusantara,12,349000,1.2,2,Anak Muda/Backpacker
+1444,Nusantara,44,236000,3.5,4,Wisatawan Reguler
+1445,Nusantara,32,107000,2.4,4,Keluarga/Rombongan
+1446,Nusantara,28,922000,1.8,4,Wisatawan Premium
+1447,Nusantara,27,176000,3.3,2,Anak Muda/Backpacker
+1448,Nusantara,23,390000,4.1,2,Anak Muda/Backpacker
+1449,Nusantara,31,447000,4.8,2,Wisatawan Reguler
+1450,Nusantara,19,391000,2.6,5,Keluarga/Rombongan
+1451,Nusantara,37,226000,2.0,6,Keluarga/Rombongan
+1452,Nusantara,22,117000,4.6,1,Anak Muda/Backpacker
+1453,Nusantara,29,220000,2.5,4,Keluarga/Rombongan
+1454,Nusantara,24,143000,1.5,4,Keluarga/Rombongan
+1455,Nusantara,11,810000,4.0,1,Wisatawan Premium
+1456,Nusantara,58,274000,1.6,4,Wisatawan Reguler
+1457,Nusantara,53,159000,2.1,3,Wisatawan Reguler
+1458,Nusantara,13,50000,5.8,1,Anak Muda/Backpacker
+1459,Nusantara,36,50000,1.9,1,Anak Muda/Backpacker
+1460,Nusantara,26,263000,2.6,3,Anak Muda/Backpacker
+1461,Nusantara,8,816000,2.6,3,Anak Muda/Backpacker
+1462,Nusantara,37,245000,0.5,3,Anak Muda/Backpacker
+1463,Nusantara,31,180000,2.5,3,Anak Muda/Backpacker
+1464,Nusantara,45,907000,3.5,5,Wisatawan Premium
+1465,Nusantara,46,236000,3.3,5,Wisatawan Reguler
+1466,Nusantara,28,483000,0.8,1,Anak Muda/Backpacker
+1467,Nusantara,40,455000,4.2,5,Keluarga/Rombongan
+1468,Nusantara,28,597000,5.2,4,Keluarga/Rombongan
+1469,Nusantara,47,283000,2.5,2,Wisatawan Reguler
+1470,Nusantara,28,123000,4.3,3,Anak Muda/Backpacker
+1471,Nusantara,9,682000,1.0,5,Keluarga/Rombongan
+1472,Nusantara,47,372000,2.7,3,Wisatawan Reguler
+1473,Nusantara,45,478000,4.8,5,Wisatawan Reguler
+1474,Nusantara,14,416000,2.5,1,Anak Muda/Backpacker
+1475,Nusantara,42,414000,3.7,3,Wisatawan Reguler
+1476,Nusantara,13,306000,0.5,6,Keluarga/Rombongan
+1477,Mancanegara,62,386000,2.8,1,Wisatawan Reguler
+1478,Nusantara,33,460000,2.6,2,Anak Muda/Backpacker
+1479,Nusantara,21,464000,0.9,5,Keluarga/Rombongan
+1480,Nusantara,27,50000,1.7,1,Anak Muda/Backpacker
+1481,Nusantara,34,167000,3.0,1,Anak Muda/Backpacker
+1482,Nusantara,35,389000,1.8,2,Anak Muda/Backpacker
+1483,Nusantara,27,277000,5.5,5,Keluarga/Rombongan
+1484,Nusantara,15,451000,3.9,2,Anak Muda/Backpacker
+1485,Nusantara,8,216000,3.7,4,Keluarga/Rombongan
+1486,Nusantara,11,287000,1.5,3,Anak Muda/Backpacker
+1487,Nusantara,15,208000,1.8,4,Keluarga/Rombongan
+1488,Nusantara,25,50000,2.2,2,Anak Muda/Backpacker
+1489,Nusantara,49,172000,3.7,3,Wisatawan Reguler
+1490,Nusantara,12,156000,4.5,4,Keluarga/Rombongan
+1491,Nusantara,24,356000,1.2,5,Keluarga/Rombongan
+1492,Nusantara,33,347000,3.6,4,Keluarga/Rombongan
+1493,Nusantara,32,140000,4.4,3,Wisatawan Reguler
+1494,Nusantara,26,416000,2.9,2,Anak Muda/Backpacker
+1495,Mancanegara,48,1008000,2.1,1,Wisatawan Premium
+1496,Nusantara,19,118000,4.3,5,Keluarga/Rombongan
+1497,Nusantara,32,622000,3.7,2,Anak Muda/Backpacker
+1498,Nusantara,12,379000,3.6,5,Keluarga/Rombongan
+1499,Nusantara,23,459000,0.6,3,Anak Muda/Backpacker
+1500,Nusantara,45,322000,4.6,3,Wisatawan Reguler
+1501,Nusantara,40,477000,3.6,4,Wisatawan Reguler
+1502,Nusantara,48,98000,4.1,5,Wisatawan Reguler
+1503,Nusantara,8,225000,5.7,1,Anak Muda/Backpacker
+1504,Nusantara,17,555000,2.7,1,Anak Muda/Backpacker
+1505,Nusantara,38,160000,1.4,5,Keluarga/Rombongan
+1506,Nusantara,10,50000,1.5,5,Keluarga/Rombongan
+1507,Nusantara,16,160000,2.4,6,Keluarga/Rombongan
+1508,Nusantara,28,424000,2.7,2,Anak Muda/Backpacker
+1509,Nusantara,32,842000,4.2,4,Wisatawan Premium
+1510,Nusantara,20,413000,1.2,2,Anak Muda/Backpacker
+1511,Nusantara,43,423000,4.1,1,Wisatawan Reguler
+1512,Nusantara,23,854000,4.3,4,Wisatawan Premium
+1513,Mancanegara,36,1005000,5.2,2,Wisatawan Premium
+1514,Nusantara,35,323000,5.4,3,Wisatawan Reguler
+1515,Nusantara,39,387000,4.7,4,Wisatawan Reguler
+1516,Nusantara,29,341000,1.8,5,Keluarga/Rombongan
+1517,Nusantara,47,328000,2.5,2,Wisatawan Reguler
+1518,Nusantara,44,530000,4.6,2,Wisatawan Reguler
+1519,Nusantara,31,400000,2.3,4,Keluarga/Rombongan
+1520,Nusantara,18,678000,3.1,2,Anak Muda/Backpacker
+1521,Nusantara,49,668000,4.3,6,Keluarga/Rombongan
+1522,Nusantara,37,391000,3.7,1,Wisatawan Reguler
+1523,Nusantara,40,600000,2.7,4,Wisatawan Reguler
+1524,Mancanegara,29,545000,6.1,1,Wisatawan Premium
+1525,Nusantara,30,217000,4.7,3,Wisatawan Reguler
+1526,Nusantara,15,620000,3.7,4,Keluarga/Rombongan
+1527,Nusantara,40,322000,3.6,3,Wisatawan Reguler
+1528,Nusantara,26,368000,3.7,1,Anak Muda/Backpacker
+1529,Nusantara,30,161000,3.6,2,Anak Muda/Backpacker
+1530,Nusantara,40,448000,0.7,3,Wisatawan Reguler
+1531,Nusantara,74,551000,4.3,3,Wisatawan Reguler
+1532,Nusantara,43,126000,1.4,4,Wisatawan Reguler
+1533,Nusantara,29,571000,3.0,5,Keluarga/Rombongan
+1534,Nusantara,12,237000,1.6,4,Keluarga/Rombongan
+1535,Nusantara,13,275000,5.4,1,Anak Muda/Backpacker
+1536,Nusantara,31,532000,3.4,4,Keluarga/Rombongan
+1537,Nusantara,24,342000,3.1,3,Anak Muda/Backpacker
+1538,Nusantara,46,527000,1.6,2,Wisatawan Reguler
+1539,Nusantara,15,50000,2.1,3,Anak Muda/Backpacker
+1540,Nusantara,32,545000,4.1,2,Wisatawan Reguler
+1541,Nusantara,39,357000,3.6,6,Keluarga/Rombongan
+1542,Nusantara,8,135000,3.6,4,Keluarga/Rombongan
+1543,Nusantara,12,264000,1.4,4,Keluarga/Rombongan
+1544,Nusantara,22,190000,3.3,4,Keluarga/Rombongan
+1545,Nusantara,32,317000,1.7,3,Anak Muda/Backpacker
+1546,Nusantara,57,80000,2.5,4,Wisatawan Reguler
+1547,Nusantara,44,273000,2.7,5,Keluarga/Rombongan
+1548,Nusantara,48,305000,2.9,1,Wisatawan Reguler
+1549,Nusantara,19,503000,3.3,4,Keluarga/Rombongan
+1550,Mancanegara,37,355000,3.7,1,Wisatawan Reguler
+1551,Nusantara,54,436000,4.9,6,Wisatawan Reguler
+1552,Nusantara,54,195000,2.0,3,Wisatawan Reguler
+1553,Nusantara,33,284000,2.2,3,Anak Muda/Backpacker
+1554,Nusantara,39,427000,0.9,2,Wisatawan Reguler
+1555,Nusantara,37,262000,2.9,5,Keluarga/Rombongan
+1556,Nusantara,31,422000,2.3,3,Anak Muda/Backpacker
+1557,Nusantara,8,382000,1.4,1,Anak Muda/Backpacker
+1558,Nusantara,17,337000,0.5,5,Keluarga/Rombongan
+1559,Nusantara,12,610000,2.2,5,Keluarga/Rombongan
+1560,Nusantara,29,572000,6.2,6,Keluarga/Rombongan
+1561,Nusantara,52,799000,5.0,2,Wisatawan Premium
+1562,Nusantara,8,384000,1.0,2,Anak Muda/Backpacker
+1563,Nusantara,16,329000,3.2,2,Anak Muda/Backpacker
+1564,Nusantara,42,313000,3.6,4,Wisatawan Reguler
+1565,Nusantara,44,509000,2.0,1,Wisatawan Reguler
+1566,Nusantara,21,71000,2.8,3,Anak Muda/Backpacker
+1567,Nusantara,29,289000,4.4,3,Anak Muda/Backpacker
+1568,Nusantara,19,120000,3.7,3,Anak Muda/Backpacker
+1569,Nusantara,47,576000,0.9,5,Keluarga/Rombongan
+1570,Nusantara,24,391000,0.8,1,Anak Muda/Backpacker
+1571,Nusantara,19,222000,0.8,1,Anak Muda/Backpacker
+1572,Mancanegara,21,1236000,6.3,1,Wisatawan Premium
+1573,Nusantara,36,326000,1.6,4,Keluarga/Rombongan
+1574,Nusantara,33,332000,3.3,1,Anak Muda/Backpacker
+1575,Nusantara,30,802000,2.5,3,Wisatawan Premium
+1576,Nusantara,33,317000,1.7,5,Keluarga/Rombongan
+1577,Nusantara,36,242000,2.8,4,Keluarga/Rombongan
+1578,Nusantara,26,207000,4.6,2,Anak Muda/Backpacker
+1579,Mancanegara,41,255000,5.5,2,Wisatawan Reguler
+1580,Nusantara,29,50000,3.2,2,Anak Muda/Backpacker
+1581,Mancanegara,38,1334000,3.4,2,Wisatawan Premium
+1582,Nusantara,24,125000,1.1,3,Anak Muda/Backpacker
+1583,Nusantara,46,204000,1.8,3,Wisatawan Reguler
+1584,Nusantara,30,512000,3.2,3,Anak Muda/Backpacker
+1585,Nusantara,8,402000,3.2,1,Anak Muda/Backpacker
+1586,Nusantara,27,521000,2.6,1,Anak Muda/Backpacker
+1587,Nusantara,36,260000,5.1,1,Wisatawan Reguler
+1588,Nusantara,50,50000,1.2,1,Wisatawan Reguler
+1589,Nusantara,27,50000,4.5,1,Anak Muda/Backpacker
+1590,Nusantara,44,372000,1.9,3,Wisatawan Reguler
+1591,Nusantara,25,246000,4.4,2,Anak Muda/Backpacker
+1592,Nusantara,27,237000,3.1,2,Anak Muda/Backpacker
+1593,Nusantara,44,607000,6.0,3,Wisatawan Reguler
+1594,Nusantara,26,50000,2.7,2,Anak Muda/Backpacker
+1595,Nusantara,29,50000,2.5,2,Anak Muda/Backpacker
+1596,Nusantara,25,314000,2.0,4,Keluarga/Rombongan
+1597,Nusantara,18,380000,3.3,3,Anak Muda/Backpacker
+1598,Nusantara,28,278000,2.5,4,Keluarga/Rombongan
+1599,Nusantara,21,225000,2.3,2,Anak Muda/Backpacker
+1600,Nusantara,24,492000,3.3,4,Keluarga/Rombongan
+1601,Nusantara,37,678000,2.9,3,Wisatawan Reguler
+1602,Nusantara,50,330000,2.2,2,Wisatawan Reguler
+1603,Nusantara,37,407000,2.8,2,Wisatawan Reguler
+1604,Nusantara,32,244000,6.7,3,Wisatawan Reguler
+1605,Nusantara,12,572000,2.5,4,Keluarga/Rombongan
+1606,Nusantara,38,734000,3.0,4,Wisatawan Reguler
+1607,Nusantara,36,532000,3.1,2,Wisatawan Reguler
+1608,Mancanegara,44,390000,2.0,1,Wisatawan Reguler
+1609,Nusantara,14,349000,2.5,1,Anak Muda/Backpacker
+1610,Nusantara,13,125000,2.6,2,Anak Muda/Backpacker
+1611,Nusantara,40,253000,2.5,3,Wisatawan Reguler
+1612,Nusantara,41,157000,1.2,2,Wisatawan Reguler
+1613,Nusantara,14,73000,3.2,6,Keluarga/Rombongan
+1614,Nusantara,43,213000,4.5,4,Wisatawan Reguler
+1615,Nusantara,27,50000,1.5,2,Anak Muda/Backpacker
+1616,Nusantara,8,320000,1.5,4,Keluarga/Rombongan
+1617,Nusantara,40,527000,3.6,3,Wisatawan Reguler
+1618,Nusantara,67,105000,2.3,3,Wisatawan Reguler
+1619,Nusantara,36,455000,0.5,3,Anak Muda/Backpacker
+1620,Nusantara,46,50000,3.3,2,Wisatawan Reguler
+1621,Mancanegara,39,1101000,3.0,1,Wisatawan Premium
+1622,Nusantara,36,513000,3.2,1,Wisatawan Reguler
+1623,Nusantara,64,635000,0.5,5,Wisatawan Reguler
+1624,Nusantara,28,245000,2.7,6,Keluarga/Rombongan
+1625,Nusantara,45,320000,1.8,4,Wisatawan Reguler
+1626,Nusantara,23,224000,5.8,6,Keluarga/Rombongan
+1627,Nusantara,22,414000,4.0,4,Keluarga/Rombongan
+1628,Nusantara,32,165000,5.1,3,Wisatawan Reguler
+1629,Nusantara,25,98000,2.4,1,Anak Muda/Backpacker
+1630,Nusantara,25,96000,0.9,5,Keluarga/Rombongan
+1631,Nusantara,23,244000,3.5,2,Anak Muda/Backpacker
+1632,Nusantara,31,507000,2.0,4,Keluarga/Rombongan
+1633,Nusantara,13,361000,3.0,1,Anak Muda/Backpacker
+1634,Nusantara,30,586000,5.7,4,Wisatawan Premium
+1635,Nusantara,36,241000,3.4,6,Keluarga/Rombongan
+1636,Nusantara,26,464000,3.4,4,Keluarga/Rombongan
+1637,Nusantara,35,428000,2.6,4,Keluarga/Rombongan
+1638,Nusantara,32,338000,3.1,2,Anak Muda/Backpacker
+1639,Mancanegara,38,1724000,4.3,1,Wisatawan Premium
+1640,Mancanegara,34,317000,5.3,1,Wisatawan Reguler
+1641,Nusantara,40,71000,4.4,3,Wisatawan Reguler
+1642,Nusantara,32,255000,2.3,5,Keluarga/Rombongan
+1643,Nusantara,24,50000,4.7,2,Anak Muda/Backpacker
+1644,Nusantara,15,473000,1.3,2,Anak Muda/Backpacker
+1645,Nusantara,23,126000,2.2,5,Keluarga/Rombongan
+1646,Nusantara,37,185000,2.9,5,Keluarga/Rombongan
+1647,Nusantara,30,154000,1.6,5,Keluarga/Rombongan
+1648,Nusantara,14,575000,4.2,4,Keluarga/Rombongan
+1649,Mancanegara,43,886000,6.6,2,Wisatawan Premium
+1650,Nusantara,17,421000,1.3,5,Keluarga/Rombongan
+1651,Nusantara,19,479000,5.9,4,Keluarga/Rombongan
+1652,Mancanegara,31,1008000,2.4,1,Wisatawan Premium
+1653,Nusantara,53,50000,2.6,6,Keluarga/Rombongan
+1654,Nusantara,28,176000,1.8,4,Keluarga/Rombongan
+1655,Nusantara,17,352000,2.0,1,Anak Muda/Backpacker
+1656,Nusantara,29,232000,1.6,1,Anak Muda/Backpacker
+1657,Nusantara,32,217000,2.8,4,Keluarga/Rombongan
+1658,Nusantara,25,157000,2.0,3,Anak Muda/Backpacker
+1659,Nusantara,44,158000,2.3,2,Wisatawan Reguler
+1660,Nusantara,32,347000,3.7,2,Anak Muda/Backpacker
+1661,Nusantara,30,172000,2.7,6,Keluarga/Rombongan
+1662,Nusantara,42,214000,2.0,2,Wisatawan Reguler
+1663,Nusantara,41,395000,1.9,4,Wisatawan Reguler
+1664,Nusantara,35,679000,2.5,3,Wisatawan Reguler
+1665,Nusantara,30,299000,1.9,3,Anak Muda/Backpacker
+1666,Nusantara,18,518000,3.1,2,Anak Muda/Backpacker
+1667,Nusantara,8,565000,1.9,2,Anak Muda/Backpacker
+1668,Nusantara,18,573000,5.4,4,Keluarga/Rombongan
+1669,Nusantara,31,650000,0.5,3,Anak Muda/Backpacker
+1670,Nusantara,8,263000,5.4,2,Anak Muda/Backpacker
+1671,Nusantara,46,328000,3.2,2,Wisatawan Reguler
+1672,Nusantara,42,341000,3.5,4,Wisatawan Reguler
+1673,Nusantara,24,627000,3.2,4,Keluarga/Rombongan
+1674,Nusantara,32,257000,3.2,4,Keluarga/Rombongan
+1675,Nusantara,46,206000,1.9,4,Wisatawan Reguler
+1676,Nusantara,28,153000,4.6,4,Keluarga/Rombongan
+1677,Nusantara,30,450000,3.7,5,Keluarga/Rombongan
+1678,Nusantara,55,377000,4.2,4,Wisatawan Reguler
+1679,Nusantara,32,431000,4.0,3,Wisatawan Reguler
+1680,Nusantara,28,258000,4.7,2,Anak Muda/Backpacker
+1681,Nusantara,40,150000,0.5,4,Keluarga/Rombongan
+1682,Nusantara,24,74000,1.5,3,Anak Muda/Backpacker
+1683,Nusantara,34,244000,3.2,2,Anak Muda/Backpacker
+1684,Nusantara,36,266000,3.2,4,Keluarga/Rombongan
+1685,Nusantara,38,358000,3.7,2,Wisatawan Reguler
+1686,Nusantara,16,468000,1.2,2,Anak Muda/Backpacker
+1687,Nusantara,22,158000,4.2,1,Anak Muda/Backpacker
+1688,Nusantara,41,287000,2.7,6,Keluarga/Rombongan
+1689,Nusantara,23,250000,3.8,1,Anak Muda/Backpacker
+1690,Nusantara,53,342000,0.6,2,Wisatawan Reguler
+1691,Nusantara,8,164000,1.0,2,Anak Muda/Backpacker
+1692,Nusantara,31,559000,3.9,6,Keluarga/Rombongan
+1693,Nusantara,31,312000,3.0,5,Keluarga/Rombongan
+1694,Nusantara,28,549000,2.1,4,Keluarga/Rombongan
+1695,Nusantara,15,50000,2.6,2,Anak Muda/Backpacker
+1696,Nusantara,32,50000,3.6,3,Wisatawan Reguler
+1697,Nusantara,32,361000,1.6,3,Anak Muda/Backpacker
+1698,Nusantara,27,169000,2.8,6,Keluarga/Rombongan
+1699,Nusantara,38,205000,3.3,6,Keluarga/Rombongan
+1700,Nusantara,50,69000,3.6,6,Keluarga/Rombongan
+1701,Nusantara,13,93000,2.0,5,Keluarga/Rombongan
+1702,Nusantara,13,169000,1.9,1,Anak Muda/Backpacker
+1703,Nusantara,18,149000,1.5,6,Keluarga/Rombongan
+1704,Nusantara,18,263000,2.0,5,Keluarga/Rombongan
+1705,Nusantara,37,313000,2.1,5,Keluarga/Rombongan
+1706,Nusantara,39,244000,4.6,1,Wisatawan Reguler
+1707,Nusantara,34,297000,1.8,2,Anak Muda/Backpacker
+1708,Nusantara,23,813000,1.6,2,Anak Muda/Backpacker
+1709,Nusantara,27,502000,1.4,3,Anak Muda/Backpacker
+1710,Nusantara,58,206000,3.6,5,Wisatawan Reguler
+1711,Nusantara,32,434000,2.5,3,Anak Muda/Backpacker
+1712,Nusantara,31,532000,3.8,4,Keluarga/Rombongan
+1713,Nusantara,24,58000,2.7,4,Keluarga/Rombongan
+1714,Nusantara,37,170000,1.1,2,Anak Muda/Backpacker
+1715,Mancanegara,34,1159000,4.2,1,Wisatawan Premium
+1716,Nusantara,51,124000,4.0,3,Wisatawan Reguler
+1717,Nusantara,23,285000,3.3,4,Keluarga/Rombongan
+1718,Nusantara,48,391000,5.2,2,Wisatawan Reguler
+1719,Nusantara,36,228000,3.2,2,Wisatawan Reguler
+1720,Nusantara,35,490000,3.0,6,Keluarga/Rombongan
+1721,Nusantara,26,178000,1.5,2,Anak Muda/Backpacker
+1722,Nusantara,20,204000,3.7,4,Keluarga/Rombongan
+1723,Nusantara,45,260000,3.1,1,Wisatawan Reguler
+1724,Nusantara,24,488000,4.4,5,Keluarga/Rombongan
+1725,Nusantara,26,63000,3.1,2,Anak Muda/Backpacker
+1726,Nusantara,33,904000,3.3,1,Wisatawan Premium
+1727,Nusantara,51,280000,3.7,2,Wisatawan Reguler
+1728,Nusantara,45,552000,4.8,2,Wisatawan Reguler
+1729,Mancanegara,29,1681000,5.6,1,Wisatawan Premium
+1730,Nusantara,41,594000,1.6,2,Wisatawan Reguler
+1731,Nusantara,28,179000,2.7,3,Anak Muda/Backpacker
+1732,Nusantara,11,433000,4.0,2,Anak Muda/Backpacker
+1733,Nusantara,34,81000,1.7,1,Anak Muda/Backpacker
+1734,Nusantara,21,183000,2.9,6,Keluarga/Rombongan
+1735,Nusantara,51,201000,3.3,3,Wisatawan Reguler
+1736,Nusantara,20,687000,0.8,1,Anak Muda/Backpacker
+1737,Nusantara,37,577000,4.1,3,Wisatawan Reguler
+1738,Nusantara,54,166000,5.8,2,Wisatawan Reguler
+1739,Nusantara,18,289000,0.5,4,Keluarga/Rombongan
+1740,Nusantara,16,468000,2.7,3,Anak Muda/Backpacker
+1741,Nusantara,35,344000,2.1,3,Wisatawan Reguler
+1742,Nusantara,15,277000,3.8,2,Anak Muda/Backpacker
+1743,Nusantara,39,149000,1.8,2,Wisatawan Reguler
+1744,Nusantara,32,279000,5.0,4,Keluarga/Rombongan
+1745,Nusantara,59,235000,1.7,1,Wisatawan Reguler
+1746,Nusantara,19,811000,3.4,1,Wisatawan Premium
+1747,Mancanegara,30,1318000,2.2,2,Wisatawan Premium
+1748,Nusantara,27,580000,2.5,1,Anak Muda/Backpacker
+1749,Mancanegara,50,457000,5.5,1,Wisatawan Reguler
+1750,Nusantara,19,335000,2.9,3,Anak Muda/Backpacker
+1751,Nusantara,22,354000,2.0,5,Keluarga/Rombongan
+1752,Nusantara,25,519000,3.9,3,Anak Muda/Backpacker
+1753,Nusantara,33,177000,5.1,6,Keluarga/Rombongan
+1754,Nusantara,64,204000,1.4,3,Wisatawan Reguler
+1755,Nusantara,60,278000,1.9,4,Wisatawan Reguler
+1756,Nusantara,43,240000,0.6,3,Wisatawan Reguler
+1757,Nusantara,39,342000,5.4,1,Wisatawan Reguler
+1758,Nusantara,30,222000,2.6,4,Keluarga/Rombongan
+1759,Nusantara,8,531000,1.0,1,Anak Muda/Backpacker
+1760,Nusantara,53,262000,1.0,4,Wisatawan Reguler
+1761,Nusantara,18,269000,1.8,2,Anak Muda/Backpacker
+1762,Nusantara,25,50000,2.2,3,Anak Muda/Backpacker
+1763,Nusantara,26,158000,2.2,4,Keluarga/Rombongan
+1764,Nusantara,39,339000,3.3,5,Keluarga/Rombongan
+1765,Nusantara,30,234000,3.4,3,Anak Muda/Backpacker
+1766,Nusantara,34,50000,4.5,5,Keluarga/Rombongan
+1767,Nusantara,49,237000,3.9,2,Wisatawan Reguler
+1768,Nusantara,39,536000,4.2,2,Wisatawan Reguler
+1769,Nusantara,25,50000,1.2,3,Anak Muda/Backpacker
+1770,Nusantara,32,230000,2.4,2,Anak Muda/Backpacker
+1771,Nusantara,29,410000,3.4,3,Anak Muda/Backpacker
+1772,Nusantara,10,890000,4.9,2,Wisatawan Premium
+1773,Nusantara,30,179000,1.3,1,Anak Muda/Backpacker
+1774,Mancanegara,45,660000,4.1,3,Wisatawan Reguler
+1775,Nusantara,31,404000,3.5,3,Anak Muda/Backpacker
+1776,Nusantara,23,120000,1.0,4,Keluarga/Rombongan
+1777,Nusantara,12,381000,4.0,2,Anak Muda/Backpacker
+1778,Nusantara,51,432000,0.6,2,Wisatawan Reguler
+1779,Mancanegara,44,752000,4.4,1,Wisatawan Premium
+1780,Nusantara,23,289000,1.5,2,Anak Muda/Backpacker
+1781,Nusantara,9,514000,2.8,3,Anak Muda/Backpacker
+1782,Mancanegara,40,1365000,4.1,1,Wisatawan Premium
+1783,Nusantara,37,405000,4.6,5,Keluarga/Rombongan
+1784,Nusantara,22,321000,2.0,2,Anak Muda/Backpacker
+1785,Nusantara,10,697000,2.1,5,Keluarga/Rombongan
+1786,Nusantara,29,52000,3.0,3,Anak Muda/Backpacker
+1787,Nusantara,34,117000,1.8,2,Anak Muda/Backpacker
+1788,Nusantara,51,366000,2.6,1,Wisatawan Reguler
+1789,Nusantara,31,416000,1.9,2,Anak Muda/Backpacker
+1790,Nusantara,48,684000,3.1,3,Wisatawan Reguler
+1791,Nusantara,30,228000,2.9,3,Anak Muda/Backpacker
+1792,Nusantara,28,296000,2.6,5,Keluarga/Rombongan
+1793,Nusantara,8,621000,3.2,5,Keluarga/Rombongan
+1794,Nusantara,21,161000,1.7,3,Anak Muda/Backpacker
+1795,Nusantara,22,442000,0.5,3,Anak Muda/Backpacker
+1796,Nusantara,28,177000,2.1,4,Keluarga/Rombongan
+1797,Nusantara,44,222000,2.4,4,Wisatawan Reguler
+1798,Nusantara,45,444000,1.3,1,Wisatawan Reguler
+1799,Nusantara,14,50000,2.8,2,Anak Muda/Backpacker
+1800,Nusantara,41,50000,3.1,2,Wisatawan Reguler
+1801,Nusantara,27,410000,0.5,4,Keluarga/Rombongan
+1802,Nusantara,36,247000,2.5,3,Wisatawan Reguler
+1803,Nusantara,20,127000,4.5,3,Anak Muda/Backpacker
+1804,Nusantara,39,206000,2.4,2,Wisatawan Reguler
+1805,Nusantara,33,190000,4.1,6,Keluarga/Rombongan
+1806,Nusantara,9,311000,1.5,1,Anak Muda/Backpacker
+1807,Nusantara,10,550000,3.5,5,Keluarga/Rombongan
+1808,Nusantara,16,663000,2.6,2,Anak Muda/Backpacker
+1809,Mancanegara,21,861000,4.7,2,Wisatawan Premium
+1810,Nusantara,34,610000,3.2,4,Keluarga/Rombongan
+1811,Nusantara,44,217000,2.7,2,Wisatawan Reguler
+1812,Nusantara,40,353000,4.1,2,Wisatawan Reguler
+1813,Nusantara,43,455000,3.2,1,Wisatawan Reguler
+1814,Nusantara,33,386000,1.3,4,Keluarga/Rombongan
+1815,Nusantara,24,337000,2.1,3,Anak Muda/Backpacker
+1816,Nusantara,19,435000,2.0,3,Anak Muda/Backpacker
+1817,Nusantara,15,148000,4.5,1,Anak Muda/Backpacker
+1818,Nusantara,41,253000,3.8,5,Keluarga/Rombongan
+1819,Nusantara,61,50000,1.9,5,Wisatawan Reguler
+1820,Nusantara,53,568000,2.0,2,Wisatawan Reguler
+1821,Nusantara,20,606000,2.7,1,Anak Muda/Backpacker
+1822,Nusantara,8,340000,1.6,3,Anak Muda/Backpacker
+1823,Nusantara,22,796000,3.3,3,Wisatawan Premium
+1824,Nusantara,39,292000,2.4,4,Wisatawan Reguler
+1825,Nusantara,54,677000,1.5,2,Wisatawan Reguler
+1826,Nusantara,22,567000,2.2,3,Anak Muda/Backpacker
+1827,Nusantara,26,589000,3.2,1,Anak Muda/Backpacker
+1828,Nusantara,35,280000,3.3,4,Keluarga/Rombongan
+1829,Nusantara,9,183000,4.1,3,Anak Muda/Backpacker
+1830,Nusantara,37,703000,4.4,5,Keluarga/Rombongan
+1831,Nusantara,37,245000,1.5,2,Anak Muda/Backpacker
+1832,Nusantara,32,50000,2.7,3,Anak Muda/Backpacker
+1833,Nusantara,51,364000,1.8,2,Wisatawan Reguler
+1834,Nusantara,19,490000,4.8,6,Keluarga/Rombongan
+1835,Nusantara,47,519000,0.5,3,Wisatawan Reguler
+1836,Nusantara,37,406000,0.5,5,Keluarga/Rombongan
+1837,Nusantara,32,357000,2.5,6,Keluarga/Rombongan
+1838,Nusantara,31,444000,3.9,4,Keluarga/Rombongan
+1839,Nusantara,25,63000,3.6,2,Anak Muda/Backpacker
+1840,Nusantara,14,661000,3.9,3,Anak Muda/Backpacker
+1841,Nusantara,26,157000,4.4,2,Anak Muda/Backpacker
+1842,Nusantara,22,648000,2.8,4,Keluarga/Rombongan
+1843,Nusantara,30,479000,3.9,3,Anak Muda/Backpacker
+1844,Nusantara,31,561000,2.1,2,Anak Muda/Backpacker
+1845,Nusantara,33,346000,2.0,2,Anak Muda/Backpacker
+1846,Nusantara,29,621000,4.3,5,Keluarga/Rombongan
+1847,Nusantara,19,695000,1.7,2,Anak Muda/Backpacker
+1848,Nusantara,26,145000,2.0,2,Anak Muda/Backpacker
+1849,Nusantara,47,328000,2.3,2,Wisatawan Reguler
+1850,Nusantara,26,497000,1.3,3,Anak Muda/Backpacker
+1851,Nusantara,29,202000,1.4,2,Anak Muda/Backpacker
+1852,Nusantara,38,152000,1.0,5,Keluarga/Rombongan
+1853,Nusantara,26,306000,4.3,4,Keluarga/Rombongan
+1854,Nusantara,9,172000,3.9,1,Anak Muda/Backpacker
+1855,Nusantara,33,622000,4.4,4,Keluarga/Rombongan
+1856,Nusantara,29,274000,1.0,6,Keluarga/Rombongan
+1857,Nusantara,26,571000,2.2,6,Keluarga/Rombongan
+1858,Mancanegara,22,915000,4.8,2,Wisatawan Premium
+1859,Nusantara,38,432000,2.0,3,Wisatawan Reguler
+1860,Nusantara,50,71000,2.5,1,Wisatawan Reguler
+1861,Nusantara,30,232000,4.5,3,Wisatawan Reguler
+1862,Nusantara,28,556000,4.2,1,Anak Muda/Backpacker
+1863,Nusantara,36,395000,1.6,3,Wisatawan Reguler
+1864,Nusantara,47,428000,1.5,2,Wisatawan Reguler
+1865,Nusantara,32,292000,1.5,3,Anak Muda/Backpacker
+1866,Mancanegara,39,1015000,4.9,2,Wisatawan Premium
+1867,Nusantara,63,547000,2.6,2,Wisatawan Reguler
+1868,Nusantara,44,476000,2.3,2,Wisatawan Reguler
+1869,Nusantara,36,313000,3.9,3,Wisatawan Reguler
+1870,Nusantara,35,483000,0.5,4,Keluarga/Rombongan
+1871,Mancanegara,36,1336000,7.1,1,Wisatawan Premium
+1872,Nusantara,8,490000,2.3,6,Keluarga/Rombongan
+1873,Nusantara,57,468000,1.7,5,Wisatawan Reguler
+1874,Nusantara,27,485000,4.1,1,Anak Muda/Backpacker
+1875,Nusantara,15,316000,3.2,5,Keluarga/Rombongan
+1876,Nusantara,29,90000,2.6,2,Anak Muda/Backpacker
+1877,Nusantara,33,522000,2.8,1,Anak Muda/Backpacker
+1878,Nusantara,21,268000,1.6,3,Anak Muda/Backpacker
+1879,Nusantara,42,623000,5.2,4,Wisatawan Reguler
+1880,Nusantara,8,447000,2.1,3,Anak Muda/Backpacker
+1881,Nusantara,35,55000,1.4,4,Keluarga/Rombongan
+1882,Nusantara,30,184000,0.5,2,Anak Muda/Backpacker
+1883,Nusantara,15,50000,1.1,3,Anak Muda/Backpacker
+1884,Nusantara,14,364000,2.7,4,Keluarga/Rombongan
+1885,Nusantara,32,362000,1.7,3,Anak Muda/Backpacker
+1886,Nusantara,31,586000,0.5,2,Anak Muda/Backpacker
+1887,Nusantara,42,430000,4.6,2,Wisatawan Reguler
+1888,Nusantara,44,208000,6.4,3,Wisatawan Reguler
+1889,Nusantara,35,197000,4.5,6,Keluarga/Rombongan
+1890,Nusantara,50,504000,1.9,3,Wisatawan Reguler
+1891,Nusantara,25,268000,3.0,4,Keluarga/Rombongan
+1892,Nusantara,33,50000,1.7,4,Keluarga/Rombongan
+1893,Nusantara,8,50000,3.6,1,Anak Muda/Backpacker
+1894,Nusantara,13,209000,3.5,4,Keluarga/Rombongan
+1895,Nusantara,43,283000,0.6,6,Keluarga/Rombongan
+1896,Nusantara,20,135000,3.1,4,Keluarga/Rombongan
+1897,Nusantara,30,87000,4.6,2,Anak Muda/Backpacker
+1898,Nusantara,48,251000,2.6,1,Wisatawan Reguler
+1899,Nusantara,8,414000,2.2,2,Anak Muda/Backpacker
+1900,Nusantara,8,380000,3.3,2,Anak Muda/Backpacker
+1901,Nusantara,49,407000,3.0,2,Wisatawan Reguler
+1902,Nusantara,42,368000,3.6,3,Wisatawan Reguler
+1903,Nusantara,58,191000,4.5,2,Wisatawan Reguler
+1904,Nusantara,28,229000,3.8,1,Anak Muda/Backpacker
+1905,Nusantara,49,532000,5.1,2,Wisatawan Reguler
+1906,Nusantara,39,223000,3.2,4,Wisatawan Reguler
+1907,Nusantara,32,248000,2.7,2,Anak Muda/Backpacker
+1908,Nusantara,19,268000,2.0,3,Anak Muda/Backpacker
+1909,Nusantara,27,438000,3.4,4,Keluarga/Rombongan
+1910,Nusantara,42,163000,4.6,4,Wisatawan Reguler
+1911,Mancanegara,40,971000,5.3,1,Wisatawan Premium
+1912,Nusantara,8,428000,2.5,5,Keluarga/Rombongan
+1913,Nusantara,25,927000,3.3,3,Wisatawan Premium
+1914,Nusantara,21,270000,1.4,4,Keluarga/Rombongan
+1915,Nusantara,24,234000,3.1,1,Anak Muda/Backpacker
+1916,Nusantara,36,50000,4.1,1,Wisatawan Reguler
+1917,Nusantara,47,326000,5.1,3,Wisatawan Reguler
+1918,Nusantara,29,646000,3.7,3,Anak Muda/Backpacker
+1919,Nusantara,43,314000,6.4,3,Wisatawan Reguler
+1920,Nusantara,40,201000,2.4,1,Wisatawan Reguler
+1921,Nusantara,43,357000,3.4,3,Wisatawan Reguler
+1922,Nusantara,34,318000,3.5,2,Wisatawan Reguler
+1923,Nusantara,27,244000,5.8,4,Keluarga/Rombongan
+1924,Nusantara,56,250000,3.0,3,Wisatawan Reguler
+1925,Nusantara,27,224000,3.3,6,Keluarga/Rombongan
+1926,Nusantara,28,527000,3.4,4,Keluarga/Rombongan
+1927,Nusantara,54,362000,2.3,2,Wisatawan Reguler
+1928,Nusantara,24,310000,2.3,6,Keluarga/Rombongan
+1929,Nusantara,18,1019000,4.8,4,Wisatawan Premium
+1930,Nusantara,11,221000,4.5,2,Anak Muda/Backpacker
+1931,Nusantara,30,337000,2.0,6,Keluarga/Rombongan
+1932,Nusantara,31,256000,3.6,4,Keluarga/Rombongan
+1933,Mancanegara,28,1343000,5.3,1,Wisatawan Premium
+1934,Nusantara,28,503000,4.2,4,Keluarga/Rombongan
+1935,Nusantara,29,50000,0.9,2,Anak Muda/Backpacker
+1936,Nusantara,41,88000,2.3,6,Keluarga/Rombongan
+1937,Nusantara,22,414000,3.3,5,Keluarga/Rombongan
+1938,Nusantara,30,50000,2.7,4,Keluarga/Rombongan
+1939,Nusantara,20,541000,3.0,3,Anak Muda/Backpacker
+1940,Nusantara,55,453000,4.4,2,Wisatawan Reguler
+1941,Nusantara,21,364000,2.8,3,Anak Muda/Backpacker
+1942,Nusantara,20,297000,4.4,6,Keluarga/Rombongan
+1943,Nusantara,48,296000,2.3,4,Wisatawan Reguler
+1944,Nusantara,30,138000,0.6,5,Keluarga/Rombongan
+1945,Nusantara,14,328000,4.4,3,Anak Muda/Backpacker
+1946,Nusantara,43,404000,2.5,2,Wisatawan Reguler
+1947,Nusantara,16,1328000,3.7,2,Wisatawan Premium
+1948,Mancanegara,53,811000,3.5,2,Wisatawan Premium
+1949,Nusantara,46,467000,0.8,5,Keluarga/Rombongan
+1950,Nusantara,30,376000,4.6,5,Keluarga/Rombongan
+1951,Nusantara,29,247000,0.8,3,Anak Muda/Backpacker
+1952,Nusantara,8,326000,2.9,4,Keluarga/Rombongan
+1953,Nusantara,11,75000,4.7,6,Keluarga/Rombongan
+1954,Nusantara,57,194000,3.4,5,Wisatawan Reguler
+1955,Nusantara,13,198000,3.4,6,Keluarga/Rombongan
+1956,Nusantara,24,408000,3.8,5,Keluarga/Rombongan
+1957,Nusantara,23,370000,4.6,3,Anak Muda/Backpacker
+1958,Nusantara,17,675000,3.2,2,Anak Muda/Backpacker
+1959,Nusantara,31,52000,0.5,6,Keluarga/Rombongan
+1960,Nusantara,33,99000,1.8,4,Keluarga/Rombongan
+1961,Nusantara,22,454000,3.2,2,Anak Muda/Backpacker
+1962,Nusantara,24,560000,3.5,3,Anak Muda/Backpacker
+1963,Nusantara,34,312000,4.8,3,Wisatawan Reguler
+1964,Nusantara,8,411000,3.3,3,Anak Muda/Backpacker
+1965,Nusantara,33,455000,2.7,1,Anak Muda/Backpacker
+1966,Nusantara,37,421000,4.5,2,Wisatawan Reguler
+1967,Nusantara,43,362000,5.5,6,Keluarga/Rombongan
+1968,Nusantara,60,50000,3.8,1,Wisatawan Reguler
+1969,Nusantara,33,183000,2.7,3,Anak Muda/Backpacker
+1970,Nusantara,26,191000,3.4,6,Keluarga/Rombongan
+1971,Nusantara,8,388000,3.7,5,Keluarga/Rombongan
+1972,Nusantara,50,514000,6.5,3,Wisatawan Reguler
+1973,Nusantara,8,329000,3.7,3,Anak Muda/Backpacker
+1974,Nusantara,26,202000,2.3,5,Keluarga/Rombongan
+1975,Nusantara,24,277000,3.7,2,Anak Muda/Backpacker
+1976,Nusantara,18,120000,3.4,5,Keluarga/Rombongan
+1977,Nusantara,47,686000,2.2,3,Wisatawan Reguler
+1978,Nusantara,57,529000,1.9,3,Wisatawan Reguler
+1979,Nusantara,29,180000,2.7,5,Keluarga/Rombongan
+1980,Nusantara,57,259000,4.9,3,Wisatawan Reguler
+1981,Nusantara,23,614000,3.2,3,Anak Muda/Backpacker
+1982,Nusantara,17,503000,4.0,2,Anak Muda/Backpacker
+1983,Nusantara,39,121000,3.6,4,Wisatawan Reguler
+1984,Nusantara,35,349000,3.6,2,Wisatawan Reguler
+1985,Nusantara,43,389000,3.8,5,Keluarga/Rombongan
+1986,Nusantara,29,495000,3.1,6,Keluarga/Rombongan
+1987,Nusantara,9,382000,2.5,1,Anak Muda/Backpacker
+1988,Nusantara,21,425000,3.1,4,Keluarga/Rombongan
+1989,Mancanegara,38,1188000,6.5,3,Wisatawan Premium
+1990,Nusantara,26,66000,3.3,2,Anak Muda/Backpacker
+1991,Mancanegara,17,1267000,5.8,2,Wisatawan Premium
+1992,Mancanegara,43,754000,6.3,2,Wisatawan Premium
+1993,Nusantara,28,177000,3.4,5,Keluarga/Rombongan
+1994,Nusantara,39,50000,1.3,3,Wisatawan Reguler
+1995,Nusantara,55,687000,3.7,6,Wisatawan Reguler
+1996,Nusantara,18,218000,1.8,4,Keluarga/Rombongan
+1997,Nusantara,23,170000,4.8,5,Keluarga/Rombongan
+1998,Nusantara,29,425000,3.4,5,Keluarga/Rombongan
+1999,Nusantara,15,421000,4.0,4,Keluarga/Rombongan
+2000,Nusantara,28,617000,4.2,2,Wisatawan Premium
+2001,Nusantara,28,402000,4.0,1,Anak Muda/Backpacker
+2002,Nusantara,13,310000,2.6,4,Keluarga/Rombongan
+2003,Nusantara,24,358000,2.9,3,Anak Muda/Backpacker
+2004,Nusantara,36,201000,3.8,4,Wisatawan Reguler
+2005,Nusantara,19,244000,2.8,6,Keluarga/Rombongan
+2006,Nusantara,54,455000,3.6,5,Wisatawan Reguler
+2007,Nusantara,23,201000,0.5,4,Keluarga/Rombongan
+2008,Nusantara,35,260000,3.5,5,Keluarga/Rombongan
+2009,Nusantara,47,308000,0.7,2,Wisatawan Reguler
+2010,Nusantara,33,112000,6.1,1,Wisatawan Reguler
+2011,Nusantara,17,246000,3.8,2,Anak Muda/Backpacker
+2012,Nusantara,17,419000,3.7,3,Anak Muda/Backpacker
+2013,Nusantara,29,348000,2.8,6,Keluarga/Rombongan
+2014,Nusantara,32,329000,3.3,1,Anak Muda/Backpacker
+2015,Nusantara,36,252000,4.2,1,Wisatawan Reguler
+2016,Nusantara,35,374000,4.2,3,Wisatawan Reguler
+2017,Nusantara,24,330000,3.5,6,Keluarga/Rombongan
+2018,Nusantara,29,514000,2.1,1,Anak Muda/Backpacker
+2019,Nusantara,15,364000,4.0,5,Keluarga/Rombongan
+2020,Nusantara,16,430000,0.7,1,Anak Muda/Backpacker
+2021,Nusantara,27,201000,2.4,2,Anak Muda/Backpacker
+2022,Nusantara,20,231000,3.5,5,Keluarga/Rombongan
+2023,Nusantara,8,398000,3.1,2,Anak Muda/Backpacker
+2024,Nusantara,30,419000,3.1,4,Keluarga/Rombongan
+2025,Nusantara,29,467000,3.1,3,Anak Muda/Backpacker
+2026,Mancanegara,26,988000,6.2,2,Wisatawan Premium
+2027,Nusantara,8,50000,5.7,3,Anak Muda/Backpacker
+2028,Nusantara,35,155000,2.6,6,Keluarga/Rombongan
+2029,Nusantara,8,50000,4.3,2,Anak Muda/Backpacker
+2030,Nusantara,42,333000,2.6,5,Keluarga/Rombongan
+2031,Nusantara,46,677000,4.9,2,Wisatawan Premium
+2032,Nusantara,30,416000,0.8,2,Anak Muda/Backpacker
+2033,Nusantara,23,55000,1.6,5,Keluarga/Rombongan
+2034,Nusantara,33,149000,0.7,2,Anak Muda/Backpacker
+2035,Nusantara,26,234000,4.9,4,Keluarga/Rombongan
+2036,Nusantara,22,339000,3.5,4,Keluarga/Rombongan
+2037,Nusantara,22,692000,1.3,2,Anak Muda/Backpacker
+2038,Nusantara,36,262000,2.1,3,Wisatawan Reguler
+2039,Nusantara,23,220000,2.8,4,Keluarga/Rombongan
+2040,Nusantara,34,333000,1.8,2,Anak Muda/Backpacker
+2041,Nusantara,22,473000,3.5,4,Keluarga/Rombongan
+2042,Nusantara,32,267000,3.2,6,Keluarga/Rombongan
+2043,Mancanegara,25,1073000,0.5,3,Wisatawan Premium
+2044,Nusantara,27,692000,2.7,5,Keluarga/Rombongan
+2045,Nusantara,30,290000,4.2,6,Keluarga/Rombongan
+2046,Nusantara,28,266000,4.2,4,Keluarga/Rombongan
+2047,Nusantara,46,136000,4.9,2,Wisatawan Reguler
+2048,Nusantara,37,210000,3.0,6,Keluarga/Rombongan
+2049,Nusantara,42,426000,1.5,1,Wisatawan Reguler
+2050,Nusantara,34,205000,5.1,3,Wisatawan Reguler
+2051,Nusantara,21,288000,2.6,6,Keluarga/Rombongan
+2052,Nusantara,30,760000,4.1,3,Wisatawan Premium
+2053,Nusantara,36,186000,2.1,3,Wisatawan Reguler
+2054,Nusantara,11,455000,3.5,5,Keluarga/Rombongan
+2055,Nusantara,28,364000,1.6,6,Keluarga/Rombongan
+2056,Nusantara,10,287000,2.6,2,Anak Muda/Backpacker
+2057,Nusantara,51,50000,4.1,2,Wisatawan Reguler
+2058,Nusantara,8,781000,2.5,1,Anak Muda/Backpacker
+2059,Nusantara,24,263000,1.9,3,Anak Muda/Backpacker
+2060,Nusantara,19,429000,1.8,2,Anak Muda/Backpacker
+2061,Nusantara,22,239000,5.0,5,Keluarga/Rombongan
+2062,Nusantara,28,414000,1.7,2,Anak Muda/Backpacker
+2063,Nusantara,8,662000,4.9,3,Anak Muda/Backpacker
+2064,Nusantara,33,66000,4.8,3,Wisatawan Reguler
+2065,Nusantara,19,309000,4.6,2,Anak Muda/Backpacker
+2066,Nusantara,44,227000,1.4,4,Wisatawan Reguler
+2067,Nusantara,35,526000,2.6,6,Keluarga/Rombongan
+2068,Nusantara,67,427000,3.2,3,Wisatawan Reguler
+2069,Nusantara,20,653000,3.9,5,Keluarga/Rombongan
+2070,Nusantara,23,272000,5.7,3,Anak Muda/Backpacker
+2071,Nusantara,29,379000,1.3,4,Keluarga/Rombongan
+2072,Nusantara,32,183000,2.3,5,Keluarga/Rombongan
+2073,Nusantara,34,164000,5.5,3,Wisatawan Reguler
+2074,Mancanegara,17,655000,6.7,1,Wisatawan Premium
+2075,Nusantara,30,291000,1.4,5,Keluarga/Rombongan
+2076,Nusantara,27,629000,2.8,5,Keluarga/Rombongan
+2077,Mancanegara,66,857000,5.5,2,Wisatawan Premium
+2078,Nusantara,41,491000,2.1,4,Wisatawan Reguler
+2079,Nusantara,28,588000,3.9,3,Anak Muda/Backpacker
+2080,Nusantara,8,216000,3.4,5,Keluarga/Rombongan
+2081,Nusantara,49,491000,2.4,5,Wisatawan Reguler
+2082,Nusantara,24,613000,1.6,3,Anak Muda/Backpacker
+2083,Nusantara,26,430000,2.9,2,Anak Muda/Backpacker
+2084,Nusantara,45,404000,4.3,2,Wisatawan Reguler
+2085,Nusantara,44,196000,3.6,1,Wisatawan Reguler
+2086,Nusantara,12,277000,3.7,5,Keluarga/Rombongan
+2087,Nusantara,10,721000,3.4,4,Keluarga/Rombongan
+2088,Nusantara,58,445000,0.5,4,Wisatawan Reguler
+2089,Nusantara,27,120000,2.0,2,Anak Muda/Backpacker
+2090,Nusantara,29,542000,1.9,4,Keluarga/Rombongan
+2091,Nusantara,26,220000,1.5,5,Keluarga/Rombongan
+2092,Nusantara,16,158000,3.2,2,Anak Muda/Backpacker
+2093,Nusantara,49,319000,1.4,5,Wisatawan Reguler
+2094,Nusantara,28,418000,3.9,3,Anak Muda/Backpacker
+2095,Nusantara,34,712000,4.6,5,Keluarga/Rombongan
+2096,Nusantara,36,144000,4.5,2,Wisatawan Reguler
+2097,Nusantara,27,151000,4.4,1,Anak Muda/Backpacker
+2098,Mancanegara,36,755000,1.5,2,Anak Muda/Backpacker
+2099,Nusantara,18,384000,4.1,5,Keluarga/Rombongan
+2100,Nusantara,20,305000,2.9,5,Keluarga/Rombongan
+2101,Nusantara,32,50000,1.8,5,Keluarga/Rombongan
+2102,Nusantara,47,422000,2.0,1,Wisatawan Reguler
+2103,Nusantara,48,721000,3.2,3,Wisatawan Reguler
+2104,Nusantara,29,665000,2.9,1,Anak Muda/Backpacker
+2105,Nusantara,32,189000,3.3,3,Wisatawan Reguler
+2106,Nusantara,16,339000,2.6,3,Anak Muda/Backpacker
+2107,Nusantara,55,434000,4.9,5,Wisatawan Reguler
+2108,Nusantara,46,497000,3.7,5,Wisatawan Reguler
+2109,Nusantara,45,579000,2.2,1,Wisatawan Reguler
+2110,Mancanegara,45,673000,5.6,1,Wisatawan Premium
+2111,Nusantara,50,59000,5.2,2,Wisatawan Reguler
+2112,Nusantara,51,510000,2.4,5,Wisatawan Reguler
+2113,Nusantara,61,159000,1.4,3,Wisatawan Reguler
+2114,Nusantara,17,514000,3.6,2,Anak Muda/Backpacker
+2115,Nusantara,24,319000,2.0,2,Anak Muda/Backpacker
+2116,Nusantara,21,523000,4.0,3,Anak Muda/Backpacker
+2117,Nusantara,28,1612000,1.7,4,Wisatawan Premium
+2118,Nusantara,24,544000,3.6,4,Keluarga/Rombongan
+2119,Nusantara,42,623000,4.7,6,Keluarga/Rombongan
+2120,Nusantara,21,487000,3.9,5,Keluarga/Rombongan
+2121,Nusantara,17,433000,2.1,5,Keluarga/Rombongan
+2122,Nusantara,36,69000,4.0,4,Wisatawan Reguler
+2123,Nusantara,55,259000,3.4,2,Wisatawan Reguler
+2124,Nusantara,59,342000,2.3,2,Wisatawan Reguler
+2125,Nusantara,9,193000,1.4,3,Anak Muda/Backpacker
+2126,Nusantara,29,548000,3.8,4,Keluarga/Rombongan
+2127,Nusantara,42,587000,3.5,2,Wisatawan Reguler
+2128,Nusantara,44,659000,3.4,1,Wisatawan Reguler
+2129,Nusantara,25,263000,3.8,3,Anak Muda/Backpacker
+2130,Nusantara,35,338000,2.3,3,Wisatawan Reguler
+2131,Nusantara,55,485000,3.2,4,Wisatawan Reguler
+2132,Nusantara,20,632000,0.9,2,Anak Muda/Backpacker
+2133,Nusantara,30,453000,4.3,2,Anak Muda/Backpacker
+2134,Nusantara,21,375000,4.3,5,Keluarga/Rombongan
+2135,Nusantara,26,518000,1.6,4,Keluarga/Rombongan
+2136,Nusantara,24,61000,4.8,3,Anak Muda/Backpacker
+2137,Nusantara,22,275000,1.8,6,Keluarga/Rombongan
+2138,Nusantara,43,217000,5.8,2,Wisatawan Reguler
+2139,Nusantara,53,418000,3.4,2,Wisatawan Reguler
+2140,Nusantara,34,151000,4.1,5,Keluarga/Rombongan
+2141,Nusantara,53,391000,1.4,3,Wisatawan Reguler
+2142,Nusantara,34,283000,2.4,3,Wisatawan Reguler
+2143,Nusantara,37,179000,2.8,3,Wisatawan Reguler
+2144,Nusantara,28,671000,2.7,2,Anak Muda/Backpacker
+2145,Nusantara,36,306000,2.4,5,Keluarga/Rombongan
+2146,Nusantara,31,50000,3.4,3,Anak Muda/Backpacker
+2147,Nusantara,18,337000,1.8,5,Keluarga/Rombongan
+2148,Nusantara,35,356000,2.4,3,Wisatawan Reguler
+2149,Nusantara,44,376000,3.6,5,Wisatawan Reguler
+2150,Nusantara,24,292000,4.5,5,Keluarga/Rombongan
+2151,Nusantara,27,485000,5.4,5,Keluarga/Rombongan
+2152,Nusantara,47,341000,4.4,2,Wisatawan Reguler
+2153,Nusantara,37,516000,3.0,4,Wisatawan Reguler
+2154,Nusantara,39,369000,1.8,1,Wisatawan Reguler
+2155,Nusantara,23,330000,0.7,4,Keluarga/Rombongan
+2156,Nusantara,16,50000,4.3,2,Anak Muda/Backpacker
+2157,Nusantara,41,489000,3.3,4,Wisatawan Reguler
+2158,Nusantara,35,588000,2.9,2,Wisatawan Reguler
+2159,Nusantara,35,775000,5.1,4,Wisatawan Premium
+2160,Nusantara,58,611000,2.7,4,Wisatawan Reguler
+2161,Nusantara,35,115000,5.3,3,Wisatawan Reguler
+2162,Nusantara,17,1248000,0.7,6,Keluarga/Rombongan
+2163,Nusantara,23,161000,1.4,3,Anak Muda/Backpacker
+2164,Nusantara,45,385000,4.5,3,Wisatawan Reguler
+2165,Nusantara,39,393000,1.9,3,Wisatawan Reguler
+2166,Mancanegara,27,1141000,4.5,2,Wisatawan Premium
+2167,Nusantara,16,257000,4.4,6,Keluarga/Rombongan
+2168,Nusantara,37,217000,0.9,6,Keluarga/Rombongan
+2169,Nusantara,20,511000,4.3,6,Keluarga/Rombongan
+2170,Nusantara,51,624000,2.7,2,Wisatawan Reguler
+2171,Nusantara,29,305000,2.2,3,Anak Muda/Backpacker
+2172,Nusantara,21,131000,3.5,1,Anak Muda/Backpacker
+2173,Nusantara,36,256000,2.9,5,Keluarga/Rombongan
+2174,Nusantara,32,378000,3.7,3,Wisatawan Reguler
+2175,Nusantara,42,457000,2.3,4,Wisatawan Reguler
+2176,Nusantara,45,226000,1.1,2,Wisatawan Reguler
+2177,Nusantara,49,195000,2.2,2,Wisatawan Reguler
+2178,Nusantara,30,93000,4.4,2,Anak Muda/Backpacker
+2179,Nusantara,15,624000,4.8,4,Keluarga/Rombongan
+2180,Nusantara,18,162000,3.0,4,Keluarga/Rombongan
+2181,Nusantara,60,282000,3.1,3,Wisatawan Reguler
+2182,Nusantara,25,329000,3.0,2,Anak Muda/Backpacker
+2183,Nusantara,39,328000,3.3,2,Wisatawan Reguler
+2184,Nusantara,34,301000,2.8,5,Keluarga/Rombongan
+2185,Nusantara,29,227000,4.0,4,Keluarga/Rombongan
+2186,Nusantara,22,453000,0.5,5,Keluarga/Rombongan
+2187,Nusantara,17,391000,2.2,5,Keluarga/Rombongan
+2188,Nusantara,39,157000,2.9,2,Wisatawan Reguler
+2189,Nusantara,57,482000,4.1,4,Wisatawan Reguler
+2190,Nusantara,22,374000,1.8,6,Keluarga/Rombongan
+2191,Mancanegara,37,828000,4.2,1,Wisatawan Premium
+2192,Nusantara,34,136000,1.7,4,Keluarga/Rombongan
+2193,Nusantara,15,536000,2.9,2,Anak Muda/Backpacker
+2194,Nusantara,53,73000,2.0,1,Wisatawan Reguler
+2195,Nusantara,20,508000,4.3,6,Keluarga/Rombongan
+2196,Nusantara,24,383000,1.3,1,Anak Muda/Backpacker
+2197,Nusantara,27,396000,4.5,1,Anak Muda/Backpacker
+2198,Nusantara,8,272000,3.7,5,Keluarga/Rombongan
+2199,Nusantara,51,179000,2.8,5,Wisatawan Reguler
+2200,Nusantara,27,507000,1.8,3,Anak Muda/Backpacker
+2201,Nusantara,17,209000,3.2,3,Anak Muda/Backpacker
+2202,Nusantara,18,124000,2.3,1,Anak Muda/Backpacker
+2203,Nusantara,17,264000,2.3,3,Anak Muda/Backpacker
+2204,Nusantara,44,117000,2.9,3,Wisatawan Reguler
+2205,Mancanegara,35,1552000,3.3,3,Wisatawan Premium
+2206,Nusantara,11,184000,2.4,2,Anak Muda/Backpacker
+2207,Nusantara,9,214000,3.7,3,Anak Muda/Backpacker
+2208,Nusantara,34,185000,3.4,4,Keluarga/Rombongan
+2209,Nusantara,35,340000,4.5,4,Wisatawan Reguler
+2210,Nusantara,48,671000,2.1,5,Wisatawan Reguler
+2211,Nusantara,29,440000,4.0,2,Anak Muda/Backpacker
+2212,Nusantara,30,105000,1.7,2,Anak Muda/Backpacker
+2213,Nusantara,42,469000,3.6,3,Wisatawan Reguler
+2214,Mancanegara,41,1072000,5.1,2,Wisatawan Premium
+2215,Nusantara,20,140000,4.4,4,Keluarga/Rombongan
+2216,Nusantara,50,346000,4.3,3,Wisatawan Reguler
+2217,Nusantara,33,78000,2.9,6,Keluarga/Rombongan
+2218,Nusantara,39,318000,2.2,4,Wisatawan Reguler
+2219,Nusantara,33,50000,2.0,3,Anak Muda/Backpacker
+2220,Nusantara,46,111000,3.9,4,Wisatawan Reguler
+2221,Nusantara,32,1040000,1.2,2,Wisatawan Premium
+2222,Nusantara,44,225000,3.3,3,Wisatawan Reguler
+2223,Nusantara,29,172000,3.4,5,Keluarga/Rombongan
+2224,Nusantara,39,520000,3.9,2,Wisatawan Reguler
+2225,Nusantara,18,348000,1.8,4,Keluarga/Rombongan
+2226,Nusantara,45,525000,2.6,5,Keluarga/Rombongan
+2227,Nusantara,28,79000,4.3,2,Anak Muda/Backpacker
+2228,Nusantara,33,326000,5.0,6,Keluarga/Rombongan
+2229,Nusantara,18,50000,4.1,4,Keluarga/Rombongan
+2230,Nusantara,35,442000,2.4,1,Anak Muda/Backpacker
+2231,Nusantara,42,321000,2.1,2,Wisatawan Reguler
+2232,Nusantara,23,317000,2.7,3,Anak Muda/Backpacker
+2233,Nusantara,37,694000,4.0,1,Wisatawan Premium
+2234,Nusantara,9,327000,4.1,5,Keluarga/Rombongan
+2235,Nusantara,8,562000,3.4,4,Keluarga/Rombongan
+2236,Nusantara,32,401000,4.3,4,Keluarga/Rombongan
+2237,Nusantara,28,50000,3.8,4,Keluarga/Rombongan
+2238,Nusantara,21,167000,2.4,5,Keluarga/Rombongan
+2239,Mancanegara,43,1332000,6.0,1,Wisatawan Premium
+2240,Nusantara,49,617000,2.8,3,Wisatawan Reguler
+2241,Nusantara,16,332000,4.1,4,Keluarga/Rombongan
+2242,Nusantara,29,311000,2.2,3,Anak Muda/Backpacker
+2243,Nusantara,32,396000,3.8,6,Keluarga/Rombongan
+2244,Nusantara,42,781000,2.4,3,Wisatawan Reguler
+2245,Nusantara,16,575000,3.0,2,Anak Muda/Backpacker
+2246,Nusantara,17,50000,3.9,3,Anak Muda/Backpacker
+2247,Nusantara,18,469000,2.9,4,Keluarga/Rombongan
+2248,Nusantara,22,288000,0.5,2,Anak Muda/Backpacker
+2249,Nusantara,45,590000,3.6,4,Wisatawan Reguler
+2250,Mancanegara,51,1516000,6.4,2,Wisatawan Premium
+2251,Nusantara,29,333000,5.0,2,Anak Muda/Backpacker
+2252,Nusantara,31,404000,3.8,1,Anak Muda/Backpacker
+2253,Nusantara,48,50000,5.1,4,Wisatawan Reguler
+2254,Nusantara,43,330000,1.3,2,Wisatawan Reguler
+2255,Nusantara,27,215000,3.0,3,Anak Muda/Backpacker
+2256,Nusantara,27,261000,2.3,2,Anak Muda/Backpacker
+2257,Nusantara,35,584000,1.1,4,Keluarga/Rombongan
+2258,Mancanegara,39,1551000,4.7,1,Wisatawan Premium
+2259,Nusantara,26,265000,3.2,1,Anak Muda/Backpacker
+2260,Nusantara,30,117000,4.5,2,Anak Muda/Backpacker
+2261,Nusantara,27,908000,2.7,4,Wisatawan Premium
+2262,Nusantara,49,195000,3.3,3,Wisatawan Reguler
+2263,Nusantara,31,337000,3.3,4,Keluarga/Rombongan
+2264,Nusantara,20,298000,2.5,3,Anak Muda/Backpacker
+2265,Mancanegara,36,1138000,4.3,2,Wisatawan Premium
+2266,Nusantara,48,252000,1.5,4,Wisatawan Reguler
+2267,Nusantara,15,450000,4.5,2,Anak Muda/Backpacker
+2268,Nusantara,38,281000,2.2,3,Wisatawan Reguler
+2269,Nusantara,26,239000,2.6,4,Keluarga/Rombongan
+2270,Nusantara,8,553000,2.8,1,Anak Muda/Backpacker
+2271,Nusantara,33,512000,3.7,5,Keluarga/Rombongan
+2272,Nusantara,45,297000,3.9,1,Wisatawan Reguler
+2273,Nusantara,30,402000,1.8,2,Anak Muda/Backpacker
+2274,Nusantara,21,594000,3.5,3,Anak Muda/Backpacker
+2275,Nusantara,32,317000,3.4,1,Anak Muda/Backpacker
+2276,Nusantara,8,261000,3.7,2,Anak Muda/Backpacker
+2277,Nusantara,29,581000,4.5,6,Keluarga/Rombongan
+2278,Nusantara,30,556000,3.4,3,Anak Muda/Backpacker
+2279,Nusantara,55,184000,0.5,5,Wisatawan Reguler
+2280,Nusantara,16,803000,2.5,5,Keluarga/Rombongan
+2281,Nusantara,18,490000,1.8,4,Keluarga/Rombongan
+2282,Nusantara,64,423000,2.8,2,Wisatawan Reguler
+2283,Nusantara,20,184000,5.2,6,Keluarga/Rombongan
+2284,Nusantara,15,502000,2.7,4,Keluarga/Rombongan
+2285,Nusantara,20,447000,2.1,4,Keluarga/Rombongan
+2286,Nusantara,27,482000,4.0,2,Anak Muda/Backpacker
+2287,Nusantara,51,439000,2.5,2,Wisatawan Reguler
+2288,Nusantara,32,685000,3.1,2,Wisatawan Premium
+2289,Nusantara,46,428000,4.8,1,Wisatawan Reguler
+2290,Nusantara,43,519000,4.2,1,Wisatawan Reguler
+2291,Nusantara,23,301000,2.7,3,Anak Muda/Backpacker
+2292,Nusantara,48,140000,3.2,6,Keluarga/Rombongan
+2293,Nusantara,38,185000,1.5,5,Keluarga/Rombongan
+2294,Nusantara,23,362000,4.0,1,Anak Muda/Backpacker
+2295,Nusantara,30,430000,4.9,3,Wisatawan Reguler
+2296,Nusantara,45,1142000,1.7,5,Wisatawan Premium
+2297,Nusantara,20,375000,5.0,2,Anak Muda/Backpacker
+2298,Nusantara,23,860000,5.1,3,Wisatawan Premium
+2299,Nusantara,28,426000,2.7,4,Keluarga/Rombongan
+2300,Nusantara,17,69000,2.9,4,Keluarga/Rombongan
+2301,Nusantara,16,1321000,1.7,4,Wisatawan Premium
+2302,Nusantara,28,323000,4.7,4,Keluarga/Rombongan
+2303,Nusantara,22,414000,1.2,6,Keluarga/Rombongan
+2304,Nusantara,47,411000,0.5,6,Keluarga/Rombongan
+2305,Nusantara,28,99000,2.7,6,Keluarga/Rombongan
+2306,Nusantara,33,142000,0.9,6,Keluarga/Rombongan
+2307,Nusantara,31,401000,1.7,4,Keluarga/Rombongan
+2308,Nusantara,55,473000,2.8,6,Wisatawan Reguler
+2309,Nusantara,8,604000,2.3,6,Keluarga/Rombongan
+2310,Nusantara,34,242000,2.6,5,Keluarga/Rombongan
+2311,Nusantara,26,458000,4.4,4,Keluarga/Rombongan
+2312,Nusantara,42,491000,6.5,2,Wisatawan Reguler
+2313,Nusantara,18,282000,2.6,5,Keluarga/Rombongan
+2314,Nusantara,45,73000,0.9,2,Wisatawan Reguler
+2315,Nusantara,14,212000,2.0,1,Anak Muda/Backpacker
+2316,Nusantara,23,329000,4.3,6,Keluarga/Rombongan
+2317,Nusantara,33,296000,3.6,1,Anak Muda/Backpacker
+2318,Nusantara,8,287000,3.4,1,Anak Muda/Backpacker
+2319,Nusantara,13,479000,2.0,5,Keluarga/Rombongan
+2320,Nusantara,36,309000,1.8,4,Keluarga/Rombongan
+2321,Nusantara,9,50000,2.2,1,Anak Muda/Backpacker
+2322,Nusantara,38,531000,3.4,3,Wisatawan Reguler
+2323,Mancanegara,36,1010000,3.1,1,Wisatawan Premium
+2324,Nusantara,11,343000,1.9,2,Anak Muda/Backpacker
+2325,Nusantara,15,442000,2.8,4,Keluarga/Rombongan
+2326,Nusantara,25,677000,0.9,6,Keluarga/Rombongan
+2327,Nusantara,40,269000,4.9,1,Wisatawan Reguler
+2328,Nusantara,25,225000,1.8,3,Anak Muda/Backpacker
+2329,Nusantara,30,63000,3.0,1,Anak Muda/Backpacker
+2330,Nusantara,29,526000,3.6,1,Anak Muda/Backpacker
+2331,Nusantara,26,476000,2.3,1,Anak Muda/Backpacker
+2332,Nusantara,19,202000,2.3,4,Keluarga/Rombongan
+2333,Nusantara,47,137000,4.7,4,Wisatawan Reguler
+2334,Nusantara,24,721000,2.1,1,Anak Muda/Backpacker
+2335,Nusantara,18,203000,4.7,3,Anak Muda/Backpacker
+2336,Nusantara,13,451000,1.7,2,Anak Muda/Backpacker
+2337,Nusantara,33,340000,3.9,4,Keluarga/Rombongan
+2338,Nusantara,15,608000,5.4,4,Keluarga/Rombongan
+2339,Nusantara,12,245000,5.6,4,Keluarga/Rombongan
+2340,Nusantara,23,203000,1.3,2,Anak Muda/Backpacker
+2341,Nusantara,57,446000,4.1,3,Wisatawan Reguler
+2342,Nusantara,19,77000,4.2,2,Anak Muda/Backpacker
+2343,Mancanegara,37,883000,2.9,3,Wisatawan Premium
+2344,Nusantara,42,198000,3.8,4,Wisatawan Reguler
+2345,Nusantara,40,436000,5.5,4,Wisatawan Reguler
+2346,Nusantara,30,187000,1.4,3,Anak Muda/Backpacker
+2347,Nusantara,40,664000,4.2,2,Wisatawan Premium
+2348,Nusantara,26,102000,5.5,4,Keluarga/Rombongan
+2349,Nusantara,27,562000,0.5,1,Anak Muda/Backpacker
+2350,Nusantara,33,205000,5.6,4,Wisatawan Reguler
+2351,Nusantara,26,347000,3.2,2,Anak Muda/Backpacker
+2352,Nusantara,12,267000,3.8,6,Keluarga/Rombongan
+2353,Mancanegara,36,908000,6.2,2,Wisatawan Premium
+2354,Nusantara,46,669000,6.0,2,Wisatawan Premium
+2355,Nusantara,41,566000,3.4,5,Keluarga/Rombongan
+2356,Mancanegara,42,677000,4.0,1,Wisatawan Premium
+2357,Nusantara,9,252000,2.7,2,Anak Muda/Backpacker
+2358,Nusantara,32,282000,1.8,5,Keluarga/Rombongan
+2359,Nusantara,24,296000,2.0,1,Anak Muda/Backpacker
+2360,Nusantara,26,451000,3.5,4,Keluarga/Rombongan
+2361,Nusantara,55,433000,3.7,3,Wisatawan Reguler
+2362,Nusantara,21,58000,5.0,2,Anak Muda/Backpacker
+2363,Mancanegara,26,1352000,6.3,1,Wisatawan Premium
+2364,Nusantara,30,743000,4.0,5,Keluarga/Rombongan
+2365,Mancanegara,34,897000,2.2,1,Wisatawan Premium
+2366,Nusantara,8,266000,2.0,1,Anak Muda/Backpacker
+2367,Nusantara,19,298000,2.2,5,Keluarga/Rombongan
+2368,Nusantara,37,520000,4.4,4,Wisatawan Reguler
+2369,Nusantara,43,249000,2.0,6,Keluarga/Rombongan
+2370,Nusantara,16,207000,3.6,2,Anak Muda/Backpacker
+2371,Nusantara,18,150000,3.7,2,Anak Muda/Backpacker
+2372,Nusantara,8,384000,5.0,3,Anak Muda/Backpacker
+2373,Nusantara,29,50000,1.8,2,Anak Muda/Backpacker
+2374,Nusantara,35,672000,1.1,3,Anak Muda/Backpacker
+2375,Nusantara,14,348000,3.0,4,Keluarga/Rombongan
+2376,Nusantara,14,332000,4.7,4,Keluarga/Rombongan
+2377,Nusantara,23,342000,3.7,2,Anak Muda/Backpacker
+2378,Nusantara,33,86000,2.0,3,Anak Muda/Backpacker
+2379,Nusantara,31,604000,3.7,2,Anak Muda/Backpacker
+2380,Nusantara,49,473000,5.3,1,Wisatawan Reguler
+2381,Nusantara,13,50000,4.2,3,Anak Muda/Backpacker
+2382,Nusantara,14,314000,3.2,2,Anak Muda/Backpacker
+2383,Nusantara,39,307000,4.5,2,Wisatawan Reguler
+2384,Nusantara,48,557000,3.6,2,Wisatawan Reguler
+2385,Nusantara,9,560000,2.4,1,Anak Muda/Backpacker
+2386,Nusantara,14,238000,4.3,2,Anak Muda/Backpacker
+2387,Nusantara,22,449000,5.3,6,Keluarga/Rombongan
+2388,Nusantara,33,437000,2.4,1,Anak Muda/Backpacker
+2389,Nusantara,16,181000,4.5,6,Keluarga/Rombongan
+2390,Nusantara,25,152000,5.6,4,Keluarga/Rombongan
+2391,Nusantara,28,188000,3.0,2,Anak Muda/Backpacker
+2392,Nusantara,33,307000,2.1,3,Anak Muda/Backpacker
+2393,Nusantara,24,604000,2.8,2,Anak Muda/Backpacker
+2394,Nusantara,47,458000,3.0,4,Wisatawan Reguler
+2395,Nusantara,8,463000,3.3,4,Keluarga/Rombongan
+2396,Nusantara,39,75000,1.5,6,Keluarga/Rombongan
+2397,Nusantara,51,187000,1.8,5,Wisatawan Reguler
+2398,Nusantara,11,801000,3.0,3,Anak Muda/Backpacker
+2399,Nusantara,28,298000,4.7,2,Anak Muda/Backpacker
+2400,Nusantara,24,409000,4.3,2,Anak Muda/Backpacker
+2401,Nusantara,26,329000,0.5,3,Anak Muda/Backpacker
+2402,Nusantara,42,314000,5.2,1,Wisatawan Reguler
+2403,Nusantara,24,122000,3.8,1,Anak Muda/Backpacker
+2404,Nusantara,25,319000,0.5,3,Anak Muda/Backpacker
+2405,Nusantara,16,311000,2.7,2,Anak Muda/Backpacker
+2406,Nusantara,34,128000,2.3,1,Anak Muda/Backpacker
+2407,Nusantara,30,392000,2.4,3,Anak Muda/Backpacker
+2408,Nusantara,29,397000,3.3,5,Keluarga/Rombongan
+2409,Nusantara,36,270000,1.6,6,Keluarga/Rombongan
+2410,Nusantara,53,50000,4.6,3,Wisatawan Reguler
+2411,Nusantara,8,287000,4.9,5,Keluarga/Rombongan
+2412,Nusantara,8,85000,4.8,2,Anak Muda/Backpacker
+2413,Nusantara,8,382000,1.3,5,Keluarga/Rombongan
+2414,Nusantara,34,223000,1.0,2,Anak Muda/Backpacker
+2415,Nusantara,35,336000,4.2,2,Wisatawan Reguler
+2416,Nusantara,24,507000,3.4,4,Keluarga/Rombongan
+2417,Nusantara,44,192000,3.1,6,Keluarga/Rombongan
+2418,Nusantara,51,230000,4.4,1,Wisatawan Reguler
+2419,Nusantara,56,278000,3.0,2,Wisatawan Reguler
+2420,Nusantara,23,519000,0.9,3,Anak Muda/Backpacker
+2421,Nusantara,39,327000,2.3,5,Keluarga/Rombongan
+2422,Nusantara,41,136000,2.7,3,Wisatawan Reguler
+2423,Nusantara,30,285000,3.4,4,Keluarga/Rombongan
+2424,Nusantara,25,198000,0.9,5,Keluarga/Rombongan
+2425,Nusantara,32,202000,3.1,5,Keluarga/Rombongan
+2426,Nusantara,36,183000,3.1,4,Keluarga/Rombongan
+2427,Nusantara,47,383000,3.0,5,Wisatawan Reguler
+2428,Nusantara,13,299000,2.9,5,Keluarga/Rombongan
+2429,Nusantara,21,481000,2.4,5,Keluarga/Rombongan
+2430,Mancanegara,50,817000,5.9,2,Wisatawan Premium
+2431,Mancanegara,36,979000,1.6,1,Wisatawan Premium
+2432,Nusantara,24,462000,3.0,4,Keluarga/Rombongan
+2433,Nusantara,18,340000,5.1,2,Anak Muda/Backpacker
+2434,Nusantara,59,544000,4.1,2,Wisatawan Reguler
+2435,Mancanegara,44,260000,5.1,1,Wisatawan Reguler
+2436,Mancanegara,34,467000,2.0,2,Anak Muda/Backpacker
+2437,Nusantara,8,223000,4.1,2,Anak Muda/Backpacker
+2438,Nusantara,44,79000,2.8,2,Wisatawan Reguler
+2439,Nusantara,11,181000,2.2,2,Anak Muda/Backpacker
+2440,Nusantara,37,469000,2.7,3,Wisatawan Reguler
+2441,Nusantara,24,681000,0.5,3,Anak Muda/Backpacker
+2442,Nusantara,35,281000,1.1,2,Anak Muda/Backpacker
+2443,Nusantara,42,554000,5.1,4,Wisatawan Reguler
+2444,Nusantara,9,77000,1.1,2,Anak Muda/Backpacker
+2445,Nusantara,31,372000,2.9,3,Anak Muda/Backpacker
+2446,Nusantara,28,108000,3.7,2,Anak Muda/Backpacker
+2447,Nusantara,28,495000,3.3,4,Keluarga/Rombongan
+2448,Nusantara,35,425000,4.3,1,Wisatawan Reguler
+2449,Mancanegara,17,2114000,4.1,3,Wisatawan Premium
+2450,Nusantara,8,265000,1.9,6,Keluarga/Rombongan
+2451,Nusantara,31,353000,0.9,2,Anak Muda/Backpacker
+2452,Nusantara,31,50000,2.3,2,Anak Muda/Backpacker
+2453,Nusantara,46,148000,4.7,1,Wisatawan Reguler
+2454,Nusantara,30,50000,4.1,2,Anak Muda/Backpacker
+2455,Nusantara,51,234000,5.0,4,Wisatawan Reguler
+2456,Nusantara,47,316000,2.9,4,Wisatawan Reguler
+2457,Nusantara,36,194000,2.3,4,Keluarga/Rombongan
+2458,Nusantara,26,349000,6.6,1,Anak Muda/Backpacker
+2459,Nusantara,26,344000,4.2,3,Anak Muda/Backpacker
+2460,Nusantara,44,369000,3.5,3,Wisatawan Reguler
+2461,Nusantara,62,235000,2.5,3,Wisatawan Reguler
+2462,Nusantara,43,750000,2.3,2,Wisatawan Reguler
+2463,Nusantara,43,740000,5.0,5,Wisatawan Premium
+2464,Nusantara,38,326000,1.6,1,Anak Muda/Backpacker
+2465,Nusantara,46,292000,3.3,1,Wisatawan Reguler
+2466,Nusantara,24,703000,3.4,6,Keluarga/Rombongan
+2467,Mancanegara,47,140000,4.7,3,Wisatawan Reguler
+2468,Mancanegara,37,935000,4.5,1,Wisatawan Premium
+2469,Mancanegara,20,752000,5.7,1,Wisatawan Premium
+2470,Nusantara,16,261000,4.0,3,Anak Muda/Backpacker
+2471,Nusantara,8,205000,2.4,2,Anak Muda/Backpacker
+2472,Nusantara,41,323000,4.3,1,Wisatawan Reguler
+2473,Nusantara,8,251000,1.6,3,Anak Muda/Backpacker
+2474,Nusantara,43,251000,1.7,3,Wisatawan Reguler
+2475,Nusantara,54,406000,2.5,2,Wisatawan Reguler
+2476,Nusantara,56,558000,3.3,3,Wisatawan Reguler
+2477,Nusantara,36,254000,1.9,2,Anak Muda/Backpacker
+2478,Nusantara,42,635000,3.7,4,Wisatawan Reguler
+2479,Nusantara,33,128000,2.6,6,Keluarga/Rombongan
+2480,Nusantara,20,535000,2.6,5,Keluarga/Rombongan
+2481,Nusantara,21,58000,1.2,6,Keluarga/Rombongan
+2482,Nusantara,21,116000,2.6,2,Anak Muda/Backpacker
+2483,Nusantara,21,110000,2.5,3,Anak Muda/Backpacker
+2484,Nusantara,33,320000,4.1,1,Anak Muda/Backpacker
+2485,Nusantara,60,325000,3.3,3,Wisatawan Reguler
+2486,Nusantara,50,221000,4.0,2,Wisatawan Reguler
+2487,Nusantara,27,554000,4.0,3,Anak Muda/Backpacker
+2488,Nusantara,40,316000,2.4,3,Wisatawan Reguler
+2489,Nusantara,9,400000,3.8,2,Anak Muda/Backpacker
+2490,Nusantara,39,437000,4.0,4,Wisatawan Reguler
+2491,Nusantara,8,532000,3.9,3,Anak Muda/Backpacker
+2492,Nusantara,40,52000,1.9,2,Wisatawan Reguler
+2493,Nusantara,52,286000,1.9,6,Keluarga/Rombongan
+2494,Nusantara,59,470000,4.4,4,Wisatawan Reguler
+2495,Nusantara,39,236000,2.6,2,Wisatawan Reguler
+2496,Nusantara,19,247000,3.1,3,Anak Muda/Backpacker
+2497,Nusantara,34,297000,1.9,2,Anak Muda/Backpacker
+2498,Nusantara,31,533000,1.4,3,Anak Muda/Backpacker
+2499,Nusantara,35,191000,4.5,2,Wisatawan Reguler
+2500,Nusantara,23,280000,3.5,2,Anak Muda/Backpacker

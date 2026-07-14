@@ -1,0 +1,70 @@
+table Dim_Tanggal
+	lineageTag: 9eee48ad-f33b-42f4-8982-3671815c771c
+	dataCategory: Time
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7db220e1-35cc-4eda-822e-54d06f0b211c
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Tahun
+		dataType: int64
+		lineageTag: d70efbba-6786-4c99-bece-4bbfe07f17f4
+		summarizeBy: none
+		sourceColumn: Tahun
+
+	column BulanNo
+		dataType: int64
+		lineageTag: f9faa6de-c1f5-40a5-af65-87ccfb6e5a1f
+		summarizeBy: none
+		sourceColumn: BulanNo
+
+	column NamaBulan
+		dataType: string
+		lineageTag: 96788cff-cfb5-498b-a537-236a735e0e46
+		summarizeBy: none
+		sourceColumn: NamaBulan
+
+	column Kuartal
+		dataType: string
+		lineageTag: 8bbec279-f4c7-4eef-ad7d-1d4e43c02379
+		summarizeBy: none
+		sourceColumn: Kuartal
+
+	column NamaHari
+		dataType: string
+		lineageTag: 70499ea1-9cb9-4db9-a624-188df4a4dc4e
+		summarizeBy: none
+		sourceColumn: NamaHari
+
+	column JenisHari
+		dataType: string
+		lineageTag: 10012cd4-4c51-45c8-bcb2-f543cd65dcb7
+		summarizeBy: none
+		sourceColumn: JenisHari
+
+	column TahunBulan
+		dataType: string
+		lineageTag: ca50caf3-f1e3-4702-8c19-94e877f4e360
+		summarizeBy: none
+		sourceColumn: TahunBulan
+
+	column AwalBulan
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: f186b3f3-437c-4f00-9287-a2b0da063fb0
+		summarizeBy: none
+		sourceColumn: AwalBulan
+
+	partition Dim_Tanggal = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Dim_Tanggal.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Tahun", Int64.Type}, {"BulanNo", Int64.Type}, {"NamaBulan", type text}, {"Kuartal", type text}, {"NamaHari", type text}, {"JenisHari", type text}, {"TahunBulan", type text}, {"AwalBulan", type datetime}})
+				in
+				    Typed
+

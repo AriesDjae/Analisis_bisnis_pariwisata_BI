@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block heading %}📣 Pemasaran (S2){% endblock %}
+{% block subheading %}Manajer Pemasaran · prioritas kanal & penargetan segmen{% endblock %}
+{% block content %}
+{% set k = data.kpi %}
+<div class="kpi-row">
+  <div class="kpi"><div class="k-label">Kanal Terbaik</div>
+    <div class="k-val">Instagram</div></div>
+  <div class="kpi"><div class="k-label">Efektivitas Teratas</div>
+    <div class="k-val pos">{{ "%.0f"|format(k.kanal_teratas_koef.value) }}<span style="font-size:13px;color:var(--muted)"> /jt</span></div></div>
+  <div class="kpi"><div class="k-label">Akurasi Regresi (R²)</div>
+    <div class="k-val">{{ k.r2_kanal.value }}</div></div>
+</div>
+
+<div class="grid c2">
+  <div class="card">
+    <span class="kode">I2.1 · ESTIMATION · REGRESI LINIER</span>
+    <h3>Efektivitas Kanal Promosi</h3>
+    <div class="desc">Tambahan kunjungan per Rp 1 juta biaya → keputusan K2.1 (alokasi promosi)</div>
+    <div class="chart-wrap"><canvas id="cKanal"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.kanal.labels|length }} kanal</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Kanal</th><th class="num">Pengunjung / juta Rp</th>
+            <th class="num">R²</th><th>Kekuatan Model</th></tr></thead>
+          <tbody>
+          {% for kn in data.kanal.labels %}
+            {% set r2 = data.kanal.r2[loop.index0] %}
+            <tr><td><b>{{ kn }}</b></td>
+            <td class="num">{{ "%.1f"|format(data.kanal.data[loop.index0]) }}</td>
+            <td class="num">{{ "%.2f"|format(r2) }}</td>
+            <td><span class="tag kl {{ 'hemat' if r2>=0.7 else 'sesuai' if r2>=0.4 else 'over' }}">{{ 'Kuat' if r2>=0.7 else 'Sedang' if r2>=0.4 else 'Lemah' }}</span></td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+  <div class="card">
+    <span class="kode">I2.2 · CLUSTERING · K-MEANS (4 persona)</span>
+    <h3>Segmentasi Pengunjung</h3>
+    <div class="desc">Usia vs pengeluaran per persona → keputusan K2.2 (paket/kampanye)</div>
+    <div class="chart-wrap"><canvas id="cSeg"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · profil {{ data.seg_tbl|length }} persona</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Persona</th><th class="num">Porsi</th><th class="num">Usia</th>
+            <th class="num">Pengeluaran</th><th class="num">Rombongan</th></tr></thead>
+          <tbody>
+          {% for s in data.seg_tbl %}
+            <tr><td><b>{{ s.Persona }}</b></td><td class="num">{{ s.Pct }}%</td>
+            <td class="num">{{ s.Usia }}</td><td class="num">Rp {{ "{:,.0f}".format(s.Spend) }}</td>
+            <td class="num">{{ s.Rombongan }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const kanal={{ data.kanal|tojson }}, scatter={{ data.scatter|tojson }};
+new Chart(cKanal,{type:'bar',data:{labels:kanal.labels,datasets:[{data:kanal.data,
+  backgroundColor:PAL.cat,borderRadius:6}]},
+  options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},
+  tooltip:{callbacks:{label:(it)=>it.raw.toFixed(0)+' pengunjung / juta Rp'}}},
+  scales:{x:{title:{display:true,text:'Pengunjung / juta Rp'}}}}});
+
+const ds=Object.keys(scatter).map((p,i)=>({label:p,data:scatter[p],
+  backgroundColor:PAL.cat[i%4]+'99',pointRadius:3}));
+new Chart(cSeg,{type:'scatter',data:{datasets:ds},options:{maintainAspectRatio:false,
+  plugins:{legend:{position:'top',labels:{boxWidth:8,font:{size:10}}}},
+  scales:{x:{title:{display:true,text:'Usia'}},
+  y:{title:{display:true,text:'Pengeluaran'},ticks:{callback:rupiah}}}}});
+</script>
+{% endblock %}

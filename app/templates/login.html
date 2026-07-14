@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Masuk · BI Pariwisata Yogyakarta</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login-card">
+    <div class="lo-brand">
+      <div class="em">🏛️</div>
+      <h2>BI Pariwisata Yogyakarta</h2>
+      <span>Masuk sesuai peran stakeholder</span>
+    </div>
+    {% with msgs = get_flashed_messages() %}
+      {% for m in msgs %}<div class="err">{{ m }}</div>{% endfor %}
+    {% endwith %}
+    <form method="post">
+      <div class="field">
+        <label>Username</label>
+        <input name="username" autofocus autocomplete="username" placeholder="operasional / pemasaran / keuangan">
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <input name="password" type="password" autocomplete="current-password" placeholder="••••">
+      </div>
+      <button class="btn btn-primary">Masuk</button>
+    </form>
+    <div class="hint">
+      <b>Akun demo</b> (username · password):<br>
+      🎯 <code>operasional · s1</code> — Kepala Operasional (S1)<br>
+      📣 <code>pemasaran · s2</code> — Manajer Pemasaran (S2)<br>
+      💰 <code>keuangan · s3</code> — Manajer Keuangan (S3)<br>
+      📊 <code>admin · admin</code> — akses penuh semua dashboard
+    </div>
+  </div>
+</div>
+</body>
+</html>

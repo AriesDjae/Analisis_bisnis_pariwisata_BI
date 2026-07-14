@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% set p = PAGES[page] %}
+{% block heading %}{{ p.ikon }} {{ p.judul }} — Ringkasan{% endblock %}
+{% block subheading %}{{ p.stakeholder }} · akses garis besar (lintas peran){% endblock %}
+{% block content %}
+<div class="notice">
+  <span>🔒</span>
+  <div>Anda masuk sebagai <b>{{ session.nama }}</b>. Dashboard <b>{{ p.judul }}</b> adalah
+  milik <b>{{ p.stakeholder }}</b>, jadi hanya <b>ringkasan garis besar</b> yang ditampilkan.
+  Untuk detail penuh, gunakan akun peran terkait.</div>
+</div>
+<div class="sum-grid">
+  {% for c in cards %}
+  <div class="sum-card">
+    <span class="kode">{{ c.kode }}</span>
+    <h4>{{ c.judul }}</h4>
+    <p>{{ c.ringkas }}</p>
+  </div>
+  {% else %}
+  <p>Belum ada ringkasan.</p>
+  {% endfor %}
+</div>
+{% endblock %}

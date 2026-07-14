@@ -1,0 +1,54 @@
+table Segmen_Representatif
+	lineageTag: d82316f9-20b2-41dc-9377-9f7a495ad676
+
+	column Titik
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 746e0e9d-dcda-4215-ad23-1d2042af2a31
+		summarizeBy: none
+		sourceColumn: Titik
+
+	column Persona
+		dataType: string
+		lineageTag: 76b0a879-ea76-405b-9a32-7b2f159c2f21
+		summarizeBy: none
+		sourceColumn: Persona
+
+	column RataUsia
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: cd129a1d-2433-4a2f-b8c6-60c795913b8b
+		summarizeBy: average
+		sourceColumn: RataUsia
+
+	column RataPengeluaran
+		dataType: double
+		formatString: "Rp" #,##0
+		lineageTag: bb0072a7-31f3-46d6-ae54-ff02bb146916
+		summarizeBy: average
+		sourceColumn: RataPengeluaran
+
+	column Jumlah
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 2f09ca57-eefc-4ddc-97c6-54490cec746c
+		summarizeBy: sum
+		sourceColumn: Jumlah
+
+	column RataRombongan
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: c3d00e91-b1b0-43ef-a6de-d6c69324b037
+		summarizeBy: average
+		sourceColumn: RataRombongan
+
+	partition Segmen_Representatif = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Segmen_Representatif.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Titik", Int64.Type}, {"Persona", type text}, {"RataUsia", type number}, {"RataPengeluaran", type number}, {"Jumlah", Int64.Type}, {"RataRombongan", type number}})
+				in
+				    Typed
+

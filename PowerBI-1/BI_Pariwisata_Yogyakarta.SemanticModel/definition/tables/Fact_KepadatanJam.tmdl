@@ -1,0 +1,45 @@
+table Fact_KepadatanJam
+	lineageTag: 7bec4d75-9456-4d56-964f-94fb507b42d7
+
+	column Jam
+		dataType: string
+		lineageTag: 98ecbd77-41de-40d7-b144-2bcc76c9b22d
+		summarizeBy: none
+		sourceColumn: Jam
+
+	column Klaster
+		dataType: string
+		lineageTag: 72e2ecf8-f56f-4e01-bb88-96e014464ba3
+		summarizeBy: none
+		sourceColumn: Klaster
+
+	column Hari
+		dataType: string
+		lineageTag: ce83b2f6-2f48-41ff-9dd4-ef620502451a
+		summarizeBy: none
+		sourceColumn: Hari
+		sortByColumn: HariNo
+
+	column Pengunjung
+		dataType: int64
+		formatString: #,##0
+		lineageTag: a5924d02-1875-4047-af2f-cb1e6b833c84
+		summarizeBy: sum
+		sourceColumn: Pengunjung
+
+	column HariNo
+		dataType: int64
+		lineageTag: e37e426c-a249-4a2f-a878-d20e2b60053f
+		summarizeBy: none
+		sourceColumn: HariNo
+
+	partition Fact_KepadatanJam = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Fact_KepadatanJam.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Jam", type text}, {"Klaster", type text}, {"Hari", type text}, {"Pengunjung", Int64.Type}, {"HariNo", Int64.Type}})
+				in
+				    Typed
+

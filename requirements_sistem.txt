@@ -1,0 +1,8 @@
+# Dependensi sistem ETL + dashboard BI Pariwisata Yogyakarta
+pandas
+numpy
+scikit-learn
+statsmodels
+openpyxl
+SQLAlchemy>=2.0
+Flask>=3.0

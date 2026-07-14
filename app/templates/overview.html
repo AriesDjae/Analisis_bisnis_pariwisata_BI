@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block heading %}📊 Overview{% endblock %}
+{% block subheading %}Ringkasan menyeluruh · dapat diakses semua stakeholder{% endblock %}
+{% block content %}
+{% set k = data.kpi %}
+<div class="kpi-row">
+  <div class="kpi"><div class="k-label">Total Pengunjung 2024</div>
+    <div class="k-val">{{ "{:,.0f}".format(k.total_pengunjung_2024.value) }}</div></div>
+  <div class="kpi"><div class="k-label">Total Pendapatan 2024</div>
+    <div class="k-val">Rp {{ "%.1f"|format(k.total_pendapatan_2024.value/1e9) }} M</div></div>
+  <div class="kpi"><div class="k-label">Pertumbuhan YoY</div>
+    <div class="k-val pos">+{{ k.yoy_pengunjung.value }}%</div></div>
+  <div class="kpi"><div class="k-label">Kanal Teratas</div>
+    <div class="k-val">{{ "%.0f"|format(k.kanal_teratas_koef.value) }}<span style="font-size:13px;color:var(--muted)"> /jt · IG</span></div></div>
+</div>
+
+{# panel alert/target #}
+<div class="alerts">
+  {% for a in data.alert %}
+  <div class="alert-item" style="border-left-color:{{ a.color }}">
+    <div class="alert-ico" style="background:{{ a.color }}">{{ a.ikon }}</div>
+    <div><div class="a-label">{{ a.label }}</div><div class="a-text">{{ a.text }}</div></div>
+  </div>
+  {% endfor %}
+</div>
+
+{# filter periode #}
+<div class="filters">
+  <span class="flabel">Periode:</span>
+  <a href="{{ url_for('overview', tahun='all') }}" class="{{ 'on' if data.tahun=='all' }}">Semua</a>
+  {% for y in data.tahun_opsi %}
+    <a href="{{ url_for('overview', tahun=y) }}" class="{{ 'on' if data.tahun|string==y|string }}">{{ y }}</a>
+  {% endfor %}
+</div>
+
+<div class="card" style="margin-bottom:16px">
+  <h3>Kunjungan & Pendapatan per Destinasi</h3>
+  <div class="desc">Alokasi dari total resmi bulanan · terkalibrasi (jumlah semua destinasi = angka resmi){% if data.tahun!='all' %} · tahun {{ data.tahun }}{% endif %}</div>
+  <div class="chart-wrap tall"><canvas id="cDest"></canvas></div>
+
+  <details class="dtab" open>
+    <summary>Tabel data pendukung · {{ data.destinasi.labels|length }} destinasi</summary>
+    <div class="dtab-scroll">
+      <table>
+        <thead><tr><th>Destinasi</th><th class="num">Pengunjung</th>
+          <th class="num">Pendapatan</th><th class="num">Rp / Pengunjung</th></tr></thead>
+        <tbody>
+        {% for d in data.destinasi.labels %}
+          <tr><td><b>{{ d }}</b></td>
+          <td class="num">{{ "{:,.0f}".format(data.destinasi.pengunjung[loop.index0]) }}</td>
+          <td class="num">Rp {{ "%.2f"|format(data.destinasi.pendapatan[loop.index0]/1e9) }} M</td>
+          <td class="num">Rp {{ "{:,.0f}".format(data.destinasi.pendapatan[loop.index0] / data.destinasi.pengunjung[loop.index0]) if data.destinasi.pengunjung[loop.index0] else '-' }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</div>
+
+<div class="grid c2">
+  <div class="card">
+    <h3>Tren Kunjungan Bulanan</h3>
+    <div class="desc">Agregasi kunjungan harian (termasuk hari hasil simulasi auto-update)</div>
+    <div class="chart-wrap"><canvas id="cKunj"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.kunj_tren.labels|length }} bulan</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Bulan</th><th class="num">Pengunjung</th><th class="num">Δ Bulan Lalu</th></tr></thead>
+          <tbody>
+          {% for l in data.kunj_tren.labels %}
+            {% set v = data.kunj_tren.data[loop.index0] %}
+            {% set prev = data.kunj_tren.data[loop.index0-1] if loop.index0 > 0 else 0 %}
+            <tr><td>{{ l }}</td><td class="num">{{ "{:,.0f}".format(v) }}</td>
+            <td class="num">{{ "%+.1f"|format((v-prev)/prev*100) ~ '%' if prev else '–' }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+  <div class="card">
+    <h3>Tren Pendapatan Bulanan</h3>
+    <div class="desc">Pendapatan resmi bulanan 2022–2024 (anchor)</div>
+    <div class="chart-wrap"><canvas id="cRev"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.rev_tren.labels|length }} bulan</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Bulan</th><th class="num">Pendapatan</th><th class="num">Δ Bulan Lalu</th></tr></thead>
+          <tbody>
+          {% for l in data.rev_tren.labels %}
+            {% set v = data.rev_tren.data[loop.index0] %}
+            {% set prev = data.rev_tren.data[loop.index0-1] if loop.index0 > 0 else 0 %}
+            <tr><td>{{ l }}</td><td class="num">Rp {{ "%.2f"|format(v/1e9) }} M</td>
+            <td class="num">{{ "%+.1f"|format((v-prev)/prev*100) ~ '%' if prev else '–' }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+
+<div class="card" style="margin-top:16px">
+  <h3>Ringkasan 6 Insight (5 teknik data mining)</h3>
+  <div class="desc">Peta kebutuhan informasi I1.1–I3.2 → keputusan stakeholder</div>
+  <table>
+    <thead><tr><th>Peran</th><th>Kode</th><th>Insight</th><th>Ringkas</th></tr></thead>
+    <tbody>
+    {% for i in data.insight %}
+      <tr><td>{{ i.role }}</td><td><b>{{ i.kode }}</b></td><td>{{ i.judul }}</td>
+      <td style="color:var(--muted)">{{ i.ringkas }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const kunj={{ data.kunj_tren|tojson }}, rev={{ data.rev_tren|tojson }}, dest={{ data.destinasi|tojson }};
+// destinasi: satu sumbu (pengunjung); pendapatan tampil di tooltip
+new Chart(cDest,{type:'bar',data:{labels:dest.labels,datasets:[{label:'Pengunjung',
+  data:dest.pengunjung,backgroundColor:PAL.aqua,borderRadius:5}]},
+  options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},
+  tooltip:{callbacks:{afterLabel:(it)=>'Pendapatan: Rp '+(dest.pendapatan[it.dataIndex]/1e9).toFixed(1)+' M',
+    label:(it)=>'Pengunjung: '+it.raw.toLocaleString()}}},
+  scales:{x:{ticks:{callback:rupiah}}}}});
+new Chart(cKunj,{type:'line',data:{labels:kunj.labels,datasets:[{label:'Pengunjung',
+  data:kunj.data,borderColor:PAL.aqua,backgroundColor:'rgba(25,158,112,.12)',fill:true,
+  tension:.3,pointRadius:0,borderWidth:2}]},options:{maintainAspectRatio:false,
+  plugins:{legend:{display:false}},scales:{y:{ticks:{callback:rupiah}}}}});
+new Chart(cRev,{type:'line',data:{labels:rev.labels,datasets:[{label:'Pendapatan',
+  data:rev.data,borderColor:PAL.biru,backgroundColor:'rgba(42,120,214,.10)',fill:true,
+  tension:.3,pointRadius:2,borderWidth:2}]},options:{maintainAspectRatio:false,
+  plugins:{legend:{display:false}},scales:{y:{ticks:{callback:rupiah}}}}});
+</script>
+{% endblock %}

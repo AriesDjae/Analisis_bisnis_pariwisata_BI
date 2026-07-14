@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block heading %}🎯 Operasional (S1){% endblock %}
+{% block subheading %}Kepala Operasional · persiapan kapasitas & penjadwalan petugas{% endblock %}
+{% block content %}
+{% set k = data.kpi %}
+<div class="kpi-row">
+  <div class="kpi"><div class="k-label">Rata-rata Prediksi 7 Hari</div>
+    <div class="k-val">{{ "{:,.0f}".format(k.rata2_forecast_harian.value) }}<span style="font-size:13px;color:var(--muted)"> /hari</span></div></div>
+  <div class="kpi"><div class="k-label">Akurasi (MAPE)</div>
+    <div class="k-val pos">{{ k.mape_visit.value }}%</div></div>
+  <div class="kpi"><div class="k-label">Jam Padat</div>
+    <div class="k-val">{{ data.heat.padat[0] }}–{{ data.heat.padat[-1] }}</div></div>
+</div>
+
+{# alert kapasitas petugas #}
+<div class="alerts">
+  <div class="alert-item" style="border-left-color:{{ data.alert.color }}">
+    <div class="alert-ico" style="background:{{ data.alert.color }}">{{ data.alert.ikon }}</div>
+    <div><div class="a-label">{{ data.alert.label }}</div><div class="a-text">{{ data.alert.text }}</div></div>
+  </div>
+</div>
+
+{# filter jenis hari #}
+<div class="filters">
+  <span class="flabel">Jenis hari:</span>
+  <a href="{{ url_for('operasional', hari='semua') }}" class="{{ 'on' if data.hari=='semua' }}">Semua</a>
+  <a href="{{ url_for('operasional', hari='kerja') }}" class="{{ 'on' if data.hari=='kerja' }}">Hari kerja</a>
+  <a href="{{ url_for('operasional', hari='akhirpekan') }}" class="{{ 'on' if data.hari=='akhirpekan' }}">Akhir pekan</a>
+</div>
+
+<div class="grid c2">
+  <div class="card">
+    <span class="kode">I1.1 · FORECASTING · HOLT-WINTERS (seasonal=7)</span>
+    <h3>Prediksi Kunjungan Harian 7 Hari</h3>
+    <div class="desc">8 minggu aktual + prediksi 7 hari ke depan → keputusan K1.1 (kapasitas harian)</div>
+    <div class="chart-wrap tall"><canvas id="cFc"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.hist.labels|length + data.forecast.labels|length }} hari</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Tanggal</th><th class="num">Pengunjung</th><th>Jenis</th>
+            <th class="num">% Kapasitas</th></tr></thead>
+          <tbody>
+          {% for l in data.hist.labels %}
+            <tr><td>{{ l }}</td><td class="num">{{ "{:,.0f}".format(data.hist.data[loop.index0]) }}</td>
+            <td>Aktual</td>
+            <td class="num">{{ "%.0f"|format(data.hist.data[loop.index0] / data.kapasitas * 100) }}%</td></tr>
+          {% endfor %}
+          {% for l in data.forecast.labels %}
+            <tr class="fc"><td>{{ l }}</td><td class="num">{{ "{:,.0f}".format(data.forecast.data[loop.index0]) }}</td>
+            <td>Prediksi</td>
+            <td class="num">{{ "%.0f"|format(data.forecast.data[loop.index0] / data.kapasitas * 100) }}%</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+  <div class="card">
+    <span class="kode">I1.2 · CLUSTERING · K-MEANS (3 klaster)</span>
+    <h3>Kepadatan Jam × Hari</h3>
+    <div class="desc">Klaster kepadatan (Sepi/Sedang/Padat) → keputusan K1.2 (jumlah petugas)</div>
+    <div class="chart-wrap tall"><canvas id="cHeat"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.heat.jam|length }} jam × {{ data.heat.hari|length }} hari</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Jam</th>
+            {% for h in data.heat.hari %}<th class="num">{{ h }}</th>{% endfor %}
+            <th class="num">Total</th><th>Klaster</th></tr></thead>
+          <tbody>
+          {% for j in data.heat.jam %}
+            {% set ji = loop.index0 %}
+            <tr><td><b>{{ j }}</b></td>
+            {% for h in data.heat.hari %}
+              <td class="num">{{ "{:,.0f}".format(data.heat.matrix[ji][loop.index0]) }}</td>
+            {% endfor %}
+            <td class="num"><b>{{ "{:,.0f}".format(data.heat.total[ji]) }}</b></td>
+            <td><span class="tag kl {{ 'over' if data.heat.klaster[ji]=='Padat' else 'sesuai' if data.heat.klaster[ji]=='Sedang' else 'hemat' }}">{{ data.heat.klaster[ji] }}</span></td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const hist={{ data.hist|tojson }}, fc={{ data.forecast|tojson }}, heat={{ data.heat|tojson }};
+
+// gabung histori + forecast pada 1 sumbu
+const labels=hist.labels.concat(fc.labels);
+const dHist=hist.data.concat(new Array(fc.data.length).fill(null));
+const dFc=new Array(hist.data.length-1).fill(null).concat([hist.data[hist.data.length-1]]).concat(fc.data);
+new Chart(cFc,{type:'line',data:{labels,datasets:[
+  {label:'Aktual (8 minggu)',data:dHist,borderColor:PAL.actual,borderWidth:2,pointRadius:0,tension:.25},
+  {label:'Prediksi 7 hari',data:dFc,borderColor:PAL.forecast,borderWidth:2.5,
+   pointRadius:3,pointBackgroundColor:PAL.forecast,tension:.25,borderDash:[]}]},
+  options:{maintainAspectRatio:false,interaction:{intersect:false,mode:'index'},
+  scales:{y:{ticks:{callback:rupiah}},x:{ticks:{maxTicksLimit:12}}}}});
+
+// heatmap: encoding MAGNITUDE -> satu-hue sequential (terang=sepi, gelap=padat)
+const maxV=Math.max(...heat.matrix.flat()), minV=Math.min(...heat.matrix.flat());
+// ramp terracotta 3-stop: #fbe6da (terang) -> #eb6834 -> #8a2f10 (gelap)
+function lerp(a,b,t){return a.map((c,i)=>Math.round(c+(b[i]-c)*t));}
+const S0=[251,230,218],S1=[235,104,52],S2=[138,47,16];
+function color(v){let t=(v-minV)/(maxV-minV||1);const rgb=t<.5?lerp(S0,S1,t*2):lerp(S1,S2,(t-.5)*2);
+  return `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`;}
+const ds=heat.hari.map((h,hi)=>({label:h,data:heat.jam.map((_,ji)=>1),
+  backgroundColor:heat.jam.map((_,ji)=>color(heat.matrix[ji][hi])),
+  borderWidth:0,barPercentage:1,categoryPercentage:1,stack:'s'}));
+new Chart(cHeat,{type:'bar',data:{labels:heat.jam,datasets:ds},
+  options:{indexAxis:'y',maintainAspectRatio:false,
+  plugins:{legend:{display:false},tooltip:{callbacks:{
+    title:(it)=>'Jam '+heat.jam[it[0].dataIndex],
+    label:(it)=>heat.hari[it.datasetIndex]+': '+heat.matrix[it.dataIndex][it.datasetIndex].toLocaleString()+' /jam'}}},
+  // sumbu-x = kolom hari: tiap dataset lebarnya 1 unit, jadi tick ditaruh di
+  // tengah tiap kolom (i+0.5) supaya nama hari sejajar dengan petaknya
+  scales:{x:{stacked:true,display:true,min:0,max:heat.hari.length,
+    grid:{display:false},border:{display:false},
+    title:{display:true,text:'Hari',font:{size:11}},
+    afterBuildTicks:(sc)=>{sc.ticks=heat.hari.map((h,i)=>({value:i+.5}));},
+    ticks:{autoSkip:false,font:{size:10},callback:(v)=>heat.hari[Math.floor(v)]}},
+   y:{stacked:true,title:{display:true,text:'Jam',font:{size:11}},
+    ticks:{autoSkip:false,font:{size:10}}}}}});
+</script>
+{% endblock %}

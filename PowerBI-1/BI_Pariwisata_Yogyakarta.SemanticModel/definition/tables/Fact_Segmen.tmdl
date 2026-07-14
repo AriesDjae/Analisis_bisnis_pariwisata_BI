@@ -1,0 +1,60 @@
+table Fact_Segmen
+	lineageTag: ea03a5ca-c710-4534-b3a1-ac9098c2d1fe
+
+	column ID
+		dataType: int64
+		formatString: #,##0
+		lineageTag: be0de4b2-15c1-42b5-92ab-0613f1164e42
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Asal
+		dataType: string
+		lineageTag: dd346267-3f0a-4701-89ba-d9bc7751931c
+		summarizeBy: none
+		sourceColumn: Asal
+
+	column Usia
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 8ec28b63-0864-4ca6-ada9-dd34e9045cb3
+		summarizeBy: average
+		sourceColumn: Usia
+
+	column Pengeluaran
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: c83c27be-6178-4d45-9d65-456eb2383a1f
+		summarizeBy: average
+		sourceColumn: Pengeluaran
+
+	column LamaKunjunganJam
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 7b03b5eb-7f3e-4717-96cf-076609fa429a
+		summarizeBy: average
+		sourceColumn: LamaKunjunganJam
+
+	column Rombongan
+		dataType: int64
+		formatString: #,##0
+		lineageTag: d77d236c-df19-47c9-949f-4695fe6314b2
+		summarizeBy: average
+		sourceColumn: Rombongan
+
+	column Persona
+		dataType: string
+		lineageTag: 7f8f6776-9bd2-4e54-900a-4accd1676fa0
+		summarizeBy: none
+		sourceColumn: Persona
+
+	partition Fact_Segmen = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Fact_Segmen.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"ID", Int64.Type}, {"Asal", type text}, {"Usia", Int64.Type}, {"Pengeluaran", Int64.Type}, {"LamaKunjunganJam", type number}, {"Rombongan", Int64.Type}, {"Persona", type text}})
+				in
+				    Typed
+

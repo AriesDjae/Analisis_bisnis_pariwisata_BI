@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "8532e4537cdf484bb31a",
+  "position": {
+    "x": 15.705521472392638,
+    "y": 123.68098159509202,
+    "z": 7000,
+    "height": 80.490797546012274,
+    "width": 1182.4948875255625,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Tanggal"
+                    }
+                  },
+                  "Property": "Tahun"
+                }
+              },
+              "queryRef": "Dim_Tanggal.Tahun",
+              "nativeQueryRef": "Tahun",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tahun'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a9515b77b12a3fa0f1e0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Tanggal"
+              }
+            },
+            "Property": "Tahun"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

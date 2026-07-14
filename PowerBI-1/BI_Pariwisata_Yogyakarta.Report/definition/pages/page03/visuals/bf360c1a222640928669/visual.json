@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "bf360c1a222640928669",
+  "position": {
+    "x": 650,
+    "y": 414,
+    "z": 7000,
+    "width": 574,
+    "height": 288,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Segmen"
+                    }
+                  },
+                  "Property": "Persona"
+                }
+              },
+              "queryRef": "Fact_Segmen.Persona",
+              "nativeQueryRef": "Persona"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Jumlah Sampel Pengunjung"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Jumlah Sampel Pengunjung",
+              "nativeQueryRef": "Jumlah Sampel Pengunjung"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Rata-rata Usia"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Rata-rata Usia",
+              "nativeQueryRef": "Rata-rata Usia"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Rata-rata Pengeluaran"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Rata-rata Pengeluaran",
+              "nativeQueryRef": "Rata-rata Pengeluaran"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Karakteristik Persona'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

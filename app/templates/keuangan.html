@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block heading %}💰 Keuangan (S3){% endblock %}
+{% block subheading %}Manajer Keuangan · proyeksi pendapatan & alokasi anggaran{% endblock %}
+{% block content %}
+{% set k = data.kpi %}
+<div class="kpi-row">
+  <div class="kpi"><div class="k-label">Proyeksi Bulan Depan</div>
+    <div class="k-val">Rp {{ "%.1f"|format(k.proyeksi_pendapatan_bln_depan.value/1e9) }} M</div></div>
+  <div class="kpi"><div class="k-label">Akurasi (MAPE)</div>
+    <div class="k-val">{{ k.mape_rev.value }}%</div></div>
+  <div class="kpi"><div class="k-label">Status Anggaran</div>
+    <div class="k-val pos">Hemat</div></div>
+</div>
+
+{# panel alert status anggaran & target #}
+<div class="alerts">
+  {% for a in data.alerts %}
+  <div class="alert-item" style="border-left-color:{{ a.color }}">
+    <div class="alert-ico" style="background:{{ a.color }}">{{ a.ikon }}</div>
+    <div><div class="a-label">{{ a.label }}</div><div class="a-text">{{ a.text }}</div></div>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="grid c2">
+  <div class="card">
+    <span class="kode">I3.1 · FORECASTING · HOLT-WINTERS (seasonal=12)</span>
+    <h3>Proyeksi Pendapatan Bulanan</h3>
+    <div class="desc">Aktual + proyeksi 3 bulan → keputusan K3.1 (target & arus kas)</div>
+    <div class="chart-wrap tall"><canvas id="cRev"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.aktual.labels|length + data.proyeksi.labels|length }} bulan</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Bulan</th><th class="num">Pendapatan</th><th>Jenis</th></tr></thead>
+          <tbody>
+          {% for l in data.aktual.labels %}
+            <tr><td>{{ l }}</td>
+            <td class="num">Rp {{ "%.2f"|format(data.aktual.data[loop.index0]/1e9) }} M</td>
+            <td>Aktual</td></tr>
+          {% endfor %}
+          {% for l in data.proyeksi.labels %}
+            <tr class="fc"><td>{{ l }}</td>
+            <td class="num">Rp {{ "%.2f"|format(data.proyeksi.data[loop.index0]/1e9) }} M</td>
+            <td>Proyeksi</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+  <div class="card">
+    <span class="kode">I3.2 · ESTIMATION · VARIANCE ANALYSIS</span>
+    <h3>Anggaran vs Realisasi</h3>
+    <div class="desc">Selisih per kategori biaya → keputusan K3.2 (prioritas alokasi)</div>
+    <div class="chart-wrap tall"><canvas id="cVar"></canvas></div>
+
+    <details class="dtab" open>
+      <summary>Tabel data pendukung · {{ data.variance.tabel|length }} kategori biaya</summary>
+      <div class="dtab-scroll">
+        <table>
+          <thead><tr><th>Kategori</th><th class="num">Anggaran</th><th class="num">Realisasi</th>
+            <th class="num">Selisih</th><th>Status</th></tr></thead>
+          <tbody>
+          {% for v in data.variance.tabel %}
+            <tr><td><b>{{ v.Kategori }}</b></td>
+            <td class="num">Rp {{ "%.2f"|format(v.Anggaran/1e9) }} M</td>
+            <td class="num">Rp {{ "%.2f"|format(v.Realisasi/1e9) }} M</td>
+            <td class="num">{{ v.Var_pct }}%</td>
+            <td><span class="tag kl {{ 'hemat' if v.Status=='Hemat' else 'over' if v.Status=='Over Budget' else 'sesuai' }}">{{ v.Status }}</span></td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const akt={{ data.aktual|tojson }}, pro={{ data.proyeksi|tojson }}, v={{ data.variance|tojson }};
+const labels=akt.labels.concat(pro.labels);
+const dA=akt.data.concat(new Array(pro.data.length).fill(null));
+const dP=new Array(akt.data.length-1).fill(null).concat([akt.data[akt.data.length-1]]).concat(pro.data);
+new Chart(cRev,{type:'line',data:{labels,datasets:[
+  {label:'Aktual',data:dA,borderColor:PAL.actual,borderWidth:2,pointRadius:2,tension:.25},
+  {label:'Proyeksi 3 bln',data:dP,borderColor:PAL.forecast,borderWidth:2.5,pointRadius:4,
+   pointBackgroundColor:PAL.forecast,tension:.25}]},
+  options:{maintainAspectRatio:false,interaction:{intersect:false,mode:'index'},
+  scales:{y:{ticks:{callback:rupiah}},x:{ticks:{maxTicksLimit:12}}}}});
+
+new Chart(cVar,{type:'bar',data:{labels:v.labels,datasets:[
+  {label:'Anggaran',data:v.anggaran,backgroundColor:PAL.grey,borderRadius:5},
+  {label:'Realisasi',data:v.realisasi,backgroundColor:PAL.aqua,borderRadius:5}]},
+  options:{maintainAspectRatio:false,plugins:{tooltip:{callbacks:{
+    label:(it)=>it.dataset.label+': Rp '+(it.raw/1e9).toFixed(2)+' M'}}},
+  scales:{y:{ticks:{callback:rupiah}}}}});
+</script>
+{% endblock %}

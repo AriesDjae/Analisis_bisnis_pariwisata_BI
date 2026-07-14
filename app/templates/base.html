@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Dashboard BI Pariwisata Yogyakarta{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><b>BI Pariwisata</b><span>Yogyakarta · Kel.1</span></div>
+    <nav class="nav">
+      {% for key,p in PAGES.items() %}
+        {% set owner = p.owner %}
+        {% set locked = not (session.role=='ALL' or session.role==owner or owner=='ALL') %}
+        <a href="{{ url_for(key) }}" class="{{ 'active' if current==key }}">
+          <span class="em">{{ p.ikon }}</span>
+          <span>{{ p.judul }}<small>{{ p.stakeholder }}</small></span>
+          {% if locked %}<span class="lock" title="Akses ringkasan saja">🔒</span>{% endif %}
+        </a>
+      {% endfor %}
+    </nav>
+    <div class="side-foot">
+      Update terakhir:<br><b>{{ last_update.run_at }}</b><br>
+      <span style="opacity:.7">mode: {{ last_update.mode }}</span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <div>
+        <h1>{% block heading %}{% endblock %}</h1>
+        <div class="sub">{% block subheading %}{% endblock %}</div>
+      </div>
+      <div class="spacer"></div>
+      {% if last_update %}
+        <span class="badge {{ 'warn' if last_update.mode=='full' }}">
+          ⟳ {{ last_update.mode }} · {{ last_update.run_at }}</span>
+      {% endif %}
+      <form method="post" action="{{ url_for('simulate') }}" style="margin:0">
+        <button class="btn btn-primary" title="Tambah 1 hari data (auto-update)">▶ Simulasi Sekarang</button>
+      </form>
+      <div class="user-chip">
+        <div class="avatar">{{ session.nama[0] }}</div>
+        <div>{{ session.nama }}<br><a href="{{ url_for('logout') }}" style="font-size:11px;color:var(--muted)">Keluar</a></div>
+      </div>
+    </header>
+
+    <div class="content">
+      {% with msgs = get_flashed_messages() %}
+        {% for m in msgs %}<div class="flash">{{ m }}</div>{% endfor %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+    </div>
+  </div>
+</div>
+<script>
+/* Palet kategorikal bertema pariwisata Yogyakarta — TERVALIDASI (colorblind-safe,
+   kontras lolos): aqua=alam/pantai, indigo=batik, terracotta=candi, biru=langit.
+   Divalidasi via dataviz/validate_palette.js (CVD ΔE 72.9, semua kontras >=3:1). */
+window.PAL={
+  aqua:'#199e70', indigo:'#4a3aa7', terracotta:'#eb6834', biru:'#2a78d6',
+  cat:['#199e70','#4a3aa7','#eb6834','#2a78d6'],   /* urutan tetap; jangan diputar */
+  actual:'#2a5f7a', forecast:'#eb6834',            /* pasangan deret waktu: aktual vs prediksi */
+  navy:'#14343B', grey:'#8D99A6'
+};
+Chart.defaults.font.family="Segoe UI,system-ui,sans-serif";
+Chart.defaults.color=getComputedStyle(document.body).getPropertyValue('--muted');
+Chart.defaults.plugins.legend.labels.usePointStyle=true;
+function rupiah(x){x=+x;if(Math.abs(x)>=1e9)return(x/1e9).toFixed(1)+' M';
+  if(Math.abs(x)>=1e6)return(x/1e6).toFixed(0)+' Jt';
+  if(Math.abs(x)>=1e3)return(x/1e3).toFixed(0)+' rb';return x.toFixed(0);}
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

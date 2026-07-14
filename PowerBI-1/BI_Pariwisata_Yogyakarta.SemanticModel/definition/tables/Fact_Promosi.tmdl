@@ -1,0 +1,59 @@
+table Fact_Promosi
+	lineageTag: a4d41eef-6555-4757-b55a-d5946a597977
+
+	column Tanggal
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e64ab821-0bc2-494f-8cc1-b94fe7a1a8e2
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+	column Tahun
+		dataType: int64
+		lineageTag: 873a0365-ec68-4870-b38f-5260e78b863f
+		summarizeBy: none
+		sourceColumn: Tahun
+
+	column Bulan
+		dataType: string
+		lineageTag: 116bc938-4b18-48de-8cf9-00548f04ddb6
+		summarizeBy: none
+		sourceColumn: Bulan
+
+	column Kanal
+		dataType: string
+		lineageTag: 5d2e8f1f-3ff4-4a04-a9c4-9a73bcb3975f
+		summarizeBy: none
+		sourceColumn: Kanal
+
+	column BiayaPromosi
+		dataType: int64
+		formatString: "Rp" #,##0
+		lineageTag: 14524bdd-da8a-4e7e-a5a8-3e290722c96f
+		summarizeBy: sum
+		sourceColumn: BiayaPromosi
+
+	column EstimasiPengunjung
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 6400c0a8-e99c-4936-b49b-4f3232def8fe
+		summarizeBy: sum
+		sourceColumn: EstimasiPengunjung
+
+	column EfektivitasPerJuta
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 6d272cce-1e72-4c9b-ada5-7733bafc2f05
+		summarizeBy: average
+		sourceColumn: EfektivitasPerJuta
+
+	partition Fact_Promosi = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Project\Machine_Learning\Analisis_bisnis_pariwisata_BI\PowerBI\data\Fact_Promosi.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Head = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Head, {{"Tanggal", type datetime}, {"Tahun", Int64.Type}, {"Bulan", type text}, {"Kanal", type text}, {"BiayaPromosi", Int64.Type}, {"EstimasiPengunjung", Int64.Type}, {"EfektivitasPerJuta", type number}})
+				in
+				    Typed
+

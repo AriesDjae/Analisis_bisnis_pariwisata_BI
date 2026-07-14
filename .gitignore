@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- hasil generate ETL ---
+# warehouse.db dibangun ulang dari anchor Excel: python -m etl.etl_job --mode full
+# (deterministik, seed 42) sehingga tidak perlu diversikan.
+warehouse.db
+logs/
+
+# --- setelan lokal editor/tools ---
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# --- bukan aset proyek ---
+# screenshot Google Classroom: memuat komentar privat + foto & nama dosen,
+# serta nama/NIM anggota kelompok. Jangan dipublikasikan ke repo publik.
+Arsip/WhatsApp Image*.jpeg
+# dataset QA biomedis, tidak dipakai pipeline pariwisata mana pun
+Data/BioASQ-training13b.zip
+
+# --- OS ---
+Thumbs.db
+desktop.ini
+.DS_Store

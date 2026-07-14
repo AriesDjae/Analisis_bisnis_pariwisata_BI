@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "f55a0c38864643f7809e",
+  "position": {
+    "x": 829.70358814352585,
+    "y": 253.60374414976602,
+    "z": 6000,
+    "height": 448.2995319812793,
+    "width": 394.38377535101409,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_KepadatanJam"
+                    }
+                  },
+                  "Property": "Klaster"
+                }
+              },
+              "queryRef": "Fact_KepadatanJam.Klaster",
+              "nativeQueryRef": "Klaster"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Kepadatan per Jam"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Kepadatan per Jam",
+              "nativeQueryRef": "Kepadatan per Jam"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rata-rata Beban per Klaster Jam'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1be6704a1718ad4d300a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_KepadatanJam"
+              }
+            },
+            "Property": "Klaster"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bb2f4e47e734de07620e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Bulanan"
+              }
+            },
+            "Property": "Kepadatan per Jam"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

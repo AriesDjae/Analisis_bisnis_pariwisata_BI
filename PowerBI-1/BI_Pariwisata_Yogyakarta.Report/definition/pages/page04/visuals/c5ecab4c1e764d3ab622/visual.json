@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "c5ecab4c1e764d3ab622",
+  "position": {
+    "x": 16,
+    "y": 124,
+    "z": 5000,
+    "height": 290,
+    "width": 800,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pendapatan_TimeSeries"
+                    }
+                  },
+                  "Property": "Tanggal"
+                }
+              },
+              "queryRef": "Pendapatan_TimeSeries.Tanggal",
+              "nativeQueryRef": "Tanggal",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Pendapatan Aktual"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Pendapatan Aktual",
+              "nativeQueryRef": "Pendapatan Aktual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Bulanan"
+                    }
+                  },
+                  "Property": "Pendapatan Proyeksi"
+                }
+              },
+              "queryRef": "Fact_Bulanan.Pendapatan Proyeksi",
+              "nativeQueryRef": "Pendapatan Proyeksi"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Proyeksi Pendapatan (I3.1)  -> K3.1'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
