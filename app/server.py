@@ -22,7 +22,8 @@ from etl import etl_job
 import data_access as D
 
 app = Flask(__name__)
-app.secret_key = "bi-pariwisata-yogya-lokal-2024"
+C.cek_kredensial_produksi()
+app.secret_key = C.SECRET_KEY
 
 # metadata halaman dashboard (owner = peran pemilik data penuh)
 PAGES = {

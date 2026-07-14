@@ -76,13 +76,46 @@ TARGET_YOY = 10.0              # target pertumbuhan pengunjung tahunan (%)
 TARGET_PENDAPATAN_BULAN = 28_000_000_000  # target pendapatan bulanan (Rp)
 
 # --- akun peran (login dashboard) ------------------------------------------
-# password sederhana untuk demo lokal; ganti bila perlu.
+# Password diambil dari environment variable bila tersedia, dengan cadangan
+# sederhana untuk demo lokal. Saat di-hosting, URL-nya publik dan repo ini
+# terbuka -> WAJIB set env var di panel hosting; _cek_password_produksi() di
+# bawah menolak start bila hosting masih memakai password cadangan.
 USERS = {
-    "operasional": {"password": "s1", "role": "S1", "nama": "Kepala Operasional"},
-    "pemasaran":   {"password": "s2", "role": "S2", "nama": "Manajer Pemasaran"},
-    "keuangan":    {"password": "s3", "role": "S3", "nama": "Manajer Keuangan"},
-    "admin":       {"password": "admin", "role": "ALL", "nama": "Administrator"},
+    "operasional": {"password": os.getenv("PW_OPERASIONAL", "s1"),
+                    "role": "S1", "nama": "Kepala Operasional"},
+    "pemasaran":   {"password": os.getenv("PW_PEMASARAN", "s2"),
+                    "role": "S2", "nama": "Manajer Pemasaran"},
+    "keuangan":    {"password": os.getenv("PW_KEUANGAN", "s3"),
+                    "role": "S3", "nama": "Manajer Keuangan"},
+    "admin":       {"password": os.getenv("PW_ADMIN", "admin"),
+                    "role": "ALL", "nama": "Administrator"},
 }
+
+_PW_CADANGAN = {"operasional": "s1", "pemasaran": "s2",
+                "keuangan": "s3", "admin": "admin"}
+
+_SECRET_CADANGAN = "bi-pariwisata-yogya-lokal-2024"
+SECRET_KEY = os.getenv("SECRET_KEY", _SECRET_CADANGAN)
+
+
+def di_hosting() -> bool:
+    """True bila berjalan di platform hosting (bukan laptop)."""
+    return bool(os.getenv("RENDER") or os.getenv("PYTHONANYWHERE_DOMAIN"))
+
+
+def cek_kredensial_produksi():
+    """Cegah dashboard publik jalan dengan kredensial cadangan yang ada di repo."""
+    if not di_hosting():
+        return
+    kurang = ["PW_" + u.upper() for u, pw in _PW_CADANGAN.items()
+              if USERS[u]["password"] == pw]
+    if SECRET_KEY == _SECRET_CADANGAN:
+        kurang.append("SECRET_KEY")
+    if kurang:
+        raise RuntimeError(
+            "Menolak start: masih memakai kredensial cadangan yang tertulis di "
+            "repo publik. Set environment variable berikut di panel hosting: "
+            + ", ".join(kurang))
 
 # peta peran -> halaman dashboard utamanya
 ROLE_HOME = {"S1": "operasional", "S2": "pemasaran", "S3": "keuangan", "ALL": "overview"}

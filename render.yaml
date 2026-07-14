@@ -1,0 +1,33 @@
+# Blueprint Render untuk dashboard BI Pariwisata Yogyakarta.
+# Pakai: Render Dashboard > New > Blueprint > pilih repo ini.
+#
+# CATATAN PENTING soal data:
+# Free tier Render TIDAK punya disk persisten. warehouse.db sengaja tidak
+# diversikan di git, melainkan dibangun ulang saat build lewat `--mode full`.
+# Karena ETL-nya deterministik (seed 42), hasilnya selalu identik. Konsekuensinya
+# tombol "Simulasi Sekarang" tetap berfungsi tetapi hasilnya hilang saat instance
+# restart, dan tidak ada auto-update 00:00 (cron Render berbayar). Auto-update
+# harian tetap hidup di laptop via Task Scheduler.
+
+services:
+  - type: web
+    name: bi-pariwisata-yogya
+    runtime: python
+    plan: free
+    region: singapore            # terdekat dari Indonesia
+    buildCommand: pip install -r requirements.txt && python -m etl.etl_job --mode full
+    startCommand: gunicorn wsgi:app --workers 1 --threads 4 --timeout 120
+    healthCheckPath: /login
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+      - key: SECRET_KEY
+        generateValue: true      # Render membuat nilai acak sendiri
+      - key: PW_ADMIN
+        sync: false              # Render meminta Anda mengisinya saat deploy
+      - key: PW_OPERASIONAL
+        sync: false
+      - key: PW_PEMASARAN
+        sync: false
+      - key: PW_KEUANGAN
+        sync: false
