@@ -10,7 +10,9 @@ import os
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE, "Data")
 ANCHOR_XLSX = os.path.join(DATA_DIR, "Data_Tambahan_Sesuai_85_93_99.xlsx")
-DB_PATH = os.path.join(BASE, "warehouse.db")
+# BI_DB_PATH memungkinkan tes/CI memakai database sementara tanpa menimpa
+# warehouse.db milik dashboard lokal.
+DB_PATH = os.getenv("BI_DB_PATH") or os.path.join(BASE, "warehouse.db")
 DB_URL = f"sqlite:///{DB_PATH}"
 LOG_DIR = os.path.join(BASE, "logs")
 

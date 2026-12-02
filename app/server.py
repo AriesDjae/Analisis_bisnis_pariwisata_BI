@@ -10,6 +10,7 @@ auto-update harian (menambah 1 hari data + recompute forecast).
 """
 import os
 import sys
+import hmac
 import functools
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -48,6 +49,16 @@ def login_required(f):
     return wrap
 
 
+def _aman_next(target: str | None) -> str | None:
+    """Terima hanya path lokal ("/overview"), tolak URL eksternal seperti
+    "//evil.com" atau "https://evil.com" agar ?next= tidak jadi open redirect."""
+    if not target or not target.startswith("/"):
+        return None
+    if target.startswith("//") or "\\" in target:
+        return None
+    return target
+
+
 def can_full(owner: str) -> bool:
     """True bila peran user berhak melihat data PENUH halaman ini."""
     role = session.get("role")
@@ -75,14 +86,16 @@ def login():
         u = request.form.get("username", "").strip().lower()
         p = request.form.get("password", "")
         acc = C.USERS.get(u)
-        if acc and acc["password"] == p:
+        if acc and hmac.compare_digest(acc["password"].encode(), p.encode()):
             session["user"] = u
             session["role"] = acc["role"]
             session["nama"] = acc["nama"]
-            return redirect(request.args.get("next")
+            return redirect(_aman_next(request.args.get("next"))
                             or url_for(C.ROLE_HOME.get(acc["role"], "overview")))
         flash("Username atau password salah.")
-    return render_template("login.html", users=C.USERS)
+    # Petunjuk akun demo hanya benar untuk password cadangan; di hosting
+    # password diambil dari env var sehingga petunjuk itu menyesatkan.
+    return render_template("login.html", tampilkan_demo=not C.di_hosting())
 
 
 @app.route("/logout")

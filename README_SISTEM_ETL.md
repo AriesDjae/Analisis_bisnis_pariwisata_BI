@@ -143,3 +143,17 @@ ramp **satu-hue** (magnitude), garis waktu memakai pasangan tetap aktual vs pred
 pandas numpy scikit-learn statsmodels openpyxl sqlalchemy flask
 ```
 (semua sudah terpasang di environment ini.)
+
+---
+
+## 8. Tes
+```
+pip install -r requirements.txt pytest
+python -m pytest -q
+```
+Tes membangun warehouse di folder sementara (env `BI_DB_PATH`), jadi
+`warehouse.db` milik dashboard lokal tidak tersentuh. Yang diuji: kalibrasi deret
+harian terhadap total bulanan resmi, simulasi harian (tambah tepat satu hari,
+tidak dobel), penolakan kredensial cadangan saat hosting, login per peran,
+pembatasan dashboard peran lain, dan parameter `?next=` yang hanya menerima
+path lokal. Tes yang sama berjalan di GitHub Actions setiap push.
